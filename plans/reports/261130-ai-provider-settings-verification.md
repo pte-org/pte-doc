@@ -34,10 +34,10 @@ Scope decided by the user: unit tests run; the ck:quality gate skipped for every
     - feature bindings and the shared backup;
     - env seed on the first start;
     - snapshot cache rechecked once per second;
-    - address guard (https only, no private addresses unless allowlisted);
+    - address guard (https only, no private addresses; hosts already named in `.env` are trusted, no allowlist variable);
     - connection probe and model list;
     - REST under `/api/v1/ai/providers`, `/api/v1/ai/features` and `/api/v1/ai/backup`.
-  - Migration V68.
+  - Migration V69 (renumbered: V68 went to the AI_DISABLED fix).
   - Generation, chat and scoring resolve their binding on every call and fall back to the shared backup on transient
     failures. Provenance records the model that actually answered.
   - New platform settings: `chat_daily_limit`, `ai_picture_generation_enabled` and `ai_practice_speech_azure`.
@@ -48,18 +48,23 @@ Scope decided by the user: unit tests run; the ck:quality gate skipped for every
     - AI chatbot (with the daily message limit);
     - AI chấm điểm (content, pronunciation, and who hears practice speaking);
     - AI dự phòng (warns when the backup equals a main model);
-    - Nhà cung cấp (write-only key; test and password before a new address, region or key is saved).
+    - Nhà cung cấp: pick the service by name (OpenAI, Gemini, OpenRouter, Groq, DeepSeek, Azure Speech, Kokoro, or
+      "Other" with an address), paste the key, and it is checked at once. No password step; the server still runs a
+      live test before a new key, address or region is kept.
+    - Model dropdowns list the provider's own models, filtered to text or picture models, with a suggested one marked;
+      picking a provider fills in the suggestion. Free typing stays available.
+    - A banner names failing features and the reason in plain words.
   - The old status panel no longer shows models or hosts from `.env`, or the "keys live in env" note.
   - The Settings page gained the picture and practice-speech switches.
 - **Deploy notes**
-  - `.env.example` documents `AI_SECRETS_MASTER_KEY` (generation, loss, rotation) and `AI_PROVIDER_HOST_ALLOWLIST`.
-  - Both variables are now passed to the `app` container in `docker-compose.services.yml`.
+  - `.env.example` documents `AI_SECRETS_MASTER_KEY` (generation, loss, rotation); it is passed to the `app`
+    container in `docker-compose.services.yml`. `AI_PROVIDER_HOST_ALLOWLIST` was removed.
 
 ## Not verified / limitations
 
 - **Not run:**
   - no live end-to-end call against CLIProxyAPI, Capstone, Kokoro or Azure;
-  - no Postgres integration test for V68;
+  - no Postgres integration test for V69;
   - no MVC security test of the new controllers;
   - no browser check (the user tests the UI).
 - **Not wired yet:**
@@ -70,6 +75,7 @@ Scope decided by the user: unit tests run; the ck:quality gate skipped for every
   - Who hears practice speaking is a boolean switch on the Settings page. The scoring card only shows the current
     choice, because the settings catalog has no choice type.
   - The status badges reflect the last call on the instance serving the request; they reset on restart.
+- **Preset model names** (`aiProviderPresets.ts`) reflect the vendors' catalogues as of 2026 and need updating when
+  vendors rename models; the dropdown still lists whatever the provider reports.
 - **Deploy prerequisites:**
   - Set `AI_SECRETS_MASTER_KEY` on the VPS before the first start of this version, or the page cannot store keys.
-  - Add `kokoro` to `AI_PROVIDER_HOST_ALLOWLIST` if Kokoro is reached over the Docker network.
