@@ -1,29 +1,34 @@
-# Phase 5: Verification
+# Phase 5: Verification and deploy notes
 
 Repo: all · Depends on: phases 1–4 · Status: ⬜
 
 ## Steps
 
 1. **pte-api.**
-   - Run `.\mvnw.cmd -pl app clean test`, using `clean` because of the stale classes from the VS Code Java server.
-   - Report the pre-existing failures separately:
+   - Run `.\mvnw.cmd -pl app clean test`.
+   - Report the old failures separately:
      - `SourceFileSizeTest` (`BrandedEmailTemplate`, `ExamPublishService`);
      - `ModuleStructureTest` (proctoring, support);
      - `expiringSoonDays` 7 vs 30.
-2. **pte-web.** Run `pnpm` tsc, eslint and vitest for vendor-web and api-client.
+2. **pte-web.** Run tsc, eslint and vitest for vendor-web and api-client.
 3. **Local stack.**
    - Apply V68 by hand: `local-schema` skips Flyway.
-   - Rebuild the `app` container.
-   - Check the following:
-     - `GET /api/v1/ai/status` returns four slots.
-     - `GET /api/v1/ai/models` returns the gateway list or `available=false`.
-     - Set `ai_chat_model` and send one chat; the log shows the new model. Clear it; the log shows the env model.
-4. **Report.** Write `pte-doc/plans/reports/261129-ai-model-settings-verification.md` (adjust the date) with the
-   exact checks run, the gateway `/models` shape observed, and anything not checked.
-5. **Docs.** Add a short note to `.env.example` near `AI_GATEWAY_MODEL`: the models can be overridden on the AI
-   overview page, and empty there means this value.
+   - Set `AI_SECRETS_MASTER_KEY` in `.env.local` and rebuild `app`.
+   - Check:
+     - the seed creates the providers;
+     - the overview lists them;
+     - a chat model change is used by the next message;
+     - a bad key fails the test.
+4. **Report.** Write `pte-doc/plans/reports/<date>-ai-provider-settings-verification.md` with the exact checks and
+   what was not checked.
+5. **Deploy notes** in `.env.example` and the report:
+   - Generate the master key (`openssl rand -base64 32`). Add it to the VPS `.env` (mode 600) **before** the deploy.
+   - The first start imports `.env`. After that, edit providers on the page, not in `.env`.
+   - Losing the master key makes stored keys unreadable: re-enter them on the page.
+   - Rotation: keep the old key in `AI_SECRETS_MASTER_KEY_PREVIOUS` for one deploy, and re-encrypt on startup.
+   - `AI_PROVIDER_HOST_ALLOWLIST` lists internal hosts such as Kokoro.
 
 ## Quality and Testing State
 
-- Quality: not evaluated
-- Testing: not started
+- Quality: [quality: skipped_by_user; decision: user_confirmed_skip]
+- Testing: full suites run; report `pte-doc/plans/reports/261130-ai-provider-settings-verification.md`

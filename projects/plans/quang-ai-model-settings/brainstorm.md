@@ -1,79 +1,86 @@
-# Brainstorm: Admin-set AI models on the AI overview page
+# Brainstorm: AI providers, models and keys set by the admin
 
-Date: 2026-11-29 · Author: quang · Status: decided 2026-11-29 · Next: `/ck:plan`
+Date: 2026-11-29 · Author: quang · Status: decided (revision 3, 2026-11-30) · Next: `/ck:plan`
 
 ## Request
 
-A PLATFORM_ADMIN changes the AI service URL and model names (question generation: generator/reviewer; chatbot;
-scoring) on the vendor-web "Tổng quan AI" page, without editing `.env` or restarting.
+A PLATFORM_ADMIN, who is not technical, configures every AI feature on the vendor-web "Tổng quan AI" page without
+editing `.env` or restarting. They can change:
 
-- Step 1: only the non-secret values.
-- Step 2 (after the demo): API keys, encrypted in the DB.
+- the **provider** (which service answers);
+- the **model**;
+- the **API key**.
 
-## Finding that reshapes step 1: URL and key are a pair
+Each feature is a section of its own, and everything is shown and edited in place on the overview tab.
 
-- The API key in `.env` belongs to the provider behind the current URL.
-- If the URL is changed to another provider while the env key stays, every AI call fails authentication.
-- So **changing the URL belongs with step 2 (keys)**. Step 1 is **models only**.
-- The URL stays shown read-only, as today.
+*Revision 1* limited step 1 to models only and left URL and key for later. The user replaced it: providers and keys are
+in scope now.
 
-## How each client reads its model today
+## How the AI is wired today (2026-11-29)
 
-| Feature | Model | URL / key |
-|---|---|---|
-| Question generation, `NineRouterLlmGateway` (generator, reviewer) | read **per call** from properties (lines 66, 93) | baked into the `RestClient` at startup |
-| Question generation, image model | per call | startup |
-| Chatbot, `ChatGeminiConfig` / `ChatOpenAiConfig` | passed to the client constructor at startup | startup |
-| Scoring, `OpenAiCompatibleStructuredClient` (gateway) / Gemini | passed to the constructor at startup | startup |
-
-Generation needs one changed read. Chat and scoring need their clients to take the model per request (a small
-refactor: a `Supplier<String>` instead of a final field).
-
-## Options
-
-| | A. Platform settings (recommended) | B. Own table `ai_model_overrides` | C. Leave in `.env`, document the restart |
+| Feature | Provider today | Backup today | Read from |
 |---|---|---|---|
-| Storage | reuse `platform_settings` + the existing settings page/API | new entity, endpoints, audit | none |
-| UI | "Chỉnh sửa" on the AI overview cards, or a group on Settings | new form | none |
-| Cost | low | medium | zero |
-| Risk | low; empty value falls back to env | low | zero, but needs SSH for every change |
+| Question generation (generator, reviewer, picture) | CLIProxyAPI if `QUESTION_GEN_PRIMARY_BASE_URL` is set, else Capstone | **Yes**: Capstone, when CLIProxyAPI is set (`FallbackLlmGateway`) | `.env`, fixed at startup |
+| Reading items aloud (Kokoro TTS) | Kokoro | No | `.env` |
+| Student chatbot | Capstone (`OpenAiChatClient`) | No; the student is told the system is busy and the message is refunded | `.env` |
+| Scoring: text (transcripts, essays, pictures) | Capstone (`OpenAiCompatibleStructuredClient`) | No; retries on the same provider, then `SCORING_FAILED` | `.env` |
+| Scoring: audio | Azure Speech (region + key, no URL) | No | `.env` |
 
-**Recommendation: A.**
-- Keys: `ai_generation_generator_model`, `ai_generation_reviewer_model`, `ai_chat_model`, `ai_scoring_model`. Empty
-  means "use the `.env` value".
-- Seed every new setting in a migration. A setting read while missing marks the transaction rollback-only (lesson from
-  2026-11-27).
+- Gemini was removed on 2026-11-29 (pte-api `777e25ac`, `5d780277`).
+- Capstone is a single point of failure: it is the main provider of chat and text scoring, and the backup of
+  generation.
+
+## Decisions
+
+1. **Where.**
+   - The "Tổng quan" tab of `/admin/ai` becomes the configuration tab: one card per feature, and one card listing the
+     providers.
+   - Each card is read-only until "Chỉnh sửa", following the pattern of the limits panel. No new page.
+2. **Sections**, named for a non-technical admin:
+   - **AI sinh đề**: main provider; generator, reviewer and picture models (the picture uses the generator's provider).
+     The limits panel stays here.
+   - **AI đọc đề (giọng nói)**: the Kokoro provider and its voices.
+   - **AI chatbot**: provider and model; **messages per student per day** (moves from `.env` to a platform
+     setting).
+   - **AI chấm điểm**: provider and model for text; Azure Speech for audio (optional); who hears practice speaking.
+   - **AI dự phòng**: one shared backup provider with a text and a picture model.
+   - **Nhà cung cấp**: the list of providers. Each has a name, a type, an address (or a region), and a key that can
+     be written but is never shown back; it also shows which features use it. A provider can be added, edited and
+     its connection tested.
+3. **One shared backup**, revision 3, 2026-11-30.
+   - Main providers stay as today; Capstone stays the main provider of chat and scoring.
+   - Every OpenAI-compatible feature falls back to the shared backup on transient failures, **scoring included**
+     (the user requires a fallback for scoring).
+   - The user will create a dedicated combo model for the backup later. Until then the backup equals the main
+     provider of chat and scoring, and the same-target guard skips that useless retry.
+   - Azure Speech and Kokoro are other kinds of service and have no backup.
+4. **On/off switches stay on the Settings page**, as they are.
+5. **Keys.**
+   - Encrypted at rest (AES-GCM) with one master key from `.env` (`AI_SECRETS_MASTER_KEY`).
+   - Write-only: the UI shows only the last 4 characters.
+   - Saving a new key or address requires a successful "Kiểm tra kết nối" and **re-entering the admin's password**.
+     The password step is the recommended default; the user can drop it.
+6. **`.env` becomes the seed.** On first start with an empty table, the current `.env` providers and models are
+   imported. After that the database wins. A running VPS keeps working on deploy.
+7. **No restart.** The clients read the connection from a versioned cache and rebuild when the admin saves.
 
 ## Guard rails
 
-- **Free text vs list:**
-  - Prefer a dropdown from the gateway's model list (OpenAI-compatible `GET /v1/models`, if 9router serves it).
-  - Fall back to free text with a "Test" button that sends one tiny request with the new model before saving. Reuse the
-    prompt-test plumbing.
-- **Audit:** who changed which model, from what to what. The existing settings audit covers this if option A is used.
-- **Provenance:**
-  - Every generated question already records `meta.model.generator/reviewer`.
-  - Scoring records `ai_model`.
-  - So a model change is traceable in old results. Keep it that way.
-- **Cache:** settings are read per call (as the AI switches are), so a change applies to the next request with no
-  restart. Jobs already running keep the model they started with only if the pipeline reads it once per job. Check this
-  in plan.
+- **SSRF:** the server calls whatever address the admin types.
+  - Only `https` is allowed, and private, loopback and link-local addresses are refused.
+  - Hosts inside the Docker network (Kokoro) are allowed only through an `.env` allowlist
+    (`AI_PROVIDER_HOST_ALLOWLIST`).
+- **Type decides the fields:**
+  - OpenAI-compatible: URL, key, model;
+  - Azure Speech: region, key;
+  - Kokoro: URL, optional key, no model.
+- **Audit:** who changed which provider, model or key (key changes record "changed", never the value).
+- **Provenance:** generated questions and scores keep recording the model that actually answered.
+- **A provider in use cannot be deleted.** The UI names the features that use it.
 
-## Out of scope (step 2, after the demo)
+## Out of scope
 
-- URL and API key together.
-- Write-only key field, encrypted at rest with a master key from `.env`.
-- "Test connection" before saving; audit; `.env` stays the fallback.
-- Client rebuild on change for generation, chat and scoring.
-
-## Decisions (2026-11-29)
-
-1. **Step 1 is models only.** The URL stays read-only and moves to step 2 together with the key.
-2. **All three features:** generation (generator, reviewer), chatbot and scoring. Chat and scoring clients are
-   refactored to read their model per request.
-3. **Input:**
-   - A dropdown filled from the gateway's model list, fetched server-side with the env key.
-   - `GET {base}/models` answers `401` without a key, so the endpoint exists. Confirm the response shape in plan.
-   - Free text stays as a fallback when the list cannot be read, with a "Test" button that sends one tiny request before
-     saving.
-4. **Storage:** option A, platform settings. An empty value means the `.env` model.
+- Prompt editing (already its own page).
+- Per-tenant providers.
+- Automatic switching on cost.
+- Moving the on/off switches.
