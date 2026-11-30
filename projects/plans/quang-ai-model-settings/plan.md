@@ -32,7 +32,7 @@ Phases 2 and 3 depend on 1. Phase 4 needs the DTOs of 2 and can start once they 
     and model, plus the shared backup when the feature can use it).
   - Why a new module: billing owns commercial settings and itembank owns generation; neither should hold credentials
     for chat and scoring.
-- **Tables (V68):**
+- **Tables (V69):**
   - `ai_providers`: `public_id`, `name`, `kind` (`OPENAI_COMPATIBLE`, `AZURE_SPEECH`, `KOKORO`), `base_url`,
     `region`, `api_key_ciphertext`, `api_key_last4`, `version`, timestamps, `deleted`.
   - `ai_feature_bindings`, one row per slot: `feature`, `provider_id`, `model`, `version`. There are no per-feature
@@ -117,7 +117,7 @@ Phases 2 and 3 depend on 1. Phase 4 needs the DTOs of 2 and can start once they 
   part with the bindings.
 - **Overview tabs:** `AiOverviewView.tsx` has the tabs `overview`, `generation` and `chat`. The overview tab renders
   `_AiStatusPanel` and `_AiLimitsPanel`; the limits panel already has the "Chỉnh sửa" pattern to copy.
-- **Migration:** the latest on `quang/feat/maintain-v3` is V67, so the next is V68. Re-check before creating it.
+- **Migration:** the latest on `quang/feat/maintain-v3` is V68 (AI_DISABLED fix from PR #133), so this is V69. Re-check before creating it.
 
 ## Risks
 

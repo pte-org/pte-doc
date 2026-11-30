@@ -9,7 +9,7 @@ resolve a feature's connection through `shared/ai` without seeing a key it does 
 
 ## Steps
 
-1. **Migration `V68__ai_providers.sql`.** Re-check the number first.
+1. **Migration `V69__ai_providers.sql`.** Re-check the number first.
    - Create `ai_providers` and `ai_feature_bindings` (columns in plan.md).
    - Add a unique `name` on live providers, a check that `kind` matches its fields (`AZURE_SPEECH` has a region and
      no URL), and FKs from the bindings to the providers.

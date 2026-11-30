@@ -12,7 +12,7 @@ Repo: all · Depends on: phases 1–4 · Status: ⬜
      - `expiringSoonDays` 7 vs 30.
 2. **pte-web.** Run tsc, eslint and vitest for vendor-web and api-client.
 3. **Local stack.**
-   - Apply V68 by hand: `local-schema` skips Flyway.
+   - Apply V69 by hand: `local-schema` skips Flyway.
    - Set `AI_SECRETS_MASTER_KEY` in `.env.local` and rebuild `app`.
    - Check:
      - the seed creates the providers;
