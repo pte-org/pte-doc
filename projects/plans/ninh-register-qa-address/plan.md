@@ -132,13 +132,23 @@ Kiểm tra: test auth của tenant-web 96 đạt; trên trình duyệt: Tiếp t
 
 Theo hai góp ý tiếp theo, đã đối chiếu với code và làm:
 
-- **Placeholder do admin cấu hình:** migration `V73` thêm `placeholder_vi` và `placeholder_en` (tối đa 120 ký tự, cho phép trống) vào `application_questions`, seed ví dụ cho 6 câu mặc định. Ngăn kéo thêm/sửa câu hỏi có hai ô nhập ví dụ. API công khai và admin trả về hai trường này. Không lưu vào bản chụp câu trả lời vì chỉ dùng khi điền form.
-- **Placeholder dự phòng theo kiểu** khi chưa cấu hình: TEXT "Nhập câu trả lời...", LONG_TEXT "Nhập mô tả chi tiết...", NUMBER "Nhập số...", YEAR "VD: 2015", URL "https://...". Chỉ dùng ngôn ngữ đang hiển thị, không mượn ví dụ của ngôn ngữ kia.
+- **Placeholder không lưu trong DB** (đã bỏ phương án cấu hình theo câu hỏi): form dùng gợi ý mặc định theo kiểu câu trả lời, nằm trong code của form.
+- **Gợi ý mặc định theo kiểu:** TEXT "Nhập câu trả lời...", LONG_TEXT "Nhập mô tả chi tiết...", NUMBER "Nhập số...", YEAR "VD: 2015", URL "https://...". Kiểu chọn một dùng "Chọn một mục" cho danh sách thả.
 - **Chia cột tự động** (`fullWidthQuestionIds`): LONG_TEXT, URL và nhãn dài hơn 45 ký tự luôn chiếm cả hàng; các câu ngắn liên tiếp đi cặp, cụm lẻ thì câu cuối là TEXT sẽ giãn cả hàng, NUMBER hoặc YEAR giữ nửa hàng; lưới dùng `items-start`.
 - **Nhãn:** thêm hai tùy chọn mặc định tắt cho `FormField`, `Input`, `Select`, `Textarea`: `plainLabel` (chữ thường, đậm nhẹ) và `labelHint` (ghi chú xám như "(không bắt buộc)"). Các form khác không đổi. Cụm "(không bắt buộc)" hoặc "(optional)" admin lỡ gõ cuối câu hỏi được lọc để không hiện đúp.
 - **Ô nhập:** YEAR tối đa 4 chữ số, NUMBER chỉ chữ số (và dấu trừ đầu), cả hai `inputMode="numeric"` và lọc ký tự khi gõ; URL dùng `type="url"`; LONG_TEXT 4 dòng.
 - **Khung tĩnh:** "Bước x/2" cùng hàng tiêu đề, nhãn bước 1 chữ thường, bỏ icon email, "(không bắt buộc)" cho số điện thoại, dòng "Đã có tài khoản? Đăng nhập" ở đáy thẻ.
 
-Không làm: `select`, `radio`, `checkbox`; để cân nhắc riêng (xem phản hồi trong cuộc trao đổi: nên thêm một kiểu "chọn một" nếu thầy chốt các câu mang tính phân loại).
-
 Kiểm tra: backend (billing, tenancy, identity, shared) 974 test, 3 lỗi có sẵn; tenant-web 1266, vendor-web 1072, ui 432, api-client 970 test đạt; typecheck và lint sạch. Trên trình duyệt: cả hai bước hiển thị đúng bảng quy tắc, bộ lọc ký tự số hoạt động, sửa ví dụ trong màn quản trị phản ánh ngay ở API công khai (đã khôi phục giá trị gốc).
+
+## Kiểu câu hỏi "chọn một" (2026-12-02)
+
+Thêm kiểu thứ sáu `SINGLE_CHOICE` (không thêm checkbox; select và radio chỉ là hai cách hiển thị của cùng một kiểu).
+
+- **Dữ liệu:** migration `V73` thêm kiểu vào ràng buộc và cột `options` (JSONB) cho `application_questions`: `[{value, labelVi, labelEn}]`. Câu seed "Số học viên hiện tại" (còn nguyên chữ và kiểu seed) chuyển thành "Quy mô học viên" với 4 lựa chọn: Dưới 50, 50 – 200, 200 – 500, Trên 500. Câu "Mục đích sử dụng" giữ nguyên là văn bản dài vì câu trả lời tự do cho người kiểm định nhiều thông tin hơn; admin tự đổi được trong màn cấu hình.
+- **Quy tắc ở server:** 2 đến 10 lựa chọn; nhãn bắt buộc ở cả hai ngôn ngữ, tối đa 80 ký tự; giá trị mỗi lựa chọn duy nhất (để trống thì server tự sinh, giữ nguyên khi sửa nhãn nên đơn cũ không lệch); lựa chọn gửi kèm kiểu khác bị bỏ. Đáp án phải đúng là giá trị của một lựa chọn (nhãn hay giá trị sai đều bị từ chối với `INVALID_CHOICE`).
+- **Bản chụp:** đơn lưu giá trị đã chọn cùng nhãn VI và EN lúc nộp (`answerLabelVi`, `answerLabelEn`), nên sửa hay xóa lựa chọn sau này không đổi đơn đã nộp. Màn chi tiết đơn hiển thị nhãn.
+- **Form đăng ký:** tối đa 5 lựa chọn thì hiện nút chọn (radio thật, bàn phím và đọc màn hình như nhóm radio, chiếm cả hàng); hơn 5 thì hiện danh sách thả (chia cột như ô ngắn).
+- **Màn cấu hình:** chọn kiểu "Chọn một" thì ngăn kéo hiện bộ soạn lựa chọn (hai ô nhãn mỗi dòng, lên/xuống/xóa, thêm tối đa 10); câu mới bắt đầu với hai dòng trống.
+
+Kiểm tra: backend (billing, tenancy, identity, shared) 984 test, 3 lỗi có sẵn của `BillingOverviewQueriesTest`; tenant-web 1275, vendor-web 1085, ui 432, api-client 970 test đạt; typecheck và lint sạch. Trên trình duyệt: server từ chối nhãn và giá trị sai, đơn hợp lệ lưu đúng giá trị và nhãn, chi tiết đơn hiện nhãn, chip chọn được và đổi màu, câu 6 lựa chọn hiện danh sách thả, sửa nhãn giữ nguyên giá trị. Đã dọn dữ liệu thử.
