@@ -189,3 +189,9 @@ Màn chi tiết Tổ chức (tab "Thông tin tổ chức") có thêm ô **Địa
 - Lưới 2 cột: Loại tổ chức | Mã số thuế (copy); Địa chỉ full-width; ID tổ chức | Mã tổ chức (copy) ở cuối. Nhãn sentence-case, giá trị `font-medium text-slate-900`, icon ở tiêu đề mục (`TenantInfoSections.tsx`).
 - `CopyButton` tách dùng chung với màn hồ sơ. Không làm thanh dùng/giới hạn vì backend chưa có số học viên đang hoạt động (`seatsUsed` là placeholder).
 - Test: vendor-web 1121 pass, tsc/eslint sạch.
+
+### Tab "Thông tin quản trị viên" khớp tab 1
+- `_LoginAccountDetails.tsx` thay `DetailGroup`: nhãn sentence-case, giá trị `font-medium text-slate-900`, icon mục (Tài khoản = người, Bảo mật/Định danh = khiên); bỏ tiêu đề lặp "Tài khoản quản trị tổ chức"; nút "Đặt lại mật khẩu" (icon `KeyIcon` mới trong `@pte/ui`) căn phải cùng hàng tiêu đề "Tài khoản".
+- Họ và tên trống (API trả null) → "Chưa cập nhật" xám (trước đó còn làm crash trang vì `.trim()` trên null).
+- Đổi mật khẩu lần đầu: pill "Bắt buộc đổi" (vàng) / "Đã hoàn tất" (xanh). "Thông tin kỹ thuật" → "Định danh".
+- Email, Tên đăng nhập (mono), ID người dùng có nút copy. Nút "Xem hồ sơ đăng ký" thêm `gap-1.5`.
