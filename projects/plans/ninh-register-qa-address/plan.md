@@ -158,3 +158,22 @@ Kiểm tra: backend (billing, tenancy, identity, shared) 984 test, 3 lỗi có s
 - Nhãn "Chương trình đào tạo chính (VD: PTE, IELTS)" rút thành "Chương trình đào tạo chính" (migration `V74`, chỉ khi còn nguyên chữ seed). Ví dụ không chuyển sang placeholder vì placeholder không còn lưu trong DB; ô này dùng gợi ý mặc định của kiểu văn bản ngắn.
 - Thanh nối ở `RegistrationSteps`: chỉ bước đầu giãn `flex-1`, bước cuối co theo nội dung, nên đường nối chạy tới tận bước 2 và mép phải thẳng hàng với badge "Bước x/2" (đo được cùng vị trí).
 - Đã kiểm tra: kiểu chọn một không chọn sẵn mục nào; lỗi chỉ hiện sau khi gửi và nằm ngay dưới dải chip (`aria-invalid` bật).
+
+## Nâng cấp màn Chi tiết đơn đăng ký (2026-12-03)
+
+Đã đối chiếu góp ý với code và làm:
+
+- **Thời gian:** `formatDateTime` thành `03/12/2026 · 00:01` (ngày rồi giờ, đến phút, cùng dạng với màn Mẫu bài thi); `formatElapsed` dưới 1 phút ra "Vừa xong" ("Just now") thay cho "phút này" của `Intl`. Có test, không phụ thuộc múi giờ máy.
+- **Bố cục:** bỏ `DashboardCard` bọc ngoài và `max-w-6xl mx-auto`, tiêu đề và lưới hai cột nằm thẳng trên nền, cùng trục với breadcrumb.
+- **Nút:** Duyệt hồ sơ và Từ chối dùng `Button` của `@pte/ui` (primary và danger outline) thay cho lớp `bg-blue-600` tự viết, nên đúng token màu chủ đạo.
+- **Nhãn:** cả ba phần dùng một kiểu chữ thường (`text-xs font-medium text-slate-500`); lý do chọn chữ thường là câu hỏi do admin viết có thể dài.
+- **Câu trả lời sàng lọc:** lưới 2 cột; chỉ văn bản dài và đường dẫn chiếm cả hàng.
+- **Cột phải:** tách thành `ApplicationReviewSidebar` (cũng để `ApplicationInfoSections` xuống còn 174 dòng); đường nối dọc giữa hai chấm timeline; dòng đối chiếu mở cổng `dangkykinhdoanh.gov.vn` ở tab mới (`↗`).
+- **Nhãn câu hỏi:** `V75` đổi "Vai trò của bạn" thành "Vai trò / Chức vụ" (chỉ khi còn nguyên chữ seed).
+- **"lt50":** dữ liệu đã đúng (lưu `lt50` kèm nhãn "Dưới 50"); màn hình hiện giá trị thô là bản vendor-web cũ chưa tải lại, bản hiện tại hiển thị nhãn.
+
+Phát hiện thêm (chưa sửa): thẻ Kiểm tra thẩm định luôn hiện xanh "MST định dạng hợp lệ" dù hệ thống không kiểm tra định dạng mã số thuế (ví dụ "MST12345622" vẫn xanh); mốc "72h" của thanh SLA là số cố định dù thời hạn phản hồi là cài đặt của admin.
+
+Sau đó (2026-12-03): bỏ dòng xanh "MST định dạng hợp lệ" ở thẻ Kiểm tra thẩm định vì hệ thống không kiểm tra định dạng mã số thuế (mã số thuế hiện chỉ được kiểm tra bắt buộc, tối đa 64 ký tự, chuẩn hóa dấu cách và gạch, không trùng; việc đối chiếu làm tay qua liên kết cổng doanh nghiệp). Thanh SLA lấy độ dài cửa sổ từ chính đơn (`slaWindowHours`: từ lúc nhận đến `responseDueAt`) thay cho số 72 cố định; đã thử đổi cài đặt thời gian phản hồi 72 xuống 48 thì thanh hiện "47h / 48h", rồi khôi phục 72.
+
+Tinh chỉnh tiếp (2026-12-03): thêm khoảng cách dưới mốc "Đã tiếp nhận đơn" (`pb-5`) để đường nối timeline dài hơn; dòng tra cứu ở thẻ Kiểm tra thẩm định dùng màu liên kết (`text-blue-600 hover:underline`). Địa chỉ tra cứu lấy từ biến môi trường `NEXT_PUBLIC_TAX_LOOKUP_URL` (mặc định `https://thuvienphapluat.vn/ma-so-thue`; chỉ nhận địa chỉ http hoặc https, giá trị khác bị bỏ và dùng mặc định; đọc lúc build nên đổi xong phải build lại), có tài liệu trong `apps/vendor-web/.env.example`. Câu chữ đổi thành "Tra cứu mã số thuế để đối chiếu" vì trang đích không còn là cổng doanh nghiệp quốc gia.
