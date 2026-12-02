@@ -203,6 +203,12 @@ Màn chi tiết Tổ chức (tab "Thông tin tổ chức") có thêm ô **Địa
 
 ### Cài đặt nền tảng: 4 nhóm góp ý còn lại
 1. **Lưu:** mỗi nhóm tham số là một card riêng (bỏ accordion); ghi chú "Giá trị mới chỉ áp dụng…" nằm trong card Thương mại; thanh lưu nổi `sticky bottom-4` chỉ hiện khi có thay đổi ("Bạn có N thay đổi chưa lưu" + Hủy + Lưu); "Khôi phục mặc định" lên góc phải, có hộp xác nhận (chỉ điền giá trị, chưa lưu).
-2. **Ô số:** cụm nhập `sm:w-60`, đơn vị `w-32` cố định → đường phân cách thẳng; số căn phải `tabular-nums`; chip quy đổi cho mọi ô thời gian (`settingTimeConversion.ts`: giây→phút, phút→giờ, giờ→ngày; bản đồ đơn vị `PLATFORM_SETTING_TIME_UNITS` tách khỏi presentation vì `useAdminCopy` dịch mọi chuỗi); màu icon theo nhóm (AI xanh dương, Kỳ thi xanh lá, Thương mại hổ phách); hover hàng; vùng cài đặt `max-w-5xl`.
+2. **Ô số:** cụm nhập `sm:w-60`, đơn vị `w-32` cố định → đường phân cách thẳng; số căn phải `tabular-nums`; chip quy đổi cho mọi ô thời gian (`settingTimeConversion.ts`: giây→phút, phút→giờ, giờ→ngày; bản đồ đơn vị `PLATFORM_SETTING_TIME_UNITS` tách khỏi presentation vì `useAdminCopy` dịch mọi chuỗi); màu icon theo nhóm (AI xanh dương, Kỳ thi xanh lá, Thương mại hổ phách); hover hàng; vùng cài đặt full-width (bỏ `max-w-5xl` vì để trống bên phải, lệch với header/tab).
 3. **Câu hỏi:** tay nắm kéo thả + số thứ tự 01–06 (kéo = N lần "chuyển 1 bước" vì API chỉ có move UP/DOWN); icon ↑/↓ cho menu (đã disable ở đầu/cuối); bỏ chữ "Đang hiện trên form", chỉ hiện chip "Đang ẩn"; nhãn `EN`/`VI` trước dòng bản dịch.
 4. **Rào chắn AI:** `offWarning` trên "Chấm thi"/"Chấm luyện tập": tắt → hàng nền `bg-amber-50/40`; bấm Lưu có công tắc này chuyển từ bật sang tắt → hộp xác nhận nêu phạm vi ảnh hưởng.
+
+### Thêm/Sửa câu hỏi: Drawer → Modal
+- `_ApplicationQuestionModal.tsx` (thay Drawer): `Modal size="lg"`, thân cuộn trong khung 90vh, header/footer đứng yên (khi có 10 lựa chọn vẫn thao tác được).
+- 2 ô câu hỏi đổi `Textarea` → `Input` một dòng (giới hạn 500 ký tự giữ nguyên); nhãn `plainLabel` (chữ thường) cả ở danh sách lựa chọn; 2 checkbox → 2 công tắc (`_QuestionSwitchRow.tsx`) trong khung `bg-slate-50`; nút "Thêm câu hỏi" / "Lưu thay đổi" theo ngữ cảnh.
+- **Không làm** ô placeholder VI/EN: đã chốt không lưu placeholder dưới DB (cột bị bỏ, nhãn câu hỏi được rút gọn qua V74/V75); thêm lại cần migration + đổi form đăng ký, ngược quyết định đó.
+- Lựa chọn của kiểu "Chọn một" là song ngữ: mỗi lựa chọn có nhãn VI + EN, giá trị lưu `o<8hex>` sinh ở server và giữ ổn định khi sửa.
