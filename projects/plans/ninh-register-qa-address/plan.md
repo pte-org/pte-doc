@@ -212,3 +212,7 @@ Màn chi tiết Tổ chức (tab "Thông tin tổ chức") có thêm ô **Địa
 - 2 ô câu hỏi đổi `Textarea` → `Input` một dòng (giới hạn 500 ký tự giữ nguyên); nhãn `plainLabel` (chữ thường) cả ở danh sách lựa chọn; 2 checkbox → 2 công tắc (`_QuestionSwitchRow.tsx`) trong khung `bg-slate-50`; nút "Thêm câu hỏi" / "Lưu thay đổi" theo ngữ cảnh.
 - **Không làm** ô placeholder VI/EN: đã chốt không lưu placeholder dưới DB (cột bị bỏ, nhãn câu hỏi được rút gọn qua V74/V75); thêm lại cần migration + đổi form đăng ký, ngược quyết định đó.
 - Lựa chọn của kiểu "Chọn một" là song ngữ: mỗi lựa chọn có nhãn VI + EN, giá trị lưu `o<8hex>` sinh ở server và giữ ổn định khi sửa.
+
+### Tinh chỉnh cuối trang Cài đặt nền tảng
+- Nút "Khôi phục mặc định" lên cùng hàng thanh tab, căn phải (portal vào slot của `PlatformSettingsPage`, chỉ hiện ở tab Tham số); công tắc AI căn phải thẳng cột với ô số.
+- Modal câu hỏi: 2 ô câu hỏi có gợi ý tĩnh "VD: Năm thành lập" / "VD: Year founded". Ô "Gợi ý nhập liệu" của câu trả lời vẫn không làm: form đăng ký đã có placeholder theo kiểu câu trả lời (`placeholderFor` trong `registrationLayout.ts`), không cần cột DB.
