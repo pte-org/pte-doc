@@ -114,3 +114,16 @@ Kết quả sau vòng sửa: backend (billing, tenancy, identity, shared) 970 te
 - Chọn nhanh dạng chip/pill (quy mô học viên, mục đích sử dụng): cần thêm kiểu câu hỏi "chọn một" có danh sách lựa chọn song ngữ và cách admin cấu hình chúng; để làm riêng nếu cần.
 - Bỏ hay thêm icon cho nhóm ô liên hệ: giữ nguyên, không ảnh hưởng nội dung.
 - Bố cục 2 cột có lộ trình 3 bước hoặc form 2 bước: chờ quyết định hướng; chi tiết lộ trình cần số liệu thật về thời gian xét duyệt.
+
+## Form 2 bước (2026-12-02)
+
+Theo lựa chọn của người giao việc, form đăng ký chia hai bước:
+
+- **Bước 1 "Tổ chức và địa chỉ":** tên, loại, mã tổ chức, điện thoại, email, mã số thuế, tỉnh/phường, địa chỉ chi tiết. Nút "Tiếp tục" chỉ kiểm tra các trường của bước này.
+- **Bước 2 "Hồ sơ xác minh":** các câu hỏi sàng lọc. Nút "Quay lại" giữ nguyên dữ liệu; nút "Gửi đơn" kiểm tra toàn bộ.
+- Không có câu hỏi nào đang bật thì form chỉ còn một bước, nút gửi hiện ngay ở bước 1.
+- Server từ chối một trường của bước 1 (trùng tên, mã, mã số thuế, email, địa chỉ sai) thì form quay về bước 1 và báo lỗi tại ô đó, để không có lỗi nằm ở trang người dùng không thấy.
+- Chuyển bước đưa focus vào ô đầu tiên của bước mới và cuộn tới thanh bước; thanh bước có `aria-current="step"`.
+- Logic chuyển bước nằm trong hàm thuần `resolveStepAction` và `stepForFailure` (có test); hook chỉ thực thi kết quả.
+
+Kiểm tra: test auth của tenant-web 96 đạt; trên trình duyệt: Tiếp tục khi bước 1 trống giữ ở bước 1 và báo lỗi, sang bước 2 đúng, gửi khi chưa trả lời giữ ở bước 2 và báo 5 câu bắt buộc, Quay lại giữ dữ liệu, gửi thành công, trùng tên quay về bước 1 báo lỗi tại ô tên; mobile 375px không tràn ngang. Đã dọn dữ liệu thử.
