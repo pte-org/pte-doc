@@ -79,3 +79,17 @@ Còn mở: thầy chưa chốt bộ câu hỏi, nên migration seed 6 câu gợi
 | 3 | [Form đăng ký (tenant-web)](phase-03-tenant-register-form.md) | Completed |
 | 4 | [Vendor-web: cấu hình câu hỏi và chi tiết đơn](phase-04-vendor-config-and-detail.md) | Completed |
 | 5 | [Kiểm thử và tài liệu](phase-05-verify-docs.md) | Completed |
+
+## Vòng rà chất lượng sau khi làm xong (2026-12-02)
+
+Đã sửa các điểm rà soát tìm ra:
+
+- **Gọi mạng trong transaction:** tra tỉnh/phường và kiểm tra câu trả lời chuyển sang `ApplicationSubmissionService` (không transactional), chạy trước khi mở transaction ghi của `TenantApplicationService.submit(request, profile)`.
+- **Năm theo giờ Việt Nam:** server tính năm bằng `CONTRACT_ZONE` (Asia/Ho_Chi_Minh), form dùng `currentYearInVietnam()`; hết lệch 7 giờ đầu ngày 1/1.
+- **Kiểu lưu riêng:** `StoredApplicationAnswer` (bỏ qua trường lạ, chỉ được thêm trường, không đổi tên hay xóa) tách khỏi `ApplicationAnswerResponse`; JSON hỏng được ghi log và coi như không có câu trả lời thay vì lỗi 500.
+- **Ghi đồng thời:** thêm, kích hoạt, đổi thứ tự câu hỏi đọc danh sách qua `lockAllLive()` (khóa ghi), nên giới hạn 10 câu và thứ tự không bị lệch khi hai admin thao tác cùng lúc.
+- **Thông báo giới hạn:** thêm `APPLICATION_QUESTION_LIMIT_REACHED`, `APPLICATION_QUESTION_INVALID`, `APPLICATION_QUESTION_NOT_FOUND` vào danh mục lỗi dùng chung (EN và VI).
+- **Form khi tải câu hỏi lỗi:** vẫn gửi được; nếu server từ chối câu hỏi form chưa hiển thị thì báo "câu hỏi đã thay đổi" và tải lại danh sách.
+- **Test bổ sung:** `AdminApplicationQuestionControllerTest`, `TenantApplicationPublicEndpointsTest`, `PublicLocationControllerTest`, `SecurityConfigApplicationPublicPathsTest`, `ApplicationSubmissionServiceTest`; web: `RegistrationQuestions`, `ApplicationQuestionRow`, `ApplicationAnswersView` và các test mới của hàm thuần.
+
+Kết quả sau vòng sửa: backend (billing, tenancy, identity, shared) 970 test, chỉ còn 3 lỗi có sẵn ở `BillingOverviewQueriesTest`; tenant-web 1232 test đạt; vendor-web 1070 test đạt; api-client 970 test đạt. Đã thử trên backend thật: thêm, bật/tắt, đổi thứ tự, xóa câu hỏi, chạm giới hạn 10 câu (thông báo tiếng Việt), từ chối một đơn mới có địa chỉ và câu trả lời. Chưa thử: duyệt một đơn mới (tạo tài khoản host, chưa có cách dọn gọn).
