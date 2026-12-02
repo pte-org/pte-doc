@@ -1,6 +1,6 @@
 # Phase 5: Kiểm thử và tài liệu
 
-Status: Pending
+Status: Completed
 
 ## Requirements
 
@@ -16,6 +16,9 @@ Status: Pending
 
 ## Quality/Testing State
 
-- [ ] Backend tests: [kết quả]
-- [ ] Web tests, lint, typecheck: [kết quả]
-- [ ] Luồng thủ công: [kết quả]
+- [x] Backend: chạy rộng `billing`, `tenancy`, `identity`, `shared`: 940 test, 3 lỗi, 24 bỏ qua. Cả 3 lỗi nằm ở `BillingOverviewQueriesTest` (cờ sắp hết hạn của gói) và lỗi y hệt trên bản `origin/dev` sạch, nên không do thay đổi này.
+- [x] Web: tenant-web 1223/1223 test đạt; vendor-web 1057/1058 (`perf.test.ts` chỉ lỗi khi máy đang tải); `tsc` sạch ở tenant-web, vendor-web, api-client; `eslint` sạch ở các thư mục đã sửa.
+- [x] Luồng thủ công: admin cấu hình câu hỏi, người dùng nộp đơn (qua API), admin xem đơn. Email xác nhận và SLA không đổi (đơn thử vẫn tạo thông báo và hiện SLA 72 giờ).
+- Không có tài liệu API riêng cần cập nhật (không tìm thấy tài liệu nhắc `/api/v1/applications`).
+- Chưa kiểm tra: duyệt và từ chối một đơn mới có địa chỉ và câu trả lời (luồng duyệt không bị sửa, chỉ đọc thêm các cột mới; test billing hiện có vẫn đạt).
+- Chưa commit: mọi thay đổi còn ở working tree.

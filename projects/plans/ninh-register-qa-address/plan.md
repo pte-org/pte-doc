@@ -1,6 +1,6 @@
 # Plan: Thêm địa chỉ và câu hỏi sàng lọc (QA) vào đơn đăng ký tổ chức
 
-Status: Ready
+Status: Implemented (not committed)
 Date: 2026-12-02
 Mode: Hard
 Test: default
@@ -74,8 +74,8 @@ Còn mở: thầy chưa chốt bộ câu hỏi, nên migration seed 6 câu gợi
 
 | # | Phase | Trạng thái |
 |---|---|---|
-| 1 | [Dữ liệu và quản trị câu hỏi (API)](phase-01-questions-data-admin-api.md) | Pending |
-| 2 | [Gửi đơn: địa chỉ, câu trả lời, endpoint công khai](phase-02-submit-public-endpoints.md) | Pending |
-| 3 | [Form đăng ký (tenant-web)](phase-03-tenant-register-form.md) | Pending |
-| 4 | [Vendor-web: cấu hình câu hỏi và chi tiết đơn](phase-04-vendor-config-and-detail.md) | Pending |
-| 5 | [Kiểm thử và tài liệu](phase-05-verify-docs.md) | Pending |
+| 1 | [Dữ liệu và quản trị câu hỏi (API)](phase-01-questions-data-admin-api.md) | Completed |
+| 2 | [Gửi đơn: địa chỉ, câu trả lời, endpoint công khai](phase-02-submit-public-endpoints.md) | Completed |
+| 3 | [Form đăng ký (tenant-web)](phase-03-tenant-register-form.md) | Completed |
+| 4 | [Vendor-web: cấu hình câu hỏi và chi tiết đơn](phase-04-vendor-config-and-detail.md) | Completed |
+| 5 | [Kiểm thử và tài liệu](phase-05-verify-docs.md) | Completed |

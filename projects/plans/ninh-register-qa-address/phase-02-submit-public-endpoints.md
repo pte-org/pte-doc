@@ -1,6 +1,6 @@
 # Phase 2: Gửi đơn: địa chỉ, câu trả lời, endpoint công khai
 
-Status: Pending
+Status: Completed
 
 ## Requirements
 
@@ -38,3 +38,6 @@ Status: Pending
 - Test: nộp hợp lệ; thiếu địa chỉ; tỉnh/phường không khớp; thiếu câu bắt buộc; câu hỏi đã tắt; câu trả lời quá dài; sai kiểu cho từng loại (số âm, năm 1800, năm tương lai, URL thiếu http, chữ trong ô số); nhà cung cấp địa lý lỗi.
 - Test `PUBLIC_PATHS`: hai GET mới truy cập được khi chưa đăng nhập; các method khác vẫn bị chặn.
 - Đơn cũ vẫn đọc được qua `get` và `list` (địa chỉ và câu trả lời rỗng).
+- Kết quả: `ApplicationAnswerServiceTest` 11 test đạt (năm, số, link, độ dài, thiếu câu bắt buộc, câu không còn hoạt động); `TenantApplicationServiceTest` 19 test đạt (thêm: lưu địa chỉ đã cắt khoảng trắng và địa chỉ đã tra, câu trả lời sai và địa chỉ sai không lưu gì).
+- Kiểm tra trên backend thật: `GET /applications/questions` và `GET /public/locations/vietnam/provinces` truy cập được khi chưa đăng nhập; thiếu địa chỉ trả 400, thiếu câu bắt buộc và năm 2027 trả 422 kèm `questionId` và `reason`; một đơn hợp lệ được lưu đúng (địa chỉ, tên tỉnh/phường, 6 câu trả lời JSONB). Đã xóa đơn thử và thông báo phát sinh.
+- Chưa có test tự động riêng cho danh sách `PUBLIC_PATHS` mới (đã kiểm tra thủ công bằng curl).

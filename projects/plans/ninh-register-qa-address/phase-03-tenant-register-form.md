@@ -1,6 +1,6 @@
 # Phase 3: Form đăng ký (tenant-web)
 
-Status: Pending
+Status: Completed
 
 ## Requirements
 
@@ -34,6 +34,7 @@ Status: Pending
 
 ## Quality/Testing State
 
-- Unit test validate form và ánh xạ lỗi.
-- Kiểm tra trên trình duyệt: chọn tỉnh nạp phường; đổi tỉnh xóa phường; câu bắt buộc bỏ trống báo lỗi; nộp thành công; mobile 375px: [kết quả].
-- Lint, typecheck: [kết quả].
+- Unit test: `registrationAnswers.test.ts` và `registrationForm.test.ts` (kiểm tra từng kiểu câu hỏi, ánh xạ lỗi server). Toàn bộ tenant-web: 148 file, 1223 test đạt.
+- Trình duyệt (tenant-web, /register): ba nhóm hiển thị đủ; bấm gửi khi trống báo lỗi đúng từng ô, câu không bắt buộc không báo lỗi; chọn tỉnh mở ô phường; nhập năm 1800 rồi rời ô báo "Nhập năm từ 1900 đến năm nay"; mobile 375px không tràn ngang.
+- Chưa kiểm tra trên trình duyệt: nộp đơn thành công qua form (đã kiểm tra bằng API), và bản tiếng Anh của form.
+- `tsc` và `eslint` sạch cho `features/auth` và `tests/unit/features/auth`.

@@ -1,6 +1,6 @@
 # Phase 1: Dữ liệu và quản trị câu hỏi (API)
 
-Status: Pending
+Status: Completed
 
 ## Requirements
 
@@ -37,7 +37,9 @@ Status: Pending
 
 - Unit test service: tạo, sửa, bật/tắt, sắp xếp, giới hạn số câu, xóa mềm.
 - Test controller và quyền (không đủ quyền thì 403).
-- Migration chạy được trên DB sạch, bộ câu hỏi mặc định có mặt: [kết quả].
+- Kết quả: `ApplicationQuestionServiceTest` 13 test đạt (tạo, giới hạn 10 câu đang bật, khoảng min/max, sửa, đổi thứ tự kể cả sort order trùng, xóa mềm, danh sách công khai).
+- Migration V71 áp dụng thành công trên DB local (Flyway: now at version v71); 6 câu seed có mặt.
+- Chưa có test controller/quyền riêng cho `AdminApplicationQuestionController` (quyền `PLATFORM_ADMIN` chạy qua `@PreAuthorize`; đã kiểm tra thủ công: chưa đăng nhập gọi thì 401, admin dùng được từ vendor-web).
 
 ## Câu hỏi seed (gợi ý, thầy chưa chốt)
 

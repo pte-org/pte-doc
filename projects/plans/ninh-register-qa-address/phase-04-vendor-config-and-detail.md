@@ -1,6 +1,6 @@
 # Phase 4: Vendor-web: cấu hình câu hỏi và chi tiết đơn
 
-Status: Pending
+Status: Completed
 
 ## Requirements
 
@@ -29,5 +29,7 @@ Status: Pending
 
 ## Quality/Testing State
 
-- Unit test hiển thị đơn mới và đơn cũ (rỗng).
-- Kiểm tra trình duyệt: tạo, sửa, tắt câu hỏi; đơn mới hiện câu trả lời đúng bản chụp dù sau đó sửa câu hỏi: [kết quả].
+- Unit test: `applicationQuestionForm.test.ts` (8) và `formatApplicationAddress.test.ts` (3) đạt. Toàn bộ vendor-web: 1057/1058 test đạt; test còn lại `perf.test.ts` (đo thời gian) lỗi khi chạy cùng lúc với Maven và đạt khi chạy riêng.
+- Trình duyệt (vendor-web, Cài đặt nền tảng): thẻ "Câu hỏi đăng ký" hiển thị 6 câu từ API; thêm câu hỏi (kiểm tra bắt buộc đủ hai ngôn ngữ), đổi thứ tự lên, xóa kèm hộp xác nhận đều hoạt động; đã xóa câu thử khỏi DB.
+- Chi tiết đơn: đơn mới hiện địa chỉ đầy đủ và 6 câu trả lời; đơn cũ hiện "Chưa cung cấp" và không có mục sàng lọc.
+- Chưa kiểm tra trên trình duyệt: sửa câu hỏi hiện có, công tắc bật/tắt trên hàng, câu hỏi kiểu số có min/max.
