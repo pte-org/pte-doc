@@ -32,4 +32,4 @@ Status: Completed
 - Unit test: `applicationQuestionForm.test.ts` (8) và `formatApplicationAddress.test.ts` (3) đạt. Toàn bộ vendor-web: 1057/1058 test đạt; test còn lại `perf.test.ts` (đo thời gian) lỗi khi chạy cùng lúc với Maven và đạt khi chạy riêng.
 - Trình duyệt (vendor-web, Cài đặt nền tảng): thẻ "Câu hỏi đăng ký" hiển thị 6 câu từ API; thêm câu hỏi (kiểm tra bắt buộc đủ hai ngôn ngữ), đổi thứ tự lên, xóa kèm hộp xác nhận đều hoạt động; đã xóa câu thử khỏi DB.
 - Chi tiết đơn: đơn mới hiện địa chỉ đầy đủ và 6 câu trả lời; đơn cũ hiện "Chưa cung cấp" và không có mục sàng lọc.
-- Chưa kiểm tra trên trình duyệt: sửa câu hỏi hiện có, công tắc bật/tắt trên hàng, câu hỏi kiểu số có min/max.
+- Vòng test cuối: sửa câu hỏi kiểu số (ô min/max hiện đúng giá trị, đổi sang kiểu khác thì ô giới hạn biến mất, Hủy giữ nguyên), công tắc bật/tắt trên hàng, chạm giới hạn 10 câu với thông báo tiếng Việt đều chạy đúng.

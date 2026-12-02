@@ -36,5 +36,5 @@ Status: Completed
 
 - Unit test: `registrationAnswers.test.ts` và `registrationForm.test.ts` (kiểm tra từng kiểu câu hỏi, ánh xạ lỗi server). Toàn bộ tenant-web: 148 file, 1223 test đạt.
 - Trình duyệt (tenant-web, /register): ba nhóm hiển thị đủ; bấm gửi khi trống báo lỗi đúng từng ô, câu không bắt buộc không báo lỗi; chọn tỉnh mở ô phường; nhập năm 1800 rồi rời ô báo "Nhập năm từ 1900 đến năm nay"; mobile 375px không tràn ngang.
-- Chưa kiểm tra trên trình duyệt: nộp đơn thành công qua form (đã kiểm tra bằng API), và bản tiếng Anh của form.
+- Vòng test cuối: nộp đơn thành công qua form thật (địa chỉ, 6 câu trả lời lưu đúng, màn xác nhận hiện) và bản tiếng Anh hiển thị đúng; đã dọn dữ liệu thử.
 - `tsc` và `eslint` sạch cho `features/auth` và `tests/unit/features/auth`.

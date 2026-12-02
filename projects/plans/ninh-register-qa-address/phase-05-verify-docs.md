@@ -20,5 +20,6 @@ Status: Completed
 - [x] Web: tenant-web 1223/1223 test đạt; vendor-web 1057/1058 (`perf.test.ts` chỉ lỗi khi máy đang tải); `tsc` sạch ở tenant-web, vendor-web, api-client; `eslint` sạch ở các thư mục đã sửa.
 - [x] Luồng thủ công: admin cấu hình câu hỏi, người dùng nộp đơn (qua API), admin xem đơn. Email xác nhận và SLA không đổi (đơn thử vẫn tạo thông báo và hiện SLA 72 giờ).
 - Không có tài liệu API riêng cần cập nhật (không tìm thấy tài liệu nhắc `/api/v1/applications`).
-- Chưa kiểm tra: duyệt và từ chối một đơn mới có địa chỉ và câu trả lời (luồng duyệt không bị sửa, chỉ đọc thêm các cột mới; test billing hiện có vẫn đạt).
+- Vòng test cuối (ck:test): duyệt một đơn mới có địa chỉ và câu trả lời thành công (tạo tài khoản host, trang chi tiết vẫn hiện dữ liệu), từ chối cũng đạt; đã dọn người dùng, vai trò, nhật ký, thông báo và tổ chức thử (số liệu về đúng mức ban đầu).
+- Sửa thêm: `TenantApplicationReviewPostgresIntegrationTest` (test Postgres bật theo yêu cầu) thiếu bean `ApplicationAnswerService` sau khi `TenantApplicationService` có thêm phụ thuộc; đã thêm bean giả. Test này chưa chạy được vì cần DB riêng (`lifecycle.test.db.url`), chỉ biên dịch được.
 - Chưa commit: mọi thay đổi còn ở working tree.
