@@ -1,0 +1,81 @@
+# Plan: Thêm địa chỉ và câu hỏi sàng lọc (QA) vào đơn đăng ký tổ chức
+
+Status: Ready
+Date: 2026-12-02
+Mode: Hard
+Test: default
+Owner/slug: Ninh — `ninh-register-qa-address`
+Scope: `pte-api` (`billing`, `tenancy`), `pte-web` (`tenant-web`, `vendor-web`, `api-client`), `pte-doc`
+
+## Mục tiêu
+
+Theo yêu cầu của thầy, đơn đăng ký tổ chức (Host register) chỉ cần: mã số thuế, địa chỉ và vài câu hỏi sàng lọc kiểu
+"xin vào group Facebook" (thành lập năm nào, đang làm gì...). Sau đó bộ phận kiểm định riêng duyệt và báo qua mail như hiện tại.
+
+Đã chốt với người giao việc:
+
+1. **QA phương án B:** admin cấu hình câu hỏi; mỗi đơn lưu bản chụp (snapshot) nội dung câu hỏi lúc nộp; mỗi câu có cờ bắt buộc/không.
+2. **Địa chỉ tách cấp** như hồ sơ tổ chức: Tỉnh/Thành, Phường/Xã (2 cấp), địa chỉ chi tiết.
+3. **Mã số thuế giữ nguyên** (không tra cứu VietQR trong task này).
+4. **Đơn cũ** hiển thị "chưa cung cấp".
+5. **Email và SLA kiểm định giữ nguyên.**
+
+## Scope challenge
+
+### Đã có gì?
+
+- Đơn đăng ký được lưu thẳng trong `Organization` (PENDING); `Organization` **đã có** `address`, `province_code/name`, `ward_code/name`
+  (dùng cho hồ sơ tổ chức). Không cần cột địa chỉ mới.
+- `VietnamLocationService` (danh mục tỉnh/phường có cache) và `resolve(provinceCode, wardCode)` kiểm tra cặp cha-con.
+- Tenant-web có `OrganizationLocationFields` (2 `Select` + hook `useVietnamProvinces/Wards`) nhưng gọi API `/api/v1/locations/vietnam/**`
+  chỉ cho `HOST_ADMIN`, nên người đăng ký chưa đăng nhập **không gọi được**.
+- Gửi đơn công khai `POST /api/v1/applications` có rate-limit; `PUBLIC_PATHS` khớp đường dẫn chính xác.
+- Màn chi tiết đơn ở vendor-web (`ApplicationInfoSections.tsx`), quyền `APPLICATION_READ/REVIEW`.
+- `platform_settings` chỉ chứa chuỗi ≤255 ký tự, không hợp để lưu danh sách câu hỏi, nên dùng bảng riêng.
+
+### Tối thiểu là gì?
+
+- Một bảng mới `application_questions` (cấu hình, song ngữ VI/EN, có kiểu câu hỏi để kiểm tra định dạng) và một cột JSONB `application_answers` trên `organizations` (câu trả lời kèm bản chụp câu hỏi VI/EN và cờ bắt buộc).
+- Hai endpoint công khai chỉ đọc (danh sách câu hỏi đang bật, danh mục tỉnh/phường) và mở rộng `POST /applications`.
+- CRUD câu hỏi cho admin nền tảng.
+- Form đăng ký thêm địa chỉ + câu hỏi; màn chi tiết đơn hiển thị địa chỉ + câu trả lời.
+
+### Không làm (YAGNI)
+
+- Câu hỏi chọn một/nhiều đáp án và tải tệp lên (v1 có 5 kiểu: văn bản ngắn, văn bản dài, số, năm, đường dẫn).
+- Tra cứu mã số thuế tự động.
+- Chấm điểm hay tự động duyệt theo câu trả lời.
+- Đa ngôn ngữ cho nội dung câu hỏi (v1 một nội dung; xem câu hỏi mở).
+
+### Độ phức tạp
+
+Hard: đụng DB, API công khai, hai app web. Chia 5 phase, mỗi phase kiểm chứng độc lập.
+
+## Rủi ro đã biết
+
+- **Endpoint công khai:** danh mục địa lý và câu hỏi phải chỉ đọc, giới hạn tần suất; không trả dữ liệu nội bộ.
+- **Dữ liệu tự do từ người lạ:** giới hạn độ dài, cắt khoảng trắng, hiển thị như văn bản thuần (không HTML) ở màn admin.
+- **Migration:** bảng mới, cột cũ cho phép NULL; đơn cũ không có câu trả lời nên không được làm gãy màn chi tiết.
+- **Nhà cung cấp địa lý lỗi:** danh mục bên thứ ba có thể không tải được; form phải báo lý do thân thiện.
+- **Đổi câu hỏi giữa lúc người dùng điền:** server là nguồn đúng; nộp thiếu câu bắt buộc mới thì trả lỗi rõ và form tải lại danh sách.
+
+## Câu hỏi mở
+
+Đã chốt: câu hỏi song ngữ VI/EN; địa chỉ bắt buộc với mọi đơn mới; màn cấu hình đặt trong "Cài đặt nền tảng"; câu trả lời lưu JSONB.
+Còn mở: thầy chưa chốt bộ câu hỏi, nên migration seed 6 câu gợi ý (xem phase 1) để admin sửa lại.
+
+## Định hướng UI
+
+- **Form đăng ký:** 3 nhóm: Thông tin tổ chức; Địa chỉ (Tỉnh/Thành và Phường/Xã cùng hàng, Địa chỉ chi tiết ở hàng dưới); Về tổ chức của bạn (câu hỏi sàng lọc, một cột, ô nhập đúng kiểu, dấu `*` cho câu bắt buộc, lỗi dưới ô). Không có câu hỏi đang bật thì ẩn nhóm 3.
+- **Cài đặt nền tảng (vendor-web):** thẻ "Câu hỏi đăng ký", mỗi hàng gồm nội dung VI/EN, kiểu, nhãn bắt buộc, công tắc bật/tắt, sửa, xóa; thêm/sửa trong Drawer; đổi thứ tự bằng nút lên/xuống.
+- **Chi tiết đơn (vendor-web):** mục Địa chỉ (một dòng, có nút sao chép) và mục Thông tin sàng lọc (câu hỏi: trả lời theo bản chụp); link mở tab mới với `rel="noopener noreferrer"`; đơn cũ hiện "Chưa cung cấp".
+
+## Phases
+
+| # | Phase | Trạng thái |
+|---|---|---|
+| 1 | [Dữ liệu và quản trị câu hỏi (API)](phase-01-questions-data-admin-api.md) | Pending |
+| 2 | [Gửi đơn: địa chỉ, câu trả lời, endpoint công khai](phase-02-submit-public-endpoints.md) | Pending |
+| 3 | [Form đăng ký (tenant-web)](phase-03-tenant-register-form.md) | Pending |
+| 4 | [Vendor-web: cấu hình câu hỏi và chi tiết đơn](phase-04-vendor-config-and-detail.md) | Pending |
+| 5 | [Kiểm thử và tài liệu](phase-05-verify-docs.md) | Pending |
