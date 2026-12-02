@@ -93,3 +93,24 @@ Còn mở: thầy chưa chốt bộ câu hỏi, nên migration seed 6 câu gợi
 - **Test bổ sung:** `AdminApplicationQuestionControllerTest`, `TenantApplicationPublicEndpointsTest`, `PublicLocationControllerTest`, `SecurityConfigApplicationPublicPathsTest`, `ApplicationSubmissionServiceTest`; web: `RegistrationQuestions`, `ApplicationQuestionRow`, `ApplicationAnswersView` và các test mới của hàm thuần.
 
 Kết quả sau vòng sửa: backend (billing, tenancy, identity, shared) 970 test, chỉ còn 3 lỗi có sẵn ở `BillingOverviewQueriesTest`; tenant-web 1232 test đạt; vendor-web 1070 test đạt; api-client 970 test đạt. Đã thử trên backend thật: thêm, bật/tắt, đổi thứ tự, xóa câu hỏi, chạm giới hạn 10 câu (thông báo tiếng Việt), từ chối một đơn mới có địa chỉ và câu trả lời. Chưa thử: duyệt một đơn mới (tạo tài khoản host, chưa có cách dọn gọn).
+
+## Góp ý nâng cấp form đăng ký (2026-12-02)
+
+Đã đối chiếu từng góp ý với code. **Làm:**
+
+- Nhãn câu hỏi rút thành cụm danh từ ngắn (migration `V72`, chỉ sửa câu còn nguyên chữ seed): "Năm thành lập", "Chương trình đào tạo chính (VD: PTE, IELTS)", "Số học viên hiện tại", "Vai trò của bạn", "Mục đích sử dụng nền tảng", "Website hoặc trang mạng xã hội". Câu "lĩnh vực hoạt động" trùng với Loại tổ chức nên đổi thành "Chương trình đào tạo chính".
+- Đổi "Mã tenant mong muốn" thành "Mã tổ chức mong muốn" (cùng cách gọi với màn admin) và ghi rõ trong gợi ý rằng tên đăng nhập của học viên bắt đầu bằng mã này.
+- Tự gợi ý mã từ tên tổ chức (bỏ dấu, gạch nối, tối đa 32 ký tự); ngừng theo tên khi người dùng tự gõ mã, theo lại khi họ xóa trắng.
+- Câu trả lời ngắn xếp 2 cột, chỉ câu dài chiếm cả hàng; câu dài đưa xuống sau các câu ngắn để không hở ô giữa form.
+- Bỏ placeholder chung "Câu trả lời của bạn" ở ô văn bản; giữ ví dụ cho năm, số, link.
+- Thêm dòng cạnh nút gửi: kết quả xét duyệt sẽ gửi về email công việc.
+
+**Không làm (và lý do):**
+
+- Bỏ chữ in hoa của nhãn: đó là kiểu chung của `FormField` cho mọi form trong app; ghi đè riêng ở đây vi phạm quy ước dùng component chung. Nếu muốn đổi, nên đổi ở `FormField` cho cả hệ thống.
+- Khung tiền tố `pteprep.vn/`: mã tổ chức không phải đường dẫn, chỉ là tiền tố tên đăng nhập của học viên, nên hiển thị như URL sẽ gây hiểu nhầm.
+- Kiểm tra trùng mã theo thời gian thực: cần endpoint công khai trả lời "mã này đã có chưa", cho phép dò mã đang dùng; hiện server vẫn báo trùng ngay tại ô khi gửi.
+- Lời hứa "gửi thông tin đăng nhập" và "xác minh trong 1–2 ngày": hệ thống chưa xác nhận việc gửi thông tin đăng nhập, và thời hạn phản hồi là cài đặt của admin (mặc định 72 giờ), nên chỉ ghi điều chắc chắn đúng.
+- Chọn nhanh dạng chip/pill (quy mô học viên, mục đích sử dụng): cần thêm kiểu câu hỏi "chọn một" có danh sách lựa chọn song ngữ và cách admin cấu hình chúng; để làm riêng nếu cần.
+- Bỏ hay thêm icon cho nhóm ô liên hệ: giữ nguyên, không ảnh hưởng nội dung.
+- Bố cục 2 cột có lộ trình 3 bước hoặc form 2 bước: chờ quyết định hướng; chi tiết lộ trình cần số liệu thật về thời gian xét duyệt.
