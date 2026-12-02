@@ -152,3 +152,9 @@ Thêm kiểu thứ sáu `SINGLE_CHOICE` (không thêm checkbox; select và radio
 - **Màn cấu hình:** chọn kiểu "Chọn một" thì ngăn kéo hiện bộ soạn lựa chọn (hai ô nhãn mỗi dòng, lên/xuống/xóa, thêm tối đa 10); câu mới bắt đầu với hai dòng trống.
 
 Kiểm tra: backend (billing, tenancy, identity, shared) 984 test, 3 lỗi có sẵn của `BillingOverviewQueriesTest`; tenant-web 1275, vendor-web 1085, ui 432, api-client 970 test đạt; typecheck và lint sạch. Trên trình duyệt: server từ chối nhãn và giá trị sai, đơn hợp lệ lưu đúng giá trị và nhãn, chi tiết đơn hiện nhãn, chip chọn được và đổi màu, câu 6 lựa chọn hiện danh sách thả, sửa nhãn giữ nguyên giá trị. Đã dọn dữ liệu thử.
+
+## Tiểu tiết cuối (2026-12-02)
+
+- Nhãn "Chương trình đào tạo chính (VD: PTE, IELTS)" rút thành "Chương trình đào tạo chính" (migration `V74`, chỉ khi còn nguyên chữ seed). Ví dụ không chuyển sang placeholder vì placeholder không còn lưu trong DB; ô này dùng gợi ý mặc định của kiểu văn bản ngắn.
+- Thanh nối ở `RegistrationSteps`: chỉ bước đầu giãn `flex-1`, bước cuối co theo nội dung, nên đường nối chạy tới tận bước 2 và mép phải thẳng hàng với badge "Bước x/2" (đo được cùng vị trí).
+- Đã kiểm tra: kiểu chọn một không chọn sẵn mục nào; lỗi chỉ hiện sau khi gửi và nằm ngay dưới dải chip (`aria-invalid` bật).
