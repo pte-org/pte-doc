@@ -195,3 +195,14 @@ Màn chi tiết Tổ chức (tab "Thông tin tổ chức") có thêm ô **Địa
 - Họ và tên trống (API trả null) → "Chưa cập nhật" xám (trước đó còn làm crash trang vì `.trim()` trên null).
 - Đổi mật khẩu lần đầu: pill "Bắt buộc đổi" (vàng) / "Đã hoàn tất" (xanh). "Thông tin kỹ thuật" → "Định danh".
 - Email, Tên đăng nhập (mono), ID người dùng có nút copy. Nút "Xem hồ sơ đăng ký" thêm `gap-1.5`.
+
+### Cài đặt nền tảng: tách 2 tab
+- `PlatformSettingsPage.tsx`: `PageHeader` + `Tabs variant="minimal"` ("Tham số hệ thống" | "Câu hỏi đăng ký"), nhớ tab đang chọn. Hai panel đều được mount, tab không đang xem chỉ `hidden`, nên chuyển tab không mất thay đổi chưa lưu.
+- `PlatformSettingsView` bỏ header; `ApplicationQuestionsSection` bỏ tiêu đề lặp (đã có tên tab).
+- Chưa làm (góp ý còn lại): card riêng từng nhóm, sticky bar lưu, cột số thẳng trục, chip quy đổi, drag-and-drop thứ tự câu hỏi, xác nhận khi tắt AI.
+
+### Cài đặt nền tảng: 4 nhóm góp ý còn lại
+1. **Lưu:** mỗi nhóm tham số là một card riêng (bỏ accordion); ghi chú "Giá trị mới chỉ áp dụng…" nằm trong card Thương mại; thanh lưu nổi `sticky bottom-4` chỉ hiện khi có thay đổi ("Bạn có N thay đổi chưa lưu" + Hủy + Lưu); "Khôi phục mặc định" lên góc phải, có hộp xác nhận (chỉ điền giá trị, chưa lưu).
+2. **Ô số:** cụm nhập `sm:w-60`, đơn vị `w-32` cố định → đường phân cách thẳng; số căn phải `tabular-nums`; chip quy đổi cho mọi ô thời gian (`settingTimeConversion.ts`: giây→phút, phút→giờ, giờ→ngày; bản đồ đơn vị `PLATFORM_SETTING_TIME_UNITS` tách khỏi presentation vì `useAdminCopy` dịch mọi chuỗi); màu icon theo nhóm (AI xanh dương, Kỳ thi xanh lá, Thương mại hổ phách); hover hàng; vùng cài đặt `max-w-5xl`.
+3. **Câu hỏi:** tay nắm kéo thả + số thứ tự 01–06 (kéo = N lần "chuyển 1 bước" vì API chỉ có move UP/DOWN); icon ↑/↓ cho menu (đã disable ở đầu/cuối); bỏ chữ "Đang hiện trên form", chỉ hiện chip "Đang ẩn"; nhãn `EN`/`VI` trước dòng bản dịch.
+4. **Rào chắn AI:** `offWarning` trên "Chấm thi"/"Chấm luyện tập": tắt → hàng nền `bg-amber-50/40`; bấm Lưu có công tắc này chuyển từ bật sang tắt → hộp xác nhận nêu phạm vi ảnh hưởng.
