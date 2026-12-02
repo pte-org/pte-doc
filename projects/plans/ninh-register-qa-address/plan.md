@@ -127,3 +127,18 @@ Theo lựa chọn của người giao việc, form đăng ký chia hai bước:
 - Logic chuyển bước nằm trong hàm thuần `resolveStepAction` và `stepForFailure` (có test); hook chỉ thực thi kết quả.
 
 Kiểm tra: test auth của tenant-web 96 đạt; trên trình duyệt: Tiếp tục khi bước 1 trống giữ ở bước 1 và báo lỗi, sang bước 2 đúng, gửi khi chưa trả lời giữ ở bước 2 và báo 5 câu bắt buộc, Quay lại giữ dữ liệu, gửi thành công, trùng tên quay về bước 1 báo lỗi tại ô tên; mobile 375px không tràn ngang. Đã dọn dữ liệu thử.
+
+## Tinh chỉnh bước 2 và placeholder cấu hình được (2026-12-02)
+
+Theo hai góp ý tiếp theo, đã đối chiếu với code và làm:
+
+- **Placeholder do admin cấu hình:** migration `V73` thêm `placeholder_vi` và `placeholder_en` (tối đa 120 ký tự, cho phép trống) vào `application_questions`, seed ví dụ cho 6 câu mặc định. Ngăn kéo thêm/sửa câu hỏi có hai ô nhập ví dụ. API công khai và admin trả về hai trường này. Không lưu vào bản chụp câu trả lời vì chỉ dùng khi điền form.
+- **Placeholder dự phòng theo kiểu** khi chưa cấu hình: TEXT "Nhập câu trả lời...", LONG_TEXT "Nhập mô tả chi tiết...", NUMBER "Nhập số...", YEAR "VD: 2015", URL "https://...". Chỉ dùng ngôn ngữ đang hiển thị, không mượn ví dụ của ngôn ngữ kia.
+- **Chia cột tự động** (`fullWidthQuestionIds`): LONG_TEXT, URL và nhãn dài hơn 45 ký tự luôn chiếm cả hàng; các câu ngắn liên tiếp đi cặp, cụm lẻ thì câu cuối là TEXT sẽ giãn cả hàng, NUMBER hoặc YEAR giữ nửa hàng; lưới dùng `items-start`.
+- **Nhãn:** thêm hai tùy chọn mặc định tắt cho `FormField`, `Input`, `Select`, `Textarea`: `plainLabel` (chữ thường, đậm nhẹ) và `labelHint` (ghi chú xám như "(không bắt buộc)"). Các form khác không đổi. Cụm "(không bắt buộc)" hoặc "(optional)" admin lỡ gõ cuối câu hỏi được lọc để không hiện đúp.
+- **Ô nhập:** YEAR tối đa 4 chữ số, NUMBER chỉ chữ số (và dấu trừ đầu), cả hai `inputMode="numeric"` và lọc ký tự khi gõ; URL dùng `type="url"`; LONG_TEXT 4 dòng.
+- **Khung tĩnh:** "Bước x/2" cùng hàng tiêu đề, nhãn bước 1 chữ thường, bỏ icon email, "(không bắt buộc)" cho số điện thoại, dòng "Đã có tài khoản? Đăng nhập" ở đáy thẻ.
+
+Không làm: `select`, `radio`, `checkbox`; để cân nhắc riêng (xem phản hồi trong cuộc trao đổi: nên thêm một kiểu "chọn một" nếu thầy chốt các câu mang tính phân loại).
+
+Kiểm tra: backend (billing, tenancy, identity, shared) 974 test, 3 lỗi có sẵn; tenant-web 1266, vendor-web 1072, ui 432, api-client 970 test đạt; typecheck và lint sạch. Trên trình duyệt: cả hai bước hiển thị đúng bảng quy tắc, bộ lọc ký tự số hoạt động, sửa ví dụ trong màn quản trị phản ánh ngay ở API công khai (đã khôi phục giá trị gốc).
