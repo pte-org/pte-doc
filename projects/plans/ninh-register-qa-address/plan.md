@@ -181,3 +181,11 @@ Tinh chỉnh tiếp (2026-12-03): thêm khoảng cách dưới mốc "Đã tiế
 ## Hồ sơ đăng ký trên màn Tổ chức (2026-12-03)
 
 Màn chi tiết Tổ chức (tab "Thông tin tổ chức") có thêm ô **Địa chỉ** trong nhóm Tổ chức (dưới Mã số thuế) và nút **Xem hồ sơ đăng ký** ở góc tiêu đề, dẫn tới đơn đăng ký gốc. Không có thẻ riêng và không hiện câu trả lời ở đây (xem ở màn đơn). Không đổi API: tổ chức và đơn đăng ký dùng chung mã định danh nên màn Tổ chức gọi API đơn đăng ký có sẵn (`applicationRecordOf`). Ô địa chỉ và nút ẩn khi không có gì để hiện (tổ chức do admin tạo trực tiếp, tổ chức nộp đơn trước khi có địa chỉ và câu hỏi) hoặc khi người xem không có quyền đọc đơn. Địa chỉ là bản chụp lúc nộp đơn, không phải địa chỉ hiện tại Host tự sửa.
+
+## Chi tiết tổ chức (vendor-web): đồng bộ giao diện với màn hồ sơ đăng ký
+
+- `PageHeader` (tên + trạng thái + chip mã tổ chức + nút "Xem hồ sơ đăng ký"), bỏ card bao ngoài; `Tabs variant="minimal"` chỉ hiện khi có hơn một tab; bỏ tiêu đề lặp "Thông tin tổ chức".
+- Loại tổ chức hiện nhãn (`organizationType.ts`, nhận cả `training-center` lẫn `TRAINING_CENTER`), giới hạn hiện "50 học viên" (`tenantInfoCopy.ts`).
+- Lưới 2 cột: Loại tổ chức | Mã số thuế (copy); Địa chỉ full-width; ID tổ chức | Mã tổ chức (copy) ở cuối. Nhãn sentence-case, giá trị `font-medium text-slate-900`, icon ở tiêu đề mục (`TenantInfoSections.tsx`).
+- `CopyButton` tách dùng chung với màn hồ sơ. Không làm thanh dùng/giới hạn vì backend chưa có số học viên đang hoạt động (`seatsUsed` là placeholder).
+- Test: vendor-web 1121 pass, tsc/eslint sạch.
