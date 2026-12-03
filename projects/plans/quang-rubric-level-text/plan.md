@@ -35,8 +35,8 @@ the admin want to:
 | 2 | [Computed traits read their thresholds from the version](phase-02-computed-thresholds.md) | pte-api | ✅ |
 | 3 | [Every reader of level texts uses the version; scoring prompts follow activation](phase-03-level-readers.md) | pte-api | ✅ |
 | 4 | [Read API and api-client types](phase-04-api-contract.md) | pte-api, pte-web | ✅ |
-| 5 | [Version editor laid out like the detail screen](phase-05-editor-ui.md) | pte-web | ⬜ |
-| 6 | [Simulator, verification and report](phase-06-verification.md) | all | ⬜ |
+| 5 | [Version editor laid out like the detail screen](phase-05-editor-ui.md) | pte-web | ✅ |
+| 6 | [Simulator, verification and report](phase-06-verification.md) | all | 🟡 |
 
 Phase 2 and 3 depend on 1 and are independent of each other. Phase 4 depends on 1 (the read API also needs 3's
 effective levels). Phase 5 needs the contract of phase 4. Phase 6 closes.

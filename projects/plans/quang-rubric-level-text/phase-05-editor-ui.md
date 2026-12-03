@@ -1,6 +1,6 @@
 # Phase 5: version editor laid out like the detail screen
 
-Repo: pte-web (vendor-web `features/scoringrubric`) · Depends on: phase 4 · Status: 🟡
+Repo: pte-web (vendor-web `features/scoringrubric`) · Depends on: phase 4 · Status: ✅
 
 ## Goal
 

@@ -1,6 +1,6 @@
 # Phase 6: simulator, verification and report
 
-Repo: all · Depends on: phases 1–5 · Status: ⬜
+Repo: all · Depends on: phases 1–5 · Status: 🟡
 
 ## Goal
 
