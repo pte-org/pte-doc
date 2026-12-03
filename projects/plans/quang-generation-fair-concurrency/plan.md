@@ -33,8 +33,8 @@
 ## Quyết định thiết kế
 
 1. Giữ key toàn hệ thống: không đổi dữ liệu, không đổi biến môi trường; chỉ đổi nhãn, mô tả.
-2. Key mỗi lô mới, migration `V72` seed 3 (setting mới phải seed; đọc setting thiếu làm transaction rollback-only).
-3. `V72` cũng: xoá setting `question_generation_max_items_per_job`; nới CHECK `requested_count` thành 1–500 (trần một
+2. Key mỗi lô mới, migration `V77` seed 3 (setting mới phải seed; đọc setting thiếu làm transaction rollback-only).
+3. `V77` cũng: xoá setting `question_generation_max_items_per_job`; nới CHECK `requested_count` thành 1–500 (trần một
    lô, `MAX_ITEMS_PER_BATCH_HARD_LIMIT`).
 4. Mỗi lô dùng giá trị mới ở chỗ chia, chỗ tạo lô (job `QUEUED` ban đầu) và `topUp`. Toàn hệ thống chỉ dùng ở
    `claimNext`.
@@ -47,7 +47,7 @@
 
 | # | Phase | Trạng thái |
 |---|---|---|
-| 1 | [Backend: cài đặt mỗi lô, tự chia, chia đều, V72](phase-01-backend.md) | 🟡 |
+| 1 | [Backend: cài đặt mỗi lô, tự chia, chia đều, V77](phase-01-backend.md) | 🟡 |
 | 2 | [vendor-web: bỏ "Mỗi lần tạo", hai ô luồng, nhãn, gợi ý](phase-02-settings-ui.md) | 🟡 |
 
 ## Lưu ý vận hành

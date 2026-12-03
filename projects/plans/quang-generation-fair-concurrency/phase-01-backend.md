@@ -16,7 +16,7 @@ Repo: pte-api · Phụ thuộc: — · Trạng thái: ✅ (chờ người dùng 
   `created_at`, `batch_seq`, `id`.
 - Lưu cài đặt: `GenerationConcurrencyRule` (mỗi lô ≤ toàn hệ thống), mã lỗi trong `BillingConstants`.
 - `AiStatusResponse.Limits` + `AiOverviewService`: bỏ `maxItemsPerJob`, thêm `maxConcurrentJobsPerBatch`.
-- `V72__question_generation_concurrency_per_batch.sql`: seed key mới, xoá key "mỗi lần tạo", nới CHECK
+- `V77__question_generation_concurrency_per_batch.sql`: seed key mới, xoá key "mỗi lần tạo", nới CHECK
   `requested_count` 1–500. Áp tay vào DB local (local-schema).
 
 ## Test
@@ -28,7 +28,7 @@ Repo: pte-api · Phụ thuộc: — · Trạng thái: ✅ (chờ người dùng 
 
 ## Trạng thái chất lượng
 
-- [x] Cài đặt + V72 (đã áp tay vào DB local)
+- [x] Cài đặt + V77 (đã áp tay vào DB local)
 - [x] Tự chia + chia đều
 - [x] Rule
 - [x] Test: 201 test liên quan xanh; full suite 6078 test, 6 lỗi đều có sẵn (`EXPIRING_SOON_DAYS` ×4,
