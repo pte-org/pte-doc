@@ -19,7 +19,7 @@ User request (paraphrased):
 
 This brainstorm is **incremental on top of an already-shipped feature**:
 
-- **Backend + frontend v1:** `projects/plans/quang-examiner-assignment-score-selection/`
+- **Backend + frontend v1:** `plans/quang-examiner-assignment-score-selection/`
   - `phase-01-scoring-foundation.md` — schema, entities
   - `phase-02-host-assignment.md` — host previews/commits examiner assignments
   - **`phase-03-examiner-workflow.md` — examiner queue + blind scoring UI** ✅ shipped

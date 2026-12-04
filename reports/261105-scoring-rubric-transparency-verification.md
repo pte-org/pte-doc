@@ -1,6 +1,6 @@
 # Báo cáo xác minh: Rubric chấm điểm minh bạch và cấu hình được
 
-Ngày: 2026-11-05. Kế hoạch: `pte-doc/projects/plans/quang-scoring-rubric-transparency` (Phase 1-11).
+Ngày: 2026-11-05. Kế hoạch: `pte-doc/plans/quang-scoring-rubric-transparency` (Phase 1-11).
 Nhánh: `quang/feat/maintain-v2` ở `pte-api`, `pte-web`, `pte-practice`, `pte-doc` (Phase 1-10 đã commit; worktree sạch lúc kiểm tra).
 Số liệu máy đọc: [assets/261105-scoring-rubric-transparency-verification/phase11-final-verification-summary.json](assets/261105-scoring-rubric-transparency-verification/phase11-final-verification-summary.json)
 (cùng thư mục có tóm tắt surefire của Phase 8, 9). Không lưu log thô.

@@ -1,6 +1,6 @@
 # Verification: Section-level timing for Reading and Listening
 
-Date: 2026-11-29 · Plan: `projects/plans/quang-template-section-timing/plan.md` · Branch: `quang/feat/maintain-v3` (pte-api,
+Date: 2026-11-29 · Plan: `plans/quang-template-section-timing/plan.md` · Branch: `quang/feat/maintain-v3` (pte-api,
 pte-web), not committed.
 
 ## What changed

@@ -57,9 +57,9 @@ cách quy đổi điểm thô sang 10–90. Bảng CEFR ở trang 11 là hình, 
 
 ### 3.1. Tầng 1 — chấm từng câu, thang 0–100
 
-**Câu khách quan** — [Hệ thống] [ObjectiveScoringService.java](../../../pte-api/app/src/main/java/com/pte/scoring/internal/service/objective/ObjectiveScoringService.java),
-[OptionAnswerScorer.java](../../../pte-api/app/src/main/java/com/pte/scoring/internal/service/objective/OptionAnswerScorer.java),
-[ReferenceAnswerScorer.java](../../../pte-api/app/src/main/java/com/pte/scoring/internal/service/objective/ReferenceAnswerScorer.java):
+**Câu khách quan** — [Hệ thống] [ObjectiveScoringService.java](../../pte-api/app/src/main/java/com/pte/scoring/internal/service/objective/ObjectiveScoringService.java),
+[OptionAnswerScorer.java](../../pte-api/app/src/main/java/com/pte/scoring/internal/service/objective/OptionAnswerScorer.java),
+[ReferenceAnswerScorer.java](../../pte-api/app/src/main/java/com/pte/scoring/internal/service/objective/ReferenceAnswerScorer.java):
 
 | Dạng bài | Công thức |
 |---|---|
@@ -74,11 +74,11 @@ cách quy đổi điểm thô sang 10–90. Bảng CEFR ở trang 11 là hình, 
 
 | Dạng bài | Công thức điểm câu (`rawScore`) |
 |---|---|
-| Read Aloud | `pronunciation = 0.4·accuracy + 0.2·fluency + 0.2·prosody + 0.2·completeness` (không có prosody: `0.5 / 0.25 / 0.25`); completeness = tỉ lệ từ của đoạn văn được nói ra ([PronunciationFormula.java](../../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/azure/PronunciationFormula.java), [ReadAloudScorer.java:62](../../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/azure/ReadAloudScorer.java#L62)) |
-| Repeat Sentence | `(content + pronunciation + fluency) / 3`; content = F1 giữa câu gốc và lời nói, so khớp có thứ tự ([RepeatSentenceScorer.java:47](../../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/azure/RepeatSentenceScorer.java#L47), [TokenAlignment.java](../../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/speech/TokenAlignment.java)) |
+| Read Aloud | `pronunciation = 0.4·accuracy + 0.2·fluency + 0.2·prosody + 0.2·completeness` (không có prosody: `0.5 / 0.25 / 0.25`); completeness = tỉ lệ từ của đoạn văn được nói ra ([PronunciationFormula.java](../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/azure/PronunciationFormula.java), [ReadAloudScorer.java:62](../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/azure/ReadAloudScorer.java#L62)) |
+| Repeat Sentence | `(content + pronunciation + fluency) / 3`; content = F1 giữa câu gốc và lời nói, so khớp có thứ tự ([RepeatSentenceScorer.java:47](../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/azure/RepeatSentenceScorer.java#L47), [TokenAlignment.java](../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/speech/TokenAlignment.java)) |
 | Answer Short Question | khớp đáp án 100, không khớp 0 |
-| DI, RL, RTS, SGD | trung bình `content` (Gemini) + `fluency` (Azure) + `prosody` (Azure) ([GeminiSpeakingScorer.java:105](../../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/gemini/scorer/GeminiSpeakingScorer.java#L105)) |
-| SWT, WE, SST | trung bình cộng các tiêu chí, mỗi tiêu chí 0–100 ([GeminiWritingScorer.java:107](../../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/gemini/scorer/GeminiWritingScorer.java#L107)) |
+| DI, RL, RTS, SGD | trung bình `content` (Gemini) + `fluency` (Azure) + `prosody` (Azure) ([GeminiSpeakingScorer.java:105](../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/gemini/scorer/GeminiSpeakingScorer.java#L105)) |
+| SWT, WE, SST | trung bình cộng các tiêu chí, mỗi tiêu chí 0–100 ([GeminiWritingScorer.java:107](../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/gemini/scorer/GeminiWritingScorer.java#L107)) |
 
 Tiêu chí của các dạng viết: SWT = content, form, grammar, vocabulary; WE = content, form, development, grammar,
 general_linguistic_range, vocabulary, spelling; SST = content, form, grammar, vocabulary, spelling.
@@ -86,15 +86,15 @@ general_linguistic_range, vocabulary, spelling; SST = content, form, grammar, vo
 ### 3.2. Tầng 2 — chọn nguồn điểm
 
 [Hệ thống] Với câu chấm bằng AI, Host chọn điểm **AI** hoặc điểm **Examiner** (giám khảo nhập 0–100)
-cho từng câu ([ScoreSourceSelectionService.java](../../../pte-api/app/src/main/java/com/pte/scoring/internal/service/selection/ScoreSourceSelectionService.java)).
+cho từng câu ([ScoreSourceSelectionService.java](../../pte-api/app/src/main/java/com/pte/scoring/internal/service/selection/ScoreSourceSelectionService.java)).
 Câu chấm bằng AI mà chưa được chọn nguồn thì **chặn publish**
-([ScoringReviewReadQueryService.java](../../../pte-api/app/src/main/java/com/pte/scoring/internal/service/review/ScoringReviewReadQueryService.java), hàm `blockingReason`;
-[ReportPublishService.java](../../../pte-api/app/src/main/java/com/pte/reporting/internal/service/ReportPublishService.java)).
+([ScoringReviewReadQueryService.java](../../pte-api/app/src/main/java/com/pte/scoring/internal/service/review/ScoringReviewReadQueryService.java), hàm `blockingReason`;
+[ReportPublishService.java](../../pte-api/app/src/main/java/com/pte/reporting/internal/service/ReportPublishService.java)).
 Màn hình xem trước của Host dùng tạm điểm AI cho câu chưa chọn; báo cáo đã publish thì không.
 
 ### 3.3. Tầng 3 — quy đổi 10–90
 
-[Hệ thống] [ScoreAggregationService.java](../../../pte-api/app/src/main/java/com/pte/reporting/internal/service/ScoreAggregationService.java):
+[Hệ thống] [ScoreAggregationService.java](../../pte-api/app/src/main/java/com/pte/reporting/internal/service/ScoreAggregationService.java):
 
 ```
 avgRaw(dạng bài) = Σ điểm các câu đã có điểm / (số câu đã có điểm + số câu bỏ trống)
@@ -160,7 +160,7 @@ Mức độ: **Cao** = làm sai lệch điểm câu một cách có hệ thống
 
 - [Pearson] Content = 0 hoặc Form = 0 thì cả câu không có điểm (P5). Với Speaking, Content = 0 thì không chấm tiếp (P6).
 - [Hệ thống] Không có nhánh nào đưa điểm câu về 0 khi Content = 0. Với dạng viết, Form không đạt chỉ làm tiêu chí form bằng 0
-  ([FormCheck.java](../../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/gemini/FormCheck.java) `score()`),
+  ([FormCheck.java](../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/gemini/FormCheck.java) `score()`),
   rồi vẫn lấy trung bình với các tiêu chí còn lại.
 - Ví dụ:
   - Essay 50 chữ, sáu tiêu chí còn lại mỗi tiêu chí 70 → hệ thống cho `(0 + 6×70) / 7 = 60`, Pearson cho 0.
@@ -170,7 +170,7 @@ Mức độ: **Cao** = làm sai lệch điểm câu một cách có hệ thống
 ### L2. Speaking mở không chấm Pronunciation — **Cao**
 
 - [Pearson] DI, RL, RTS, SGD chấm Content, **Pronunciation**, Oral Fluency (trang 18–31).
-- [Hệ thống] Chấm `content + fluency + prosody` ([GeminiSpeakingScorer.java:91-105](../../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/gemini/scorer/GeminiSpeakingScorer.java#L91-L105)).
+- [Hệ thống] Chấm `content + fluency + prosody` ([GeminiSpeakingScorer.java:91-105](../../pte-api/app/src/main/java/com/pte/scoring/internal/vendor/gemini/scorer/GeminiSpeakingScorer.java#L91-L105)).
   Azure trả về `accuracy` (độ chính xác phát âm) nhưng nhánh này không dùng. Prosody đo nhịp điệu và ngữ điệu, phần lớn
   trùng với Oral Fluency.
 - Thêm một điểm không nhất quán: khi Azure không trả về prosody, DI và RL tính prosody = 0 (vẫn chia 3), còn RTS và SGD chỉ
@@ -283,7 +283,7 @@ trong snapshot báo cáo nên không bị ảnh hưởng.
 
 ## 10. Cập nhật 2026-11-05: trạng thái xử lý
 
-Phần này được thêm sau khi hoàn tất kế hoạch `pte-doc/projects/plans/quang-scoring-rubric-transparency`. Nội dung mục 1-9 ở trên
+Phần này được thêm sau khi hoàn tất kế hoạch `pte-doc/plans/quang-scoring-rubric-transparency`. Nội dung mục 1-9 ở trên
 giữ nguyên như bản ngày 2026-11-04; xác minh chi tiết ở [261105-scoring-rubric-transparency-verification.md](261105-scoring-rubric-transparency-verification.md).
 
 | Lệch | Phase sửa | Trạng thái | Phần còn lại |

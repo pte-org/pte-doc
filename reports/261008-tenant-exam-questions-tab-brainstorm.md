@@ -1,7 +1,7 @@
 # Brainstorm: Tenant Exam detail actions and Questions tab
 
 **Date:** 2026-10-08
-**Related plan:** `projects/plans/quang-tenant-exam-ui-decomposition/`
+**Related plan:** `plans/quang-tenant-exam-ui-decomposition/`
 **Status:** Direction approved by user; ready for planning
 
 ## Ideas Explored

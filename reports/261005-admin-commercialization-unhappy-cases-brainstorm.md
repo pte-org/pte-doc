@@ -31,9 +31,9 @@ Chỉ kiểm thử UI sẽ bỏ sót transaction và race. Chỉ gọi API sẽ 
 
 ## Tài liệu bàn giao
 
-- [Ma trận 45 unhappy cases](../../projects/plans/quang-admin-commercialization-unhappy-cases/unhappy-cases.md): 12 APP, 12 PLN, 15 LIC, 6 COM; có nguồn, cách test, expected và trạng thái bằng chứng.
-- [Spec của task kiểm thử](../../projects/plans/quang-admin-commercialization-unhappy-cases/spec.md): acceptance criteria và các quyết định nghiệp vụ còn mở.
-- [Giải pháp cho 45 case](../../projects/plans/quang-admin-commercialization-unhappy-cases/solutions.md): phương án UI/backend, acceptance, trade-off snapshot/transaction/delivery và thứ tự triển khai đề xuất; chưa phê duyệt sửa code.
+- [Ma trận 45 unhappy cases](../plans/quang-admin-commercialization-unhappy-cases/unhappy-cases.md): 12 APP, 12 PLN, 15 LIC, 6 COM; có nguồn, cách test, expected và trạng thái bằng chứng.
+- [Spec của task kiểm thử](../plans/quang-admin-commercialization-unhappy-cases/spec.md): acceptance criteria và các quyết định nghiệp vụ còn mở.
+- [Giải pháp cho 45 case](../plans/quang-admin-commercialization-unhappy-cases/solutions.md): phương án UI/backend, acceptance, trade-off snapshot/transaction/delivery và thứ tự triển khai đề xuất; chưa phê duyệt sửa code.
 
 ## Câu hỏi mở
 

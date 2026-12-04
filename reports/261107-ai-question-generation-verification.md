@@ -359,7 +359,7 @@ GET /api/v1/question-generation/jobs/{jobId}
 Add to "Current work snapshot (2026-11-07)":
 
 ```markdown
-- AI question generation plan (pte-doc/projects/plans/quang-ai-question-generation/): 
+- AI question generation plan (pte-doc/plans/quang-ai-question-generation/): 
   - Phases 1–4 complete (foundation, text types, rubric review, vendor UI)
   - Phases 5–7 partial: building blocks (Kokoro, AudioDuration, Chart, multiVoice) exist; 
     **PIPELINE WIRING FOR MEDIA SYNTHESIS INCOMPLETE** (after review→before save step missing)

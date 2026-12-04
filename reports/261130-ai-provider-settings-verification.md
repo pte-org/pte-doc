@@ -1,7 +1,7 @@
 # Verification: AI providers, models and keys set by the admin
 
 Date: 2026-11-30
-Plan: [quang-ai-model-settings](../../projects/plans/quang-ai-model-settings/plan.md) (revision 3)
+Plan: [quang-ai-model-settings](../plans/quang-ai-model-settings/plan.md) (revision 3)
 Branch: `quang/feat/maintain-v3` (pte-api, pte-web, pte-doc), after merging `origin/dev`
 Scope decided by the user: unit tests run; the ck:quality gate skipped for every phase.
 

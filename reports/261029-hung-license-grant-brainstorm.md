@@ -1,7 +1,7 @@
 # Brainstorm: Admin cấp gói theo hợp đồng thay cho Host nhập mã
 
 **Date:** 2026-10-29
-**Spec:** [plans/hung-license-grant/spec.md](../../projects/plans/hung-license-grant/spec.md)
+**Spec:** [plans/hung-license-grant/spec.md](../plans/hung-license-grant/spec.md)
 **Tiền đề:** [261029-hung-license-grant-renewal.md](261029-hung-license-grant-renewal.md)
 
 ## Ideas Explored

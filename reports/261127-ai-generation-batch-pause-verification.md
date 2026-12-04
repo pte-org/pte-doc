@@ -1,6 +1,6 @@
 # Kiểm tra: tạm dừng và tiếp tục lô sinh đề AI
 
-**Ngày:** 2026-11-27 · **Plan:** [quang-ai-generation-batch-pause](../../projects/plans/quang-ai-generation-batch-pause/plan.md)
+**Ngày:** 2026-11-27 · **Plan:** [quang-ai-generation-batch-pause](../plans/quang-ai-generation-batch-pause/plan.md)
 
 ## Kết luận
 
@@ -52,7 +52,7 @@ Phase 01–06 đã xong và qua test tự động. Phase 07 còn **kiểm tra ta
 
 ## Chưa kiểm tra
 
-Các kịch bản 1–5 của [phase 07](../../projects/plans/quang-ai-generation-batch-pause/phase-07-verification-and-docs.md):
+Các kịch bản 1–5 của [phase 07](../plans/quang-ai-generation-batch-pause/phase-07-verification-and-docs.md):
 - dừng khi 3 luồng đang viết
 - chặn tạo lô mới
 - tiếp tục cho đủ câu

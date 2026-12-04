@@ -117,7 +117,7 @@ Recovery command, if needed after confirming the target worktree is unchanged:
 
 ```powershell
 git -C D:/GitHub/pte-org/pte-app apply --binary `
-  D:/GitHub/pte-org/pte-doc/plans/reports/assets/261029-quang-host-exam-app-preview-preflight/pte-app-security-flag-before-discard.patch
+  D:/GitHub/pte-org/pte-doc/reports/assets/261029-quang-host-exam-app-preview-preflight/pte-app-security-flag-before-discard.patch
 ```
 
 The patch is deliberately stored outside `pte-app`; it does not contain

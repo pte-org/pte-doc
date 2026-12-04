@@ -125,7 +125,7 @@ sequenceDiagram
 ## 6. Tạo đề theo lô (batch, plan `quang-batch-question-generation`)
 
 Bật bằng `QUESTION_GEN_BATCH_ENABLED=true` (mặc định `false`). Hợp đồng API cho FE:
-`pte-doc/projects/plans/quang-batch-question-generation/reports/fe-api-contract.md`; triển khai/rollback:
+`pte-doc/plans/quang-batch-question-generation/reports/fe-api-contract.md`; triển khai/rollback:
 `pte-doc/projects/runbooks/batch-question-generation-rollout.md`.
 
 ```

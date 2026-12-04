@@ -1,6 +1,6 @@
 # Rubric level texts and thresholds: verification
 
-Date: 2026-12-03 · Plan: `projects/plans/quang-rubric-level-text/` · Branch: `quang/feat/maintain-v4`
+Date: 2026-12-03 · Plan: `plans/quang-rubric-level-text/` · Branch: `quang/feat/maintain-v4`
 
 ## Constraint
 

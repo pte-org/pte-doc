@@ -168,4 +168,4 @@ Chrome: **giữ nguyên như mockup**, kể cả các badge chưa có nguồn d�
 
 ## Next
 
-→ `/ck:plan pte-doc/projects/plans/quang-exam-ui-design-system/spec.md`
+→ `/ck:plan pte-doc/plans/quang-exam-ui-design-system/spec.md`

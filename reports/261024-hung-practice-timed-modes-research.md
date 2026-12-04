@@ -1,7 +1,7 @@
 # Research: Practice timed / untimed modes
 
 **Date:** 2026-10-24
-**Spec:** [../hung-practice-timed-modes/spec.md](../../projects/plans/hung-practice-timed-modes/spec.md)
+**Spec:** [../hung-practice-timed-modes/spec.md](../plans/hung-practice-timed-modes/spec.md)
 **Inputs:** builder check, Primary researcher, Alternative researcher (read-only code review of `pte-api` and `pte-practice` on `hung/feat/practice-revamp`).
 
 ## Verdicts

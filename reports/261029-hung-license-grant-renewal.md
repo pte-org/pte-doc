@@ -2,7 +2,7 @@
 
 **Ngày:** 2026-10-29
 **Người đề xuất:** Hung
-**Trạng thái:** Đã tách (2026-10-30). Phần Admin cấp gói theo hợp đồng chuyển sang [plan 261029-hung-license-grant](../../projects/plans/hung-license-grant/plan.md). Gia hạn nối tiếp cho PayOS: **bỏ**, mua thêm là gói mới chạy ngay. Thu hồi theo gói và nhắc hạn: để đợt sau.
+**Trạng thái:** Đã tách (2026-10-30). Phần Admin cấp gói theo hợp đồng chuyển sang [plan 261029-hung-license-grant](../plans/hung-license-grant/plan.md). Gia hạn nối tiếp cho PayOS: **bỏ**, mua thêm là gói mới chạy ngay. Thu hồi theo gói và nhắc hạn: để đợt sau.
 **Phạm vi repo:** pte-api (billing, session, notification), pte-web (tenant-web, vendor-web, api-client)
 
 ---

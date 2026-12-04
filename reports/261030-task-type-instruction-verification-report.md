@@ -1,6 +1,6 @@
 # Task-type instruction — verification report
 
-**Date:** 2026-10-30 · **Plan:** `pte-doc/projects/plans/quang-task-type-instruction/` · **Branches:** pte-api `quang/feat/maintain-v2`, pte-web `quang/feat/maintain-v2`, pte-app `quang/maintain-v2` (uncommitted)
+**Date:** 2026-10-30 · **Plan:** `pte-doc/plans/quang-task-type-instruction/` · **Branches:** pte-api `quang/feat/maintain-v2`, pte-web `quang/feat/maintain-v2`, pte-app `quang/maintain-v2` (uncommitted)
 
 ## Result
 

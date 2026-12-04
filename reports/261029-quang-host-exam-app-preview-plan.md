@@ -1,13 +1,13 @@
 # Host xem thử kỳ thi trên PTE App — kế hoạch triển khai
 Ngày: 2026-10-29. Người yêu cầu: Quang.
 Trạng thái: chỉ lập kế hoạch; chưa code, chưa discard, chưa thay DB.
-Master: [plan.json](../../projects/plans/quang-host-exam-app-preview/plan.json). 5 phase, 32 bước.
+Master: [plan.json](../plans/quang-host-exam-app-preview/plan.json). 5 phase, 32 bước.
 
 ## Bộ bàn giao cho agent triển khai
 
-Đọc theo thứ tự: [hướng dẫn triển khai chi tiết](../../projects/plans/quang-host-exam-app-preview/quang-agent-handoff.md),
-[bảng nghiệm thu](../../projects/plans/quang-host-exam-app-preview/quang-acceptance-matrix.md),
-[file manifest](../../projects/plans/quang-host-exam-app-preview/quang-execution-file-manifest.md), rồi master và từng phase JSON.
+Đọc theo thứ tự: [hướng dẫn triển khai chi tiết](../plans/quang-host-exam-app-preview/quang-agent-handoff.md),
+[bảng nghiệm thu](../plans/quang-host-exam-app-preview/quang-acceptance-matrix.md),
+[file manifest](../plans/quang-host-exam-app-preview/quang-execution-file-manifest.md), rồi master và từng phase JSON.
 Handoff là hợp đồng chi tiết đã rà source; các quyết định bên dưới được làm rõ ở đó.
 Thông tin nguồn được kiểm tra ngày 2026-10-29, agent phải đối chiếu lại khi bắt đầu.
 

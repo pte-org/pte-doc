@@ -85,4 +85,4 @@ Các mâu thuẫn cần reconcile bổ sung: guide Program thuộc Organization 
 
 Independent red-team/code-review: **APPROVED cho phạm vi bản kế hoạch** sau khi sửa mapping US-03/US-04 và làm rõ recovery TBD khác với mục tiêu RPO/RTO đã chốt. Không còn finding MEDIUM/HIGH/BLOCKER trong bản được review. Đây không phải quality approval cho guide hoặc sơ đồ tương lai; các phase vẫn planned, quality chưa đánh giá và testing chưa bắt đầu.
 
-Spec: `projects/plans/quang-srs-erd-chen-rework/spec.md`. Plan cùng thư mục. Chỉ triển khai tài liệu và bộ sơ đồ sau khi chuyển sang bước thực hiện; không có thay đổi database/API trong kế hoạch này.
+Spec: `plans/quang-srs-erd-chen-rework/spec.md`. Plan cùng thư mục. Chỉ triển khai tài liệu và bộ sơ đồ sau khi chuyển sang bước thực hiện; không có thay đổi database/API trong kế hoạch này.

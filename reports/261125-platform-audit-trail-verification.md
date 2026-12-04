@@ -1,6 +1,6 @@
 # Platform audit trail — verification report
 
-Date: 2026-11-25. Plan: `pte-doc/projects/plans/quang-platform-audit-trail/`. Branch: `quang/feat/maintain-v3` (pte-api, pte-web).
+Date: 2026-11-25. Plan: `pte-doc/plans/quang-platform-audit-trail/`. Branch: `quang/feat/maintain-v3` (pte-api, pte-web).
 
 ## Scope delivered
 

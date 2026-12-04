@@ -1,7 +1,7 @@
 # Practice on-demand AI scoring: verification
 
 Date: 2026-11-12
-Plan: `pte-doc/projects/plans/quang-practice-on-demand-ai-scoring/`
+Plan: `pte-doc/plans/quang-practice-on-demand-ai-scoring/`
 
 ## What changed
 

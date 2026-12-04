@@ -17,7 +17,7 @@
 - Rewrite `pte-app`'s exam-flow code fully; do not reuse old `core/`/`features/` code (old code stays only as a pattern reference).
 - Offline-outbox (Drift/SQLite-backed local queue + background sync) ships as part of Milestone 1, not deferred — this is the phase that gates every other task-type screen's submit path.
 - Timer is poll-only against the confirmed `TimerStateResponse` contract.
-- Planning artifacts (this report, `spec.md`, and the `ck:plan` output) live in the `pte-doc` repo under `projects/plans/`, following the same convention already used by other members' plans (e.g. `quang-exam-session-ops`) — not the default `plans/` folder inside `pte-app`/`pte-api`. Slug folder: `ninh-student-exam-flow`.
+- Planning artifacts (this report, `spec.md`, and the `ck:plan` output) live in the `pte-doc` repo under `plans/`, following the same convention already used by other members' plans (e.g. `quang-exam-session-ops`) — not the default `plans/` folder inside `pte-app`/`pte-api`. Slug folder: `ninh-student-exam-flow`.
 - When execution (`ck:cook`) eventually happens, it should run in `--hard` mode and pause after each phase for the user to `git commit` manually before continuing — no unattended multi-phase runs.
 
 ## Open Questions

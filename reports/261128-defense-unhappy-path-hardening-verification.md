@@ -1,8 +1,8 @@
 # Verification: Defense 1.1 unhappy-path hardening
 
 **Date:** 2026-11-28
-**Plan:** `pte-doc/projects/plans/phat-defense-unhappy-path-hardening/plan.md` (phases 01–07 implemented, phase 08 partly)
-**Brainstorm:** `pte-doc/plans/reports/261127-defense-unhappy-path-brainstorm.md`
+**Plan:** `pte-doc/plans/phat-defense-unhappy-path-hardening/plan.md` (phases 01–07 implemented, phase 08 partly)
+**Brainstorm:** `pte-doc/reports/261127-defense-unhappy-path-brainstorm.md`
 **Mode:** TDD per phase (RED tests prepared first, then implementation); quality gate skipped by the user.
 **Not committed, not deployed.**
 

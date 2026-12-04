@@ -1,6 +1,6 @@
 # Báo cáo phase 4: độ ổn định LLM và quyết định provider
 
-Plan: `pte-doc/projects/plans/quang-scoring-rubric-transparency` (phase 4). Ngày: 2026-11-05.
+Plan: `pte-doc/plans/quang-scoring-rubric-transparency` (phase 4). Ngày: 2026-11-05.
 
 ## Kết luận ngắn
 

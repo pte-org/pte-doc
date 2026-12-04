@@ -31,10 +31,10 @@ from the pre-reset dumps. A full restore rehearsal of those dumps was not run.
 
 ## Requested admin and reusable exam seed
 
-- SQL: [production-admin-exam-seed.sql](../../data/production/production-admin-exam-seed.sql)
-- Manifest: [production-admin-exam-seed.manifest.json](../../data/production/production-admin-exam-seed.manifest.json)
-- Instructions: [README](../../data/production/README.md)
-- Exporter: [export-production-exam-seed.py](../../tools/export-production-exam-seed.py)
+- SQL: [production-admin-exam-seed.sql](../data/production/production-admin-exam-seed.sql)
+- Manifest: [production-admin-exam-seed.manifest.json](../data/production/production-admin-exam-seed.manifest.json)
+- Instructions: [README](../data/production/README.md)
+- Exporter: [export-production-exam-seed.py](../tools/export-production-exam-seed.py)
 
 Read all six catalog tables from the local DB using a repeatable-read snapshot.
 Exported 23 task types, 96 shared questions, 264 options, 55 referenced media

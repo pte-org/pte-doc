@@ -1,6 +1,6 @@
 # AI per-feature backup: verification
 
-Date: 2026-12-01 · Plan: `pte-doc/projects/plans/quang-ai-per-feature-backup/` · Status: phases 1–5 done, phase 6 automated
+Date: 2026-12-01 · Plan: `pte-doc/plans/quang-ai-per-feature-backup/` · Status: phases 1–5 done, phase 6 automated
 checks done, manual check pending.
 
 ## What changed

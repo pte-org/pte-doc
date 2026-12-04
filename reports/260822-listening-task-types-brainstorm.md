@@ -17,7 +17,7 @@ Làm UI + mock data cho toàn bộ 8 task type Listening trong `pte-app`, chưa 
 ## Open Questions
 
 - `exam-delivery` chưa có timing config / TaskView field cho 8 loại Listening — cần 1 plan/phase backend riêng sau, không phải bây giờ.
-- `HIGHLIGHT_INCORRECT_WORDS` được ghi "STILL OPEN" trong `pte-doc/projects/plans/quang-pte-pivot/phase-01-contract-draft.md` (không map rõ ràng vào `QuestionType` nào cho việc chấm điểm) — có thể ảnh hưởng field shape khi nối BE thật, không chặn việc làm UI mock.
+- `HIGHLIGHT_INCORRECT_WORDS` được ghi "STILL OPEN" trong `pte-doc/plans/quang-pte-pivot/phase-01-contract-draft.md` (không map rõ ràng vào `QuestionType` nào cho việc chấm điểm) — có thể ảnh hưởng field shape khi nối BE thật, không chặn việc làm UI mock.
 - Convention format transcript có blank-markers (`FILL_BLANKS_LISTENING`) và transcript có từ-có-thể-click (`HIGHLIGHT_INCORRECT_WORDS`) chưa được thiết kế — đề xuất tái dùng `{{n}}` marker convention của `FILL_BLANKS_READING` cho loại đầu.
 
 ## Risks

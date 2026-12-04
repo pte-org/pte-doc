@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-04
 **Đầu vào:** [261104-pte-scoring-pearson-alignment-review.md](261104-pte-scoring-pearson-alignment-review.md) (các điểm lệch L1–L9)
-**Spec:** [`pte-doc/projects/plans/quang-scoring-rubric-transparency/spec.md`](../../projects/plans/quang-scoring-rubric-transparency/spec.md)
+**Spec:** [`pte-doc/plans/quang-scoring-rubric-transparency/spec.md`](../plans/quang-scoring-rubric-transparency/spec.md)
 
 ## Mục tiêu người dùng nêu
 

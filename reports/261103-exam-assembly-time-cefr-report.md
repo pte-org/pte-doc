@@ -3,7 +3,7 @@
 Ngày: 2026-11-03
 Người lập: quang (thực hiện cùng trợ lý AI)
 Phạm vi: `pte-api` (assessment, itembank, media, session), `pte-web` (vendor-web, tenant-web, api-client, ui)
-Kế hoạch gốc: `pte-doc/projects/plans/quang-pearson-exam-assembly/`
+Kế hoạch gốc: `pte-doc/plans/quang-pearson-exam-assembly/`
 Người đọc dự kiến: hội đồng chấm đồ án, giảng viên hướng dẫn.
 
 Quy ước trong báo cáo: **[Pearson]** là điều tài liệu của Pearson nói; **[Hệ thống]** là điều mã nguồn làm, có chỉ tới tệp; **[Suy luận]** là chỗ nhóm mô phỏng hoặc giả định, không phải điều Pearson xác nhận.
