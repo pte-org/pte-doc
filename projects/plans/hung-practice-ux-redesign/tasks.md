@@ -252,4 +252,4 @@
 - [ ] **Step 1:** BE: `./mvnw -q -pl app -am test` → EXIT 0.
 - [ ] **Step 2:** FE: `npx tsc --noEmit`, `npx eslint features common app`, `npx vitest run` → xanh.
 - [ ] **Step 3:** Playwright (tài khoản `pte-center.practice01`): ảnh 390px và 1280px × light/dark cho Đăng nhập, Trang chủ, Luyện đề, Study-Pack, Tiến trình, màn làm bài (Read Aloud + một bài Reading), kết quả, hoàn thành, xem lại. Kiểm: không cuộn ngang; học viên chưa có điểm → "—"; Thoát khi đang tải bản ghi chờ xong.
-- [ ] **Step 4:** Báo cáo `pte-doc/projects/plans/reports/261025-hung-practice-ux-redesign-report.md` (lệnh + kết quả, ảnh, việc tồn); xoá `.playwright-mcp`. Không commit.
+- [ ] **Step 4:** Báo cáo `pte-doc/plans/reports/261025-hung-practice-ux-redesign-report.md` (lệnh + kết quả, ảnh, việc tồn); xoá `.playwright-mcp`. Không commit.

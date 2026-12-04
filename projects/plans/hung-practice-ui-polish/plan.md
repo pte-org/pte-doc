@@ -6,7 +6,7 @@ Mode: Hard (bỏ research: domain quen thuộc; tự rà soát thay agent review
 Test: default
 Owner/slug: Hung — `hung-practice-ui-polish`
 Scope: chỉ `pte-practice` (đọc `pte-web/packages/ui/src/components/Toast.tsx` làm nguồn port)
-Related: [spec](./spec.md), [brainstorm](../reports/261025-hung-practice-ui-polish-brainstorm.md)
+Related: [spec](./spec.md), [brainstorm](../../../plans/reports/261025-hung-practice-ui-polish-brainstorm.md)
 
 Làm trên nhánh `hung/feat/practice-revamp`, trên các thay đổi chưa commit hiện có. Không commit khi Hung chưa bảo.
 

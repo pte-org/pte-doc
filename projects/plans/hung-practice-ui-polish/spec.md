@@ -3,7 +3,7 @@
 **Date:** 2026-10-25
 **Status:** Draft
 **Repo:** `pte-practice` (tham khảo `pte-web/packages/ui`)
-**Brainstorm:** [../reports/261025-hung-practice-ui-polish-brainstorm.md](../reports/261025-hung-practice-ui-polish-brainstorm.md)
+**Brainstorm:** [../reports/261025-hung-practice-ui-polish-brainstorm.md](../../../plans/reports/261025-hung-practice-ui-polish-brainstorm.md)
 
 ---
 

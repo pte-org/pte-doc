@@ -61,7 +61,7 @@ On 22 October 2026 the user confirmed separate question flags for Practice Web a
 
 ## Inputs and research synthesis
 
-Prior discovery: `pte-doc/projects/plans/reports/261007-quang-pte-practice-student-web-brainstorm.md`, `pte-doc/plans/reports/261008-platform-role-expansion-brainstorm.md`, `pte-doc/projects/pte-org-srs/brainstorm.md` and `pte-doc/projects/plans/quang-pte-practice-student-web/spec.md` provide inherited discovery context; apply only decisions still consistent with latest instructions. The original report plan references a 261006 brainstorm not found in this workspace; do not imply that missing file was read. Current scope audit/research supplements these rather than silently inheriting outdated roles.
+Prior discovery: `pte-doc/plans/reports/261007-quang-pte-practice-student-web-brainstorm.md`, `pte-doc/plans/reports/261008-platform-role-expansion-brainstorm.md`, `pte-doc/projects/pte-org-srs/brainstorm.md` and `pte-doc/projects/plans/quang-pte-practice-student-web/spec.md` provide inherited discovery context; apply only decisions still consistent with latest instructions. The original report plan references a 261006 brainstorm not found in this workspace; do not imply that missing file was read. Current scope audit/research supplements these rather than silently inheriting outdated roles.
 
 - [Current scope review](../../../plans/reports/261022-pte-prep-current-scope-review.md).
 - [Primary research](../../../plans/reports/261022-pte-prep-report-scope-primary-research.md).

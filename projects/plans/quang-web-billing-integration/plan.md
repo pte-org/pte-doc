@@ -4,7 +4,7 @@ Status: ✅ Cooked — implementation and automated verification complete; runti
 Date: 2026-09-17
 Mode: Hard
 Created by: Quang
-Spec: [spec.md](spec.md) · Brainstorm: [260917-web-api-nginx-brainstorm.md](../reports/260917-web-api-nginx-brainstorm.md)
+Spec: [spec.md](spec.md) · Brainstorm: [260917-web-api-nginx-brainstorm.md](../../../plans/reports/260917-web-api-nginx-brainstorm.md)
 Related: [ADR-006](../../architecture/ADR-006-commercialization-and-exam-templates.md) · [ADR-007](../../architecture/ADR-007-student-identity-and-login.md) · [plan backend](../quang-tenant-commercialization/plan.md)
 
 ## Overview

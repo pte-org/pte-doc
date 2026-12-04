@@ -1,6 +1,6 @@
 # Plan: Đặt lại mật khẩu qua email
 
-**Spec:** [spec.md](spec.md) · **Brainstorm:** [261031-password-reset-email-brainstorm](../reports/261031-password-reset-email-brainstorm.md)
+**Spec:** [spec.md](spec.md) · **Brainstorm:** [261031-password-reset-email-brainstorm](../../../plans/reports/261031-password-reset-email-brainstorm.md)
 **Mode:** Hard (bảo mật, 4 repo, thêm bảng mới)
 **Branch:** `hung/feat/password-reset-email` (cùng tên ở pte-api, pte-web, pte-app, pte-doc)
 **Status:** Done (all 5 phases; see each phase for what is still unverified)

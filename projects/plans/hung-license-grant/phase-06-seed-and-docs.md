@@ -11,7 +11,7 @@
    - PayOS không gia hạn nối tiếp.
    - Hạn của gói tính từ `startsAt`, không còn tính từ lúc redeem.
 3. **Report 03/04** (`report/report03/03-functional-requirements.md` FR-PACKAGE-004, `report04/01-system-design.md` §1.6 Payment): sửa một câu mô tả luồng cấp gói.
-4. **Đề xuất gốc** `projects/plans/reports/261029-hung-license-grant-renewal.md`: đổi trạng thái thành "Đã tách: phần cấp gói → plan 261029-hung-license-grant; gia hạn PayOS bỏ; thu hồi/nhắc hạn để sau".
+4. **Đề xuất gốc** `plans/reports/261029-hung-license-grant-renewal.md`: đổi trạng thái thành "Đã tách: phần cấp gói → plan 261029-hung-license-grant; gia hạn PayOS bỏ; thu hồi/nhắc hạn để sau".
 
 ## Design Constraints
 

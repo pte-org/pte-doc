@@ -2,7 +2,7 @@
 
 **Date:** 2026-10-29
 **Status:** Ready
-**Nguồn:** [Brainstorm](../reports/261029-hung-license-grant-brainstorm.md) · [Đề xuất gốc](../reports/261029-hung-license-grant-renewal.md)
+**Nguồn:** [Brainstorm](../../../plans/reports/261029-hung-license-grant-brainstorm.md) · [Đề xuất gốc](../../../plans/reports/261029-hung-license-grant-renewal.md)
 **Repo:** pte-api (billing, session, tenancy), pte-web (vendor-web, tenant-web, api-client)
 **Cập nhật 2026-10-30:** thêm phần *Admin tạo tenant trực tiếp* (FR-15 → FR-18). Lý do: form tạo tenant cũ có ô Plan chỉ là nhãn (không tạo gói), hạn mức nhập tay đi vòng qua `freeStudentLimit`, và không tạo tài khoản Host.
 

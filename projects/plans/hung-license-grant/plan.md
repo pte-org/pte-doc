@@ -5,7 +5,7 @@
 **Owner/slug:** Hung — `hung-license-grant`
 **Mode:** Hard · **Test:** default (khuyến nghị `--tdd`)
 **Scope:** pte-api (billing, session, tenancy, notification) · pte-web (api-client, vendor-web, tenant-web)
-**Related:** [spec.md](./spec.md) · [brainstorm](../reports/261029-hung-license-grant-brainstorm.md) · [đề xuất gốc](../reports/261029-hung-license-grant-renewal.md)
+**Related:** [spec.md](./spec.md) · [brainstorm](../../../plans/reports/261029-hung-license-grant-brainstorm.md) · [đề xuất gốc](../../../plans/reports/261029-hung-license-grant-renewal.md)
 **Nhánh Git:** `hung/feat/license-grant` (pte-api, pte-web, pte-doc)
 
 ---

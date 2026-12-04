@@ -3,7 +3,7 @@
 **Date:** 2026-10-25
 **Status:** Draft
 **Repo:** `pte-api` (module `practice`), `pte-practice`
-**Brainstorm:** [../reports/261025-hung-practice-exam-date-brainstorm.md](../reports/261025-hung-practice-exam-date-brainstorm.md)
+**Brainstorm:** [../reports/261025-hung-practice-exam-date-brainstorm.md](../../../plans/reports/261025-hung-practice-exam-date-brainstorm.md)
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Date:** 2026-10-31
 **Status:** Draft
-**Brainstorm:** [261031-password-reset-email-brainstorm](../reports/261031-password-reset-email-brainstorm.md)
+**Brainstorm:** [261031-password-reset-email-brainstorm](../../../plans/reports/261031-password-reset-email-brainstorm.md)
 **Repos:** pte-api, pte-web (tenant-web, vendor-web), pte-practice, pte-app
 
 ---

@@ -6,7 +6,7 @@ Mode: Fast (2 phase, pattern quen: một bảng + GET/PUT + một modal)
 Test: default
 Owner/slug: Hung — `hung-practice-exam-date`
 Scope: `pte-api` (module `practice`), `pte-practice`
-Related: [spec](./spec.md), [brainstorm](../reports/261025-hung-practice-exam-date-brainstorm.md)
+Related: [spec](./spec.md), [brainstorm](../../../plans/reports/261025-hung-practice-exam-date-brainstorm.md)
 
 Nhánh `hung/feat/practice-revamp`; không commit khi Hung chưa bảo.
 
