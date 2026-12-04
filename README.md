@@ -9,6 +9,7 @@ Plans, architecture, reports and reference data for the PTE platform.
 | `projects/runbooks/` | Rollout runbooks. |
 | `projects/templates/` | Capstone report and SRS/SDD/STD templates. |
 | `projects/architecture/contracts/` | Cross-repo payload contracts (e.g. Listening answer payload). |
+| `defense/` | Capstone reports 1–7 (`.docx`/`.xlsx`), their draw.io diagrams and the report checker; see `defense/README.md`. |
 | `reports/` | All brainstorm, review and verification reports, named `YYMMDD-<topic>-<report-type>.md`. Evidence goes in `reports/assets/<report-name>/`. |
 | `scoring/` | Scoring formulas and AI scoring logic. |
 | `prompts/` | AI question-generation prompts, one per task type. |
