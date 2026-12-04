@@ -316,7 +316,7 @@ Evidence:
 
 ## 9. Ready-to-copy prompt for the implementing agent
 
-Implement D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/plan.json.
+Implement D:/GitHub/pte-org/pte-doc/projects/plans/quang-host-exam-app-preview/plan.json.
 Read quang-agent-handoff.md and quang-acceptance-matrix.md first, then AGENTS and coding standards.
 Quang has authorized the feature and exact temporary app-security-flag discard after recoverable backup and fresh diff review.
 Finish phase 1 before implementation; preserve all unrelated worktree edits.

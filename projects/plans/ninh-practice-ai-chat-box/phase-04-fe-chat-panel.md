@@ -48,8 +48,8 @@ Trong màn làm bài, học viên bật/tắt một side panel chat đẩy nội
 - Màn hẹp (≤ breakpoint hiện có) panel là overlay, màn rộng đẩy nội dung bài tập sang bên.
 
 ## Quality and Testing State
-- Quality gate: approved after one remediation round (report: plans/261028-ninh-practice-ai-chat-box/quality/phase-04-fe-chat-panel-quality-report.json; receipt: plans/261028-ninh-practice-ai-chat-box/quality/phase-04-fe-chat-panel-receipt.json; 0 blocking, 5 NOTED). Fixed: toggle covered the footer buttons, a failed session load minted a client session id, accessibility and quota-expiry gaps. Accepted debt: no dialog semantics or focus trap for the narrow overlay.
-- Testing: passed - report `plans/261028-ninh-practice-ai-chat-box/tests/phase-04-fe-chat-panel-test-report.json` (63 files / 558 tests pass, typecheck and lint clean; `npm run build` compiled and prerendered all routes, exit 0, with a Next.js 16.4.0 security-advisory warning about the installed next version - external dependency matter, not part of this phase)
+- Quality gate: approved after one remediation round (report: projects/plans/ninh-practice-ai-chat-box/quality/phase-04-fe-chat-panel-quality-report.json; receipt: projects/plans/ninh-practice-ai-chat-box/quality/phase-04-fe-chat-panel-receipt.json; 0 blocking, 5 NOTED). Fixed: toggle covered the footer buttons, a failed session load minted a client session id, accessibility and quota-expiry gaps. Accepted debt: no dialog semantics or focus trap for the narrow overlay.
+- Testing: passed - report `projects/plans/ninh-practice-ai-chat-box/tests/phase-04-fe-chat-panel-test-report.json` (63 files / 558 tests pass, typecheck and lint clean; `npm run build` compiled and prerendered all routes, exit 0, with a Next.js 16.4.0 security-advisory warning about the installed next version - external dependency matter, not part of this phase)
 
 ## Risks
 - Typography/tailwind làm đổi CSS toàn cục: spike ở bước 1, import không preflight, so sánh trực quan; phương án dự phòng CSS tay cho cả văn xuôi.
