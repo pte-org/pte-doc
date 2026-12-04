@@ -9,7 +9,7 @@ import pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 MIGRATIONS = ROOT / 'pte-api' / 'app' / 'src' / 'main' / 'resources' / 'db' / 'migration'
-V1_LINK = '../../../../pte-api/app/src/main/resources/db/migration/'
+V1_LINK = '../../../../../pte-api/app/src/main/resources/db/migration/'
 
 GROUPS = {
     'org': ('tenancy, identity, enrollment', [
@@ -301,8 +301,8 @@ def main():
     if unknown:
         print('Bảng chưa phân nhóm trong GROUPS:', ', '.join(unknown))
     for g in GROUPS:
-        (HERE / f'd2-logical-{g}.mmd').write_text(d2(g, tables), encoding='utf-8')
-    (HERE / 'd3-physical.md').write_text(d3(tables), encoding='utf-8')
+        (HERE / 'logical-erd' / f'd2-logical-{g}.mmd').write_text(d2(g, tables), encoding='utf-8')
+    (HERE / 'logical-erd' / 'd3-physical.md').write_text(d3(tables), encoding='utf-8')
     fk_count = sum(len(t['fks']) for t in tables.values())
     print(f'{len(tables)} bảng, {fk_count} FK, {len(GROUPS)} file D2, 1 file D3')
 

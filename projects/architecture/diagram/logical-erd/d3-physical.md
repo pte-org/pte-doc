@@ -18,7 +18,7 @@ Tổng: 52 bảng. Kiểu cột ghi nguyên văn PostgreSQL. `PK` / `FK` / `UK` 
 
 ### organizations
 
-[V1 dòng 1067](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1067)
+[V1 dòng 1067](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1067)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -54,7 +54,7 @@ Index: `idx_organizations_status` (status); `uq_org_code_live` (unique) (code) W
 
 ### organization_quota_grants
 
-[V1 dòng 1056](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1056)
+[V1 dòng 1056](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1056)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -69,7 +69,7 @@ Index: `idx_organizations_status` (status); `uq_org_code_live` (unique) (code) W
 
 ### users
 
-[V1 dòng 722](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L722)
+[V1 dòng 722](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L722)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -93,7 +93,7 @@ Index: `idx_users_email` (email)
 
 ### user_roles
 
-[V1 dòng 1513](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1513)
+[V1 dòng 1513](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1513)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -102,7 +102,7 @@ Index: `idx_users_email` (email)
 
 ### organization_members
 
-[V1 dòng 710](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L710)
+[V1 dòng 710](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L710)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -121,7 +121,7 @@ Index: `idx_organization_members_org` (organization_id)
 
 ### organization_member_roles
 
-[V1 dòng 750](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L750)
+[V1 dòng 750](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L750)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -130,7 +130,7 @@ Index: `idx_organization_members_org` (organization_id)
 
 ### refresh_tokens
 
-[V1 dòng 1386](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1386)
+[V1 dòng 1386](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1386)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -149,7 +149,7 @@ Index: `idx_refresh_user` (user_id)
 
 ### programs
 
-[V1 dòng 1252](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1252)
+[V1 dòng 1252](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1252)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -169,7 +169,7 @@ Index: `idx_programs_organization` (organization_id)
 
 ### classes
 
-[V1 dòng 187](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L187)
+[V1 dòng 187](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L187)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -187,7 +187,7 @@ Index: `idx_classes_organization` (organization_id); `idx_classes_program` (prog
 
 ### class_students
 
-[V1 dòng 167](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L167)
+[V1 dòng 167](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L167)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -204,7 +204,7 @@ Index: `idx_class_students_class` (class_id)
 
 ### class_lecturers
 
-[V1 dòng 147](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L147)
+[V1 dòng 147](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L147)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -225,7 +225,7 @@ Index: `idx_class_lecturers_class` (class_id)
 
 ### question_types
 
-[V1 dòng 1286](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1286)
+[V1 dòng 1286](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1286)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -274,7 +274,7 @@ Index: `idx_question_types_active_order` (active, display_order)
 
 ### questions
 
-[V1 dòng 1339](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1339)
+[V1 dòng 1339](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1339)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -316,7 +316,7 @@ Index: `idx_questions_task_type` (pte_task_type); `idx_questions_tenant` (tenant
 
 ### question_options
 
-[V1 dòng 1276](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1276)
+[V1 dòng 1276](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1276)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -332,7 +332,7 @@ Index: `idx_options_question` (question_id)
 
 ### exam_blueprints
 
-[V1 dòng 258](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L258)
+[V1 dòng 258](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L258)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -352,7 +352,7 @@ Index: `idx_blueprints_tenant` (tenant_id)
 
 ### blueprint_items
 
-[V1 dòng 139](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L139)
+[V1 dòng 139](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L139)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -363,7 +363,7 @@ Index: `idx_blueprints_tenant` (tenant_id)
 
 ### exam_definitions
 
-[V1 dòng 316](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L316)
+[V1 dòng 316](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L316)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -385,7 +385,7 @@ Index: `idx_exam_definitions_code` (code); `ux_exam_definitions_single_active` (
 
 ### exam_definition_items
 
-[V1 dòng 282](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L282)
+[V1 dòng 282](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L282)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -422,7 +422,7 @@ Index: `idx_exam_definitions_code` (code); `ux_exam_definitions_single_active` (
 
 ### exam_versions
 
-[V1 dòng 600](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L600)
+[V1 dòng 600](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L600)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -445,7 +445,7 @@ Index: `idx_exam_versions_tenant` (tenant_id)
 
 ### exam_version_items
 
-[V1 dòng 558](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L558)
+[V1 dòng 558](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L558)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -489,7 +489,7 @@ Index: `idx_exam_versions_tenant` (tenant_id)
 
 ### media_objects
 
-[V1 dòng 801](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L801)
+[V1 dòng 801](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L801)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -521,7 +521,7 @@ Index: `idx_media_objects_owner` (owner_public_id)
 
 ### exam_sessions
 
-[V1 dòng 503](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L503)
+[V1 dòng 503](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L503)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -570,7 +570,7 @@ Index: `idx_sessions_subscription` (subscription_id); `idx_sessions_tenant` (ten
 
 ### exam_session_selected_skills
 
-[V1 dòng 498](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L498)
+[V1 dòng 498](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L498)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -579,7 +579,7 @@ Index: `idx_sessions_subscription` (subscription_id); `idx_sessions_tenant` (ten
 
 ### exam_session_audience_sources
 
-[V1 dòng 453](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L453)
+[V1 dòng 453](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L453)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -598,7 +598,7 @@ Unique nhiều cột: (session_id, source_type, source_public_id)
 
 ### exam_session_proctors
 
-[V1 dòng 476](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L476)
+[V1 dòng 476](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L476)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -617,7 +617,7 @@ Index: `idx_exam_session_proctors_session` (session_id)
 
 ### exam_registrations
 
-[V1 dòng 380](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L380)
+[V1 dòng 380](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L380)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -652,7 +652,7 @@ Index: `idx_exam_registrations_session` (session_id); `idx_exam_registrations_st
 
 ### exam_attempts
 
-[V1 dòng 209](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L209)
+[V1 dòng 209](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L209)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -699,7 +699,7 @@ Index: `idx_attempts_tenant` (tenant_id)
 
 ### attempt_answers
 
-[V1 dòng 80](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L80)
+[V1 dòng 80](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L80)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -726,7 +726,7 @@ Index: `idx_answers_attempt` (attempt_id)
 
 ### exam_incidents
 
-[V1 dòng 343](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L343)
+[V1 dòng 343](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L343)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -763,7 +763,7 @@ Index: `idx_exam_incidents_attempt` (attempt_public_id, detected_at); `idx_exam_
 
 ### answer_evaluations
 
-[V1 dòng 14](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L14)
+[V1 dòng 14](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L14)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -822,7 +822,7 @@ Index: `idx_answer_evaluations_attempt` (tenant_id, attempt_public_id); `idx_ans
 
 ### grading_assignments
 
-[V1 dòng 626](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L626)
+[V1 dòng 626](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L626)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -849,7 +849,7 @@ Index: `idx_grading_assignment_examiner` (tenant_id, session_public_id, examiner
 
 ### grading_issues
 
-[V1 dòng 655](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L655)
+[V1 dòng 655](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L655)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -874,7 +874,7 @@ Index: `idx_grading_issues_assignment` (tenant_id, assignment_id, status)
 
 ### exam_results
 
-[V1 dòng 420](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L420)
+[V1 dòng 420](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L420)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -906,7 +906,7 @@ Index: `idx_exam_results_session` (session_public_id); `idx_exam_results_student
 
 ### practice_sessions
 
-[V1 dòng 1214](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1214)
+[V1 dòng 1214](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1214)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -941,7 +941,7 @@ Index: `idx_practice_sessions_student` (student_public_id); `idx_practice_sessio
 
 ### practice_responses
 
-[V1 dòng 1150](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1150)
+[V1 dòng 1150](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1150)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1001,7 +1001,7 @@ Index: `idx_practice_responses_session` (practice_session_id); `idx_practice_res
 
 ### otp_challenges
 
-[V1 dòng 1108](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1108)
+[V1 dòng 1108](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1108)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1022,7 +1022,7 @@ Index: `idx_otp_challenges_identity_created` (identity_id, created_at)
 
 ### service_plans
 
-[V1 dòng 1408](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1408)
+[V1 dòng 1408](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1408)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1044,7 +1044,7 @@ Index: `idx_otp_challenges_identity_created` (identity_id, created_at)
 
 ### orders
 
-[V1 dòng 1021](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1021)
+[V1 dòng 1021](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1021)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1066,7 +1066,7 @@ Index: `idx_orders_status_created` (status, created_at); `idx_orders_tenant_crea
 
 ### order_payments
 
-[V1 dòng 1000](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1000)
+[V1 dòng 1000](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1000)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1084,7 +1084,7 @@ Index: `idx_order_payments_order` (order_id); `idx_order_payments_received_at` (
 
 ### subscriptions
 
-[V1 dòng 1437](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1437)
+[V1 dòng 1437](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1437)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1106,7 +1106,7 @@ Index: `idx_subscriptions_tenant_status` (tenant_id, status)
 
 ### license_codes
 
-[V1 dòng 773](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L773)
+[V1 dòng 773](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L773)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1130,7 +1130,7 @@ Index: `idx_license_codes_status_expiry` (status, code_expires_at)
 
 ### platform_settings
 
-[V1 dòng 1130](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1130)
+[V1 dòng 1130](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1130)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1147,7 +1147,7 @@ Index: `idx_license_codes_status_expiry` (status, code_expires_at)
 
 ### notifications
 
-[V1 dòng 969](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L969)
+[V1 dòng 969](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L969)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1171,7 +1171,7 @@ Index: `uq_notifications_event_key` (unique) (event_key)
 
 ### notification_recipients
 
-[V1 dòng 938](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L938)
+[V1 dòng 938](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L938)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1200,7 +1200,7 @@ Index: `idx_notification_recipient_claim` (status, next_attempt_at); `idx_notifi
 
 ### notification_recipient_streams
 
-[V1 dòng 917](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L917)
+[V1 dòng 917](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L917)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1218,7 +1218,7 @@ Index: `uq_notification_recipient_streams_recipient` (unique) (recipient_user_pu
 
 ### notification_inbox_snapshots
 
-[V1 dòng 866](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L866)
+[V1 dòng 866](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L866)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1237,7 +1237,7 @@ Index: `idx_inbox_snapshot_owner` (recipient_user_public_id, tenant_id, expires_
 
 ### notification_announcements
 
-[V1 dòng 836](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L836)
+[V1 dòng 836](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L836)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1260,7 +1260,7 @@ Index: `idx_inbox_snapshot_owner` (recipient_user_public_id, tenant_id, expires_
 
 ### notification_logs
 
-[V1 dòng 889](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L889)
+[V1 dòng 889](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L889)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1283,7 +1283,7 @@ Index: `idx_notification_logs_tenant` (tenant_id); `uq_notification_logs_dedupe_
 
 ### support_ticket
 
-[V1 dòng 1464](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1464)
+[V1 dòng 1464](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1464)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1305,7 +1305,7 @@ Index: `idx_support_ticket_tenant_status_created` (tenant_id, status, created_at
 
 ### support_ticket_note
 
-[V1 dòng 1492](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1492)
+[V1 dòng 1492](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L1492)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1323,7 +1323,7 @@ Index: `idx_support_ticket_note_ticket_created` (ticket_id, created_at)
 
 ### audit_logs
 
-[V1 dòng 110](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L110)
+[V1 dòng 110](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L110)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|
@@ -1349,7 +1349,7 @@ Index: `idx_audit_logs_tenant` (tenant_id); `idx_audit_logs_tenant_aggregate_typ
 
 ### idempotency_keys
 
-[V1 dòng 685](../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L685)
+[V1 dòng 685](../../../../../pte-api/app/src/main/resources/db/migration/V1__baseline.sql#L685)
 
 | Cột | Kiểu | Null | Ràng buộc |
 |---|---|---|---|

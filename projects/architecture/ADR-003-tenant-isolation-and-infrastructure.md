@@ -20,7 +20,7 @@ Nhiều tenant chung một ứng dụng **không** phải vấn đề nếu xử
 
 > RLS bây giờ khả thi hơn lúc viết ADR gốc: Flyway đang chạy nên viết được `CREATE POLICY` trong migration. Và nó **cấp bách hơn** — [ADR-006](ADR-006-commercialization-and-exam-templates.md)/[ADR-007](ADR-007-student-identity-and-login.md) thêm `subscription_id`, `license_key`, `tenant.code`; càng nhiều cột tenant-scoped thì càng nhiều chỗ quên `WHERE`.
 
-**Kế hoạch triển khai: [plans/quang-row-level-security](../plans/quang-row-level-security/plan.md)** (7 phase, chốt 2026-09-16). Định vị là **Phase 0 của thương mại hoá** — phải land trước Phase 2 của [plan commercialization](../plans/quang-tenant-commercialization/plan.md), vì từ phase đó trở đi mỗi bảng tenant-scoped mới sinh ra đều cần policy. Dải migration `V14`–`V20` đã giữ chỗ cho RLS; commercialization dời xuống `V21`–`V32`.
+**Kế hoạch triển khai: [plans/quang-row-level-security](../../plans/quang-row-level-security/plan.md)** (7 phase, chốt 2026-09-16). Định vị là **Phase 0 của thương mại hoá** — phải land trước Phase 2 của [plan commercialization](../../plans/quang-tenant-commercialization/plan.md), vì từ phase đó trở đi mỗi bảng tenant-scoped mới sinh ra đều cần policy. Dải migration `V14`–`V20` đã giữ chỗ cho RLS; commercialization dời xuống `V21`–`V32`.
 
 Phạm vi: **33 bảng có policy** — 23 Class A (`tenant_id` NOT NULL, so khớp thẳng) và 10 Class B (`tenant_id` nullable, `NULL` = nội dung platform: đọc được nhưng tenant **không** được ghi `NULL`). Chỉ `flyway_schema_history` nằm ngoài.
 
@@ -83,7 +83,7 @@ Ghi ra vì cả bốn đều **im lặng**: hệ thống trông như đã đư�
 
 | Thứ | Vì sao vẫn cần |
 |---|---|
-| **Row-Level Security** | Lỗ hổng cô lập tenant lớn nhất. Ưu tiên số một. **Đã có plan: [quang-row-level-security](../plans/quang-row-level-security/plan.md), 7 phase, chưa bắt đầu** |
+| **Row-Level Security** | Lỗ hổng cô lập tenant lớn nhất. Ưu tiên số một. **Đã có plan: [quang-row-level-security](../../plans/quang-row-level-security/plan.md), 7 phase, chưa bắt đầu** |
 | **Metrics + alerting** (Prometheus/Grafana) | Chỉ có tracing. Không đo được thì mọi quyết định về tải đều là đoán — và đây là điều kiện tiên quyết để xét tách lại theo ADR-005 |
 | **Log tập trung** (Loki/ELK) | Log hiện nằm trong container |
 | **Statement timeout** | Van cuối cho query chạy loạn |

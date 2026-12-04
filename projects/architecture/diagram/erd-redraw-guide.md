@@ -12,10 +12,10 @@
 Các ERD hiện có đều vẽ trước đợt gộp entity, khi hệ thống còn khoảng 90 entity:
 
 - `pte-doc/plans/quang-pte-org-review2-erd/`
-- `pte-doc/projects/plans/quang-srs-erd-chen-rework/erd/`
+- `pte-doc/plans/quang-srs-erd-chen-rework/erd/`
 - `pte-doc/projects/templates/pte-prep-srs-erd-guide.md`
 
-Sau 12 phase gộp (`pte-doc/projects/plans/quang-entity-consolidation/`), nhiều bảng đã gộp hoặc biến mất. Ví dụ: ba loại đánh giá dùng chung bảng `answer_evaluations`, incident chỉ còn một bảng, và việc ghi danh gộp vào `exam_registrations`. Chỉ dùng các ERD cũ để tham khảo cách trình bày; dữ liệu phải lấy từ V1.
+Sau 12 phase gộp (`pte-doc/plans/quang-entity-consolidation/`), nhiều bảng đã gộp hoặc biến mất. Ví dụ: ba loại đánh giá dùng chung bảng `answer_evaluations`, incident chỉ còn một bảng, và việc ghi danh gộp vào `exam_registrations`. Chỉ dùng các ERD cũ để tham khảo cách trình bày; dữ liệu phải lấy từ V1.
 
 ## 2. Bộ sơ đồ cần có
 
@@ -29,23 +29,24 @@ Vẽ theo thứ tự từ trừu tượng tới chi tiết. Mỗi tầng trả l
 | D3 | Physical schema | Bảng và cột thật trong PostgreSQL là gì? | Tên bảng, kiểu, ràng buộc, index, bảng con | Dev, DBA |
 | D4 | State diagram | Một thực thể chủ chốt đi qua các trạng thái nào, do ai kích hoạt? | Trạng thái, sự kiện, điều kiện | Dev, tester, SRS |
 
-Các file nằm trong [`erd/`](erd/):
+Các file nằm trong thư mục này (`diagram/`). Mỗi sơ đồ có file nguồn `.mmd` và bản trình bày `.drawio` đặt cạnh nhau:
 
 ```text
-erd/
-  gen_erd.py                     # sinh D2 + D3 từ V1__baseline.sql
-  d0-domain-map.mmd              # viết tay
-  d1-conceptual.mmd              # viết tay: tổ chức, nội dung, thi cử
-  d1-conceptual-commerce.mmd     # viết tay: thương mại, luyện tập, thông báo, hỗ trợ
-  d1.2-conceptual-all.mmd        # bản gộp: toàn bộ hai sơ đồ D1 trên cùng một ERD
-  d2-logical-<nhóm>.mmd          # sinh tự động, 7 nhóm ở mục 6
-  d3-physical.md                 # sinh tự động, 52 bảng
-  d4-state-<entity>.mmd          # viết tay, 16 entity ở mục 8
+diagram/
+  gen_erd.py                                  # sinh D2 + D3 từ V1__baseline.sql
+  domain-map/d0-domain-map.mmd                # viết tay
+  conceptual-erd/d1-conceptual.mmd            # viết tay: tổ chức, nội dung, thi cử
+  conceptual-erd/d1-conceptual-commerce.mmd   # viết tay: thương mại, luyện tập, thông báo, hỗ trợ
+  conceptual-erd/d1.2-conceptual-all.mmd      # bản gộp: toàn bộ hai sơ đồ D1 trên cùng một ERD
+  conceptual-erd/conceptual-0N.drawio         # bản Chen vẽ tay (kèm bản .before-uml)
+  logical-erd/d2-logical-<nhóm>.mmd           # sinh tự động, 7 nhóm ở mục 6
+  logical-erd/d3-physical.md                  # sinh tự động, 52 bảng
+  state-machines/d4-state-<entity>.mmd        # viết tay, 16 entity ở mục 8
 ```
 
 Viết sơ đồ bằng Mermaid để diff được trong git. Để dựng bản trình bày, mở draw.io → Arrange → Insert → Advanced → Mermaid, rồi dán nội dung file `.mmd`. Không sửa trong draw.io mà quên sửa lại `.mmd`.
 
-Chạy `python gen_erd.py` trong `erd/` để sinh lại D2 và D3 từ `V1__baseline.sql`. Script hiện chỉ đọc V1, không áp dụng migration `V2+`. Khi có migration mới, cần cập nhật cách lấy schema nguồn trước khi sinh lại tài liệu; chỉ chạy lại script hiện tại sẽ vẫn cho schema V1. Không sửa tay các file sinh tự động. Nếu có bảng mới trong nguồn, thêm nó vào `GROUPS`; script sẽ in cảnh báo nếu có bảng chưa phân nhóm.
+Chạy `python gen_erd.py` trong `diagram/` để sinh lại D2 và D3 từ `V1__baseline.sql`. Script hiện chỉ đọc V1, không áp dụng migration `V2+`. Khi có migration mới, cần cập nhật cách lấy schema nguồn trước khi sinh lại tài liệu; chỉ chạy lại script hiện tại sẽ vẫn cho schema V1. Không sửa tay các file sinh tự động. Nếu có bảng mới trong nguồn, thêm nó vào `GROUPS`; script sẽ in cảnh báo nếu có bảng chưa phân nhóm.
 
 Lưu ý cú pháp Mermaid: không đặt tên thực thể là `CLASS` (từ khoá), dùng `TRAINING_CLASS`.
 
@@ -579,7 +580,7 @@ stateDiagram-v2
 3. Rút gọn D2 thành D1: bỏ thuộc tính, bỏ bảng kỹ thuật, đổi tên sang khái niệm nghiệp vụ.
 4. Vẽ D0 từ D1, đối chiếu với ADR-001 / ADR-008.
 5. Vẽ D4: mỗi mũi tên phải chỉ được tới một phương thức hoặc service. Mũi tên nào không tìm thấy trong code thì không vẽ, ghi vào mục "cần xác minh".
-6. Dán từng `.mmd` vào draw.io để dựng bản trình bày. Thêm link thư mục `erd/` vào `pte-doc/projects/architecture/README.md`.
+6. Dán từng `.mmd` vào draw.io để dựng bản trình bày. Thêm link thư mục `diagram/` vào `pte-doc/projects/architecture/README.md`.
 
 ## 10. Checklist trước khi chốt
 
