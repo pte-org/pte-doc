@@ -1,0 +1,1747 @@
+// PTEPrep physical schema - PostgreSQL 17, generated from the live schema after Flyway V1-V78
+// Paste into https://dbdiagram.io/d (Import or the editor). Foreign keys declared in the database are active Refs.
+// The commented Refs at the end are uuid references that have NO database constraint; uncomment them if you want them drawn.
+
+Project pteprep {
+  database_type: 'PostgreSQL'
+  Note: 'Physical schema of the PTE practice and exam platform (67 tables).'
+}
+
+Table organizations {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  address varchar(255) [note: 'Địa chỉ.']
+  code varchar(255) [not null, note: 'Mã.']
+  contact_email varchar(255) [note: 'Email liên hệ.']
+  contact_phone varchar(255) [note: 'Số điện thoại liên hệ.']
+  facility_type varchar(255) [not null, note: 'Loại cơ sở.']
+  logo_url varchar(255) [note: 'Đường dẫn logo thương hiệu của tổ chức.']
+  name varchar(255) [not null, note: 'Tên hiển thị.']
+  organization_type varchar(255) [not null, note: 'Loại tổ chức.']
+  package_name varchar(255) [not null, note: 'Tên gói dịch vụ.']
+  primary_color varchar(255) [note: 'Màu thương hiệu dạng #RRGGBB (white-label). Hiện chỉ lưu, giao diện chưa áp dụng.']
+  province_code varchar(16) [note: 'Mã tỉnh/thành.']
+  province_name varchar(255) [note: 'Tên tỉnh/thành.']
+  reject_reason varchar(500) [note: 'Lý do từ chối đơn đăng ký.']
+  reviewed_at timestamptz [note: 'Thời điểm duyệt đơn.']
+  reviewed_by uuid [note: 'Người duyệt đơn.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  student_limit integer [not null, note: 'Số học viên tối đa theo gói.']
+  suspended_until timestamptz [note: 'Tạm ngưng đến thời điểm này.']
+  tax_code varchar(64) [note: 'Mã số thuế.']
+  version bigint [note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+  ward_code varchar(16) [note: 'Mã phường/xã.']
+  ward_name varchar(255) [note: 'Tên phường/xã.']
+  application_answers jsonb [note: 'Câu trả lời form đăng ký (JSON).']
+
+  Note: 'Tổ chức (trung tâm/trường) thuê hệ thống. Chứa gói dịch vụ, giới hạn học viên và thương hiệu white-label.'
+}
+
+Table organization_quota_grants {
+  organization_id bigint [not null, note: 'Tổ chức liên quan (FK tới organizations.id).']
+  actor_user_id uuid [not null, note: 'Người cấp thêm hạn mức.']
+  amount integer [not null, note: 'Số tiền/số lượng.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  note varchar(255) [note: 'Ghi chú.']
+  package_name varchar(255) [not null, note: 'Tên gói dịch vụ.']
+  public_id uuid [not null, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  position integer [not null, note: 'Thứ tự lần cấp trong danh sách của tổ chức.']
+
+  Note: 'Lịch sử cấp thêm hạn mức học viên/gói cho một tổ chức (ai cấp, số lượng, ghi chú).'
+
+  indexes {
+    (organization_id, position) [pk]
+  }
+}
+
+Table users {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  class_name varchar(255) [note: 'Tên lớp của học viên.']
+  credential_hash varchar(255) [note: 'Hash mật khẩu (không lưu mật khẩu gốc).']
+  date_of_birth date [note: 'Ngày sinh.']
+  email varchar(255) [note: 'Email đăng nhập/liên hệ.']
+  full_name varchar(255) [note: 'Họ và tên.']
+  must_change_password boolean [not null, note: 'Bắt buộc đổi mật khẩu ở lần đăng nhập sau.']
+  phone varchar(255) [note: 'Số điện thoại.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  student_code varchar(255) [note: 'Mã học viên.']
+  username varchar(255) [not null, unique, note: 'Tên đăng nhập.']
+  organization_id uuid [note: 'Tổ chức của người dùng; null nếu là người dùng nền tảng.']
+
+  Note: 'Tài khoản người dùng (học viên, giảng viên, admin...). organization_id null nghĩa là người dùng của nền tảng.'
+}
+
+Table user_roles {
+  user_id bigint [not null, note: 'Người dùng (FK tới users.id), một phần khóa chính kép.']
+  role varchar(255) [not null, note: 'Vai trò, một phần khóa chính kép (user_id, role).']
+
+  Note: 'Vai trò của người dùng. Một user có nhiều role; khóa chính kép (user_id, role).'
+
+  indexes {
+    (user_id, role) [pk]
+  }
+}
+
+Table refresh_tokens {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  expires_at timestamptz [not null, note: 'Thời điểm hết hạn.']
+  organization_id uuid [note: 'Tổ chức liên quan (FK tới organizations.id).']
+  revoked boolean [not null, note: 'Token đã bị thu hồi.']
+  token_hash varchar(255) [not null, unique, note: 'Hash của token (không lưu token gốc).']
+  user_id bigint [not null, note: 'Người dùng (FK tới users.id).']
+
+  Note: 'Refresh token đăng nhập (lưu dạng hash) để cấp lại access token; có hạn và có thể bị thu hồi.'
+}
+
+Table password_reset_tokens {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  expires_at timestamptz [not null, note: 'Thời điểm hết hạn.']
+  token_hash varchar(255) [not null, unique, note: 'Hash của token (không lưu token gốc).']
+  used_at timestamptz [note: 'Thời điểm token đã được dùng.']
+  user_id bigint [not null, note: 'Người dùng (FK tới users.id).']
+
+  Note: 'Token đặt lại mật khẩu gửi qua email, dùng một lần và có thời hạn.'
+}
+
+Table programs {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  description varchar(255) [note: 'Mô tả.']
+  end_date date [note: 'Ngày kết thúc.']
+  name varchar(255) [not null, note: 'Tên hiển thị.']
+  start_date date [note: 'Ngày bắt đầu.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  organization_id bigint [not null, note: 'Tổ chức liên quan (FK tới organizations.id).']
+
+  Note: 'Chương trình đào tạo của một tổ chức; gom các lớp học.'
+}
+
+Table classes {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  name varchar(255) [not null, note: 'Tên hiển thị.']
+  organization_id uuid [not null, note: 'Tổ chức liên quan (FK tới organizations.id).']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  program_id bigint [not null, note: 'Chương trình (FK tới programs.id).']
+
+  Note: 'Lớp học thuộc một chương trình/tổ chức.'
+}
+
+Table class_students {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  organization_id uuid [not null, note: 'Tổ chức liên quan (FK tới organizations.id).']
+  student_public_id uuid [not null, unique, note: 'Học viên liên quan (users.public_id, không ràng buộc DB).']
+  class_id bigint [not null, note: 'Lớp học (FK tới classes.id).']
+
+  Note: 'Bảng nối: học viên nào thuộc lớp nào.'
+}
+
+Table service_plans {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  currency varchar(3) [not null, note: 'Đơn vị tiền tệ.']
+  description varchar(255) [note: 'Mô tả.']
+  duration_days integer [note: 'Thời hạn gói (ngày).']
+  extra_student_slots integer [note: 'Số chỗ học viên cộng thêm.']
+  max_students_per_session integer [note: 'Số học viên tối đa mỗi ca thi.']
+  name varchar(255) [not null, note: 'Tên hiển thị.']
+  price numeric(19,2) [not null, note: 'Giá gói.']
+  status varchar(32) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  type varchar(32) [not null, note: 'Loại.']
+  version bigint [not null, note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+
+  Note: 'Danh mục gói dịch vụ bán cho tổ chức/học viên (giá, giới hạn).'
+}
+
+Table orders {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  amount numeric(19,2) [not null, note: 'Số tiền/số lượng.']
+  currency varchar(3) [not null, note: 'Đơn vị tiền tệ.']
+  order_code bigint [not null, unique, note: 'Mã đơn gửi cổng thanh toán.']
+  paid_at timestamptz [note: 'Thời điểm thanh toán xong.']
+  payment_link_url varchar(512) [note: 'Liên kết thanh toán.']
+  plan_id uuid [not null, note: 'Gói dịch vụ (service_plans).']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+
+  Note: 'Đơn mua gói dịch vụ.'
+}
+
+Table order_payments {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  processed boolean [not null, note: 'Đã xử lý webhook thanh toán này.']
+  raw_payload text [not null, note: 'Dữ liệu thô từ cổng thanh toán.']
+  received_at timestamptz [not null, note: 'Thời điểm nhận webhook.']
+  order_id bigint [not null, note: 'Đơn hàng (FK tới orders.id).']
+
+  Note: 'Các lần thanh toán của một đơn hàng.'
+}
+
+Table subscriptions {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  activation_source varchar(16) [not null, note: 'Cách kích hoạt gói (mua hoặc mã license).']
+  expires_at timestamptz [not null, note: 'Thời điểm hết hạn.']
+  license_key varchar(32) [not null, unique, note: 'Mã license đã dùng.']
+  max_students_per_session integer [not null, note: 'Số học viên tối đa mỗi ca thi.']
+  plan_id uuid [not null, note: 'Gói dịch vụ (service_plans).']
+  starts_at timestamptz [not null, note: 'Thời điểm bắt đầu hiệu lực.']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+
+  Note: 'Gói đăng ký đang/đã hiệu lực của người dùng hoặc tổ chức sau khi mua.'
+}
+
+Table license_codes {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  code varchar(32) [not null, unique, note: 'Mã.']
+  code_expires_at timestamptz [note: 'Hạn dùng mã để kích hoạt.']
+  issued_at timestamptz [not null, note: 'Thời điểm phát hành mã.']
+  issued_by uuid [not null, note: 'Người phát hành (users.public_id).']
+  plan_id uuid [not null, note: 'Gói dịch vụ (service_plans).']
+  redeemed_at timestamptz [note: 'Thời điểm mã được kích hoạt.']
+  redeemed_by_tenant_id uuid [note: 'Tổ chức đã kích hoạt mã.']
+  revoke_reason varchar(255) [note: 'Lý do thu hồi mã.']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  subscription_id uuid [unique, note: 'Gói đăng ký (subscriptions).']
+  bound_tenant_id uuid [note: 'Tổ chức mà mã chỉ dùng được cho (nếu có).']
+  requested_starts_at timestamptz [note: 'Thời điểm bắt đầu hiệu lực yêu cầu khi kích hoạt.']
+  contract_reference varchar(64) [note: 'Mã hợp đồng liên quan.']
+  note varchar(500) [note: 'Ghi chú.']
+
+  Note: 'Mã kích hoạt (license) có thể gắn với tổ chức, dùng để kích hoạt gói.'
+}
+
+Table question_types {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  active boolean [not null, note: 'Đang bật dùng.']
+  author_user_public_id uuid [note: 'Người tạo/soạn (users.public_id, không ràng buộc DB).']
+  authoring_contract_key varchar(96) [note: 'Khóa hợp đồng soạn câu hỏi.']
+  authoring_contract_version integer [note: 'Phiên bản hợp đồng soạn.']
+  code varchar(64) [not null, unique, note: 'Mã.']
+  display_name varchar(128) [not null, note: 'Tên hiển thị.']
+  display_order integer [not null, note: 'Thứ tự hiển thị.']
+  first_published_at timestamptz [note: 'Lần đầu phát hành.']
+  lifecycle_status varchar(16) [not null, note: 'Vòng đời của dạng câu (nháp, đang dùng, ngừng).']
+  normalized_display_name varchar(128) [not null, unique, note: 'Tên chuẩn hóa để so sánh trùng.']
+  requires_audio_prompt boolean [not null, note: 'Câu hỏi phải có audio đề.']
+  requires_correct_answer boolean [not null, note: 'Phải có đáp án đúng.']
+  requires_image_prompt boolean [not null, note: 'Phải có ảnh đề.']
+  requires_options boolean [not null, note: 'Phải có các lựa chọn.']
+  requires_prompt_text boolean [not null, note: 'Phải có nội dung đề.']
+  requires_reference_answer boolean [not null, note: 'Phải có đáp án tham khảo.']
+  requires_single_correct_option boolean [not null, note: 'Chỉ được có một lựa chọn đúng.']
+  requires_word_count boolean [not null, note: 'Phải khai báo giới hạn số từ.']
+  runtime_answer_schema_version integer [note: 'Phiên bản schema của payload câu trả lời mà app client gửi cho dạng câu này.']
+  runtime_behavior_key varchar(64) [note: 'Khóa hành vi chạy của dạng câu (cách app xử lý thời gian, thu âm, chuyển câu).']
+  runtime_locked_at timestamptz [note: 'Thời điểm khóa cấu hình runtime (sau khi đã phát hành, không đổi tùy tiện).']
+  runtime_min_app_version varchar(32) [note: 'Phiên bản app tối thiểu có thể hiển thị dạng câu này.']
+  runtime_profile_key varchar(96) [note: 'Khóa profile runtime: gói cấu hình quyết định cách app render và chấm dạng câu.']
+  runtime_profile_version integer [note: 'Phiên bản của profile runtime.']
+  runtime_renderer_key varchar(96) [note: 'Khóa bộ render giao diện mà app dùng để hiển thị câu hỏi.']
+  runtime_required_capabilities text[] [not null, note: 'Mảng tính năng client bắt buộc có để làm dạng câu này.']
+  runtime_scoring_mode varchar(16) [note: 'Chế độ chấm của dạng câu (tự động, AI hoặc giảng viên).']
+  runtime_scoring_profile_key varchar(64) [note: 'Khóa profile chấm điểm áp dụng cho dạng câu.']
+  runtime_scoring_profile_version integer [note: 'Phiên bản profile chấm điểm.']
+  scored boolean [not null, note: 'Dạng câu có tính điểm.']
+  screen_key varchar(96) [note: 'Khóa màn hình hiển thị.']
+  section varchar(16) [not null, note: 'Phần thi (Speaking, Writing, Reading, Listening).']
+  short_name varchar(32) [not null, note: 'Tên rút gọn.']
+  task_type_key varchar(64) [not null, unique, note: 'Khóa dạng câu hỏi PTE (ví dụ Read Aloud).']
+  uses_option_order_as_correct_position boolean [not null, note: 'Thứ tự lựa chọn chính là vị trí đúng.']
+  instruction varchar(500) [note: 'Hướng dẫn hiển thị cho thí sinh.']
+  stimulus_before_timer boolean [not null, default: false, note: 'Phát đề (audio/ảnh) trước khi tính giờ.']
+  stimulus_estimate_seconds integer [not null, default: 0, note: 'Thời gian ước tính của phần đề.']
+
+  Note: 'Danh mục dạng câu hỏi PTE (task type) kèm cấu hình hiển thị, thời gian, chấm điểm.'
+}
+
+Table questions {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  audio_prompt_ref uuid [note: 'Tham chiếu tới media audio đề bài (media_objects).']
+  author_user_public_id uuid [note: 'Người tạo/soạn (users.public_id, không ràng buộc DB).']
+  availability_flags_explicit boolean [not null, note: 'Cờ khả dụng đã được đặt rõ ràng (không dùng mặc định).']
+  available_for_exam boolean [not null, note: 'Được dùng trong bài thi.']
+  available_for_practice boolean [not null, note: 'Được dùng trong luyện tập.']
+  correct_answer_text text [note: 'Đáp án đúng.']
+  is_current boolean [not null, note: 'Là bản hiện hành của nhóm phiên bản.']
+  ever_published boolean [note: 'Từng được phát hành.']
+  image_prompt_ref uuid [note: 'Tham chiếu tới media ảnh đề bài (media_objects).']
+  max_word_count integer [note: 'Số từ tối đa.']
+  min_word_count integer [note: 'Số từ tối thiểu.']
+  pool varchar(16) [not null, note: 'Nhóm/kho câu hỏi.']
+  prompt_text text [note: 'Nội dung đề/prompt hiển thị cho thí sinh.']
+  pte_task_type varchar(255) [note: 'Dạng câu hỏi PTE (task type).']
+  reference_answer_text text [note: 'Đáp án tham khảo.']
+  rejection_reason varchar(500) [note: 'Lý do từ chối.']
+  revision_group_public_id uuid [not null, note: 'Nhóm các phiên bản của cùng một câu.']
+  revision_number integer [not null, note: 'Số thứ tự phiên bản trong nhóm.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  supersedes_public_id uuid [note: 'Câu mà bản này thay thế.']
+  task_type_key varchar(64) [not null, note: 'Khóa dạng câu hỏi PTE (ví dụ Read Aloud).']
+  task_type_section varchar(16) [not null, note: 'Phần thi của dạng câu.']
+  tenant_id uuid [note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  version bigint [not null, note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+  cefr_level varchar(2) [note: 'Mức CEFR của câu hỏi (A1 đến C2).']
+  generation_meta jsonb [note: 'Thông tin AI sinh (prompt, model...) dạng JSON.']
+  content_hash varchar(64) [note: 'Hash nội dung để phát hiện trùng/thay đổi.']
+  generation_job_public_id uuid [note: 'Job AI đã sinh câu này.']
+  generation_item_index integer [note: 'Thứ tự mục trong job sinh.']
+  answer_hint_vi text [note: 'Gợi ý đáp án bằng tiếng Việt.']
+  answer_hint_en text [note: 'Gợi ý đáp án bằng tiếng Anh.']
+
+  Note: 'Ngân hàng câu hỏi: nội dung, đáp án, mức CEFR, nguồn (nhập tay hoặc AI sinh).'
+}
+
+Table question_options {
+  question_id bigint [not null, note: 'Câu hỏi (FK tới questions.id).']
+  blank_index integer [note: 'Vị trí chỗ trống mà lựa chọn thuộc về (dạng điền chỗ trống).']
+  correct boolean [not null, note: 'Là lựa chọn đúng.']
+  correct_gap_index integer [note: 'Vị trí đúng của lựa chọn (dạng kéo thả).']
+  order_index integer [not null, note: 'Thứ tự sắp xếp.']
+  public_id uuid [not null, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  text text [not null, note: 'Nội dung văn bản.']
+
+  Note: 'Các lựa chọn/đáp án của một câu hỏi.'
+}
+
+Table media_objects {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  asset_id varchar(255) [note: 'Mã tài sản trên kho lưu trữ.']
+  audio_prompt boolean [not null, default: false, note: 'Là audio đề bài.']
+  cloudinary_delivery_type varchar(24) [not null, note: 'Kiểu phân phối trên Cloudinary.']
+  cloudinary_public_id varchar(255) [note: 'Mã công khai trên Cloudinary.']
+  cloudinary_resource_type varchar(255) [note: 'Loại tài nguyên Cloudinary (ảnh, video/audio).']
+  content_type varchar(255) [not null, note: 'MIME type của tệp.']
+  duration_seconds integer [note: 'Độ dài audio (giây).']
+  owner_public_id uuid [not null, note: 'Người sở hữu tệp.']
+  practice_item_public_id uuid [note: 'Câu luyện tập mà tệp thuộc về.']
+  practice_session_public_id uuid [note: 'Buổi luyện tập mà tệp thuộc về.']
+  purpose varchar(64) [note: 'Mục đích sử dụng tệp (đề bài, bài nói...).']
+  secure_url text [note: 'URL an toàn để truy cập tệp.']
+  size_bytes bigint [note: 'Dung lượng tệp (byte).']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  storage_key varchar(255) [not null, unique, note: 'Khóa lưu trữ nội bộ.']
+  tenant_id uuid [note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+
+  Note: 'Tệp media (audio, ảnh, bản ghi âm) gắn với câu hỏi hoặc bài luyện tập.'
+}
+
+Table question_generation_batches {
+  id bigint [pk, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  requested_by_user_public_id uuid [not null, note: 'Người yêu cầu thao tác.']
+  pool varchar(16) [not null, note: 'Nhóm/kho câu hỏi.']
+  rows jsonb [not null, note: 'Danh sách yêu cầu sinh (JSON), mỗi dòng là một cấu hình.']
+  total_requested integer [not null, note: 'Tổng số câu yêu cầu sinh.']
+  status varchar(24) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  succeeded_count integer [not null, default: 0, note: 'Số câu sinh thành công.']
+  failed_count integer [not null, default: 0, note: 'Số câu thất bại.']
+  cancelled_count integer [not null, default: 0, note: 'Số câu bị hủy.']
+  cancel_requested boolean [not null, default: false, note: 'Đã yêu cầu hủy batch.']
+  failure_code varchar(64) [note: 'Mã lỗi khi thất bại.']
+  started_at timestamptz [note: 'Thời điểm bắt đầu.']
+  finished_at timestamptz [note: 'Thời điểm kết thúc.']
+  paused_at timestamptz [note: 'Thời điểm tạm dừng.']
+
+  Note: 'Một đợt yêu cầu AI sinh câu hỏi hàng loạt (tổng số cần sinh, trạng thái).'
+}
+
+Table question_generation_jobs {
+  id bigint [pk, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  requested_by_user_public_id uuid [not null, note: 'Người yêu cầu thao tác.']
+  task_type_key varchar(64) [not null, note: 'Khóa dạng câu hỏi PTE (ví dụ Read Aloud).']
+  cefr_level varchar(2) [not null, note: 'Mức CEFR của câu hỏi (A1 đến C2).']
+  pool varchar(16) [not null, note: 'Nhóm/kho câu hỏi.']
+  topic_hint varchar(500) [note: 'Gợi ý chủ đề cho AI.']
+  requested_count integer [not null, note: 'Số câu cần sinh.']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  succeeded_count integer [not null, default: 0, note: 'Số mục sinh thành công.']
+  failed_count integer [not null, default: 0, note: 'Số mục thất bại.']
+  worker_id varchar(64) [note: 'Định danh worker đang xử lý.']
+  lease_until timestamptz [note: 'Worker giữ bản ghi đến thời điểm này; quá hạn thì worker khác được nhận.']
+  started_at timestamptz [note: 'Thời điểm bắt đầu.']
+  finished_at timestamptz [note: 'Thời điểm kết thúc.']
+  failure_code varchar(64) [note: 'Mã lỗi khi thất bại.']
+  save_questions boolean [not null, default: true, note: 'Lưu thẳng kết quả vào ngân hàng câu hỏi.']
+  image_kind varchar(16) [not null, default: 'AUTO', note: 'Loại ảnh cần sinh.']
+  batch_id bigint [note: 'Batch sinh câu hỏi (FK tới question_generation_batches.id).']
+  batch_seq integer [note: 'Thứ tự job trong batch.']
+  batch_row_index integer [note: 'Dòng của batch mà job thực hiện.']
+
+  Note: 'Từng công việc sinh câu hỏi thuộc một batch.'
+}
+
+Table question_generation_job_items {
+  id bigint [pk, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  job_id bigint [not null, note: 'Job sinh câu hỏi (FK tới question_generation_jobs.id).']
+  item_index integer [not null, note: 'Thứ tự mục trong job.']
+  stage varchar(24) [not null, note: 'Giai đoạn xử lý của mục.']
+  question_public_id uuid [note: 'Câu hỏi liên quan (questions.public_id).']
+  failure_code varchar(64) [note: 'Mã lỗi khi thất bại.']
+  failure_note varchar(300) [note: 'Ghi chú lỗi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+
+  Note: 'Từng câu hỏi kết quả của một job sinh câu hỏi.'
+
+  indexes {
+    (job_id, item_index) [unique]
+  }
+}
+
+Table ai_providers {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  name varchar(80) [not null, note: 'Tên hiển thị.']
+  kind varchar(32) [not null, note: 'Loại.']
+  base_url varchar(300) [note: 'URL gốc của API nhà cung cấp.']
+  region varchar(40) [note: 'Vùng đặt máy chủ/endpoint.']
+  api_key_ciphertext text [note: 'API key đã mã hóa (không lưu dạng rõ).']
+  api_key_last4 varchar(4) [note: '4 ký tự cuối của API key, để nhận biết mà không lộ khóa.']
+  version bigint [not null, default: 0, note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+
+  Note: 'Nhà cung cấp AI (tên, loại, vùng) dùng cho sinh câu hỏi/chấm điểm.'
+}
+
+Table ai_feature_bindings {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  feature varchar(40) [not null, unique, note: 'Tính năng AI được gán (ví dụ sinh câu hỏi, chấm bài).']
+  provider_id bigint [note: 'Provider chính; có thể null.']
+  model varchar(100) [note: 'Tên model AI.']
+  version bigint [not null, default: 0, note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+  backup_provider_id bigint [note: 'Provider dự phòng khi provider chính lỗi (ai_providers.id).']
+  backup_model varchar(100) [note: 'Model dùng với provider dự phòng.']
+
+  Note: 'Gán tính năng AI nào dùng provider/model nào, kèm provider dự phòng.'
+}
+
+Table ai_prompt_versions {
+  id bigint [pk, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  kind varchar(16) [not null, note: 'Loại.']
+  prompt_key varchar(64) [not null, note: 'Khóa prompt (mỗi khóa có nhiều phiên bản).']
+  version_no integer [not null, note: 'Số phiên bản của prompt.']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  content jsonb [not null, note: 'Nội dung prompt dạng JSON.']
+  content_hash varchar(64) [not null, note: 'Hash nội dung để phát hiện trùng/thay đổi.']
+  author_user_public_id uuid [note: 'Người tạo/soạn (users.public_id, không ràng buộc DB).']
+  updated_by_user_public_id uuid [note: 'Người cập nhật gần nhất.']
+  approver_user_public_id uuid [note: 'Người duyệt.']
+  rejection_reason varchar(1000) [note: 'Lý do từ chối.']
+  submitted_at timestamptz [note: 'Thời điểm nộp.']
+  decided_at timestamptz [note: 'Thời điểm quyết định (duyệt/từ chối) phiên bản.']
+  activated_at timestamptz [note: 'Thời điểm kích hoạt.']
+  retired_at timestamptz [note: 'Thời điểm ngừng sử dụng.']
+  lock_version bigint [not null, default: 0, note: 'Số phiên bản để khóa lạc quan, chống ghi đè đồng thời.']
+  test_passed boolean [note: 'Prompt đã qua bước thử nghiệm hay chưa.']
+  tested_content_hash varchar(64) [note: 'Hash nội dung đã được thử, để chắc nội dung không đổi sau khi thử.']
+  test_note varchar(500) [note: 'Ghi chú kết quả thử nghiệm.']
+  tested_by_user_public_id uuid [note: 'Người thử nghiệm.']
+  tested_at timestamptz [note: 'Thời điểm thử nghiệm.']
+
+  Note: 'Các phiên bản prompt AI, có thể kích hoạt hoặc retire.'
+
+  indexes {
+    (kind, prompt_key, version_no) [unique]
+  }
+}
+
+Table ai_config_revision {
+  id smallint [pk, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  revision bigint [not null, note: 'Số revision hiện tại; tăng khi cấu hình AI đổi để các node làm mới cache.']
+
+  Note: 'Bộ đếm revision cấu hình AI; tăng mỗi khi cấu hình đổi để làm mới cache.'
+}
+
+Table generation_usage_daily {
+  usage_date date [not null, note: 'Ngày thống kê.']
+  role varchar(16) [not null, note: 'Vai trò.']
+  model varchar(64) [not null, note: 'Tên model AI.']
+  calls integer [not null, default: 0, note: 'Số lượt gọi AI trong ngày.']
+  tokens_in bigint [not null, default: 0, note: 'Số token đầu vào gửi tới AI.']
+  tokens_out bigint [not null, default: 0, note: 'Số token AI trả về.']
+
+  Note: 'Thống kê lượt gọi và token AI sinh câu hỏi theo ngày/model.'
+
+  indexes {
+    (usage_date, role, model) [pk]
+  }
+}
+
+Table application_questions {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  prompt_vi varchar(500) [not null, note: 'Nội dung câu hỏi tiếng Việt.']
+  prompt_en varchar(500) [not null, note: 'Nội dung câu hỏi tiếng Anh.']
+  question_type varchar(16) [not null, note: 'Loại câu trả lời (văn bản, số, chọn...).']
+  min_value integer [note: 'Giá trị/độ dài tối thiểu.']
+  max_value integer [note: 'Giá trị/độ dài tối đa.']
+  required boolean [not null, default: false, note: 'Bắt buộc trả lời.']
+  active boolean [not null, default: true, note: 'Đang dùng trong form.']
+  sort_order integer [not null, default: 0, note: 'Thứ tự hiển thị.']
+  options jsonb [note: 'Các lựa chọn (JSON) nếu là câu chọn.']
+
+  Note: 'Câu hỏi trong form đăng ký tổ chức (nội dung vi/en, loại, bắt buộc, thứ tự).'
+}
+
+Table exam_definitions {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  author_user_public_id uuid [note: 'Người tạo/soạn (users.public_id, không ràng buộc DB).']
+  code varchar(255) [not null, note: 'Mã.']
+  lock_version bigint [not null, note: 'Số phiên bản để khóa lạc quan, chống ghi đè đồng thời.']
+  name varchar(255) [not null, note: 'Tên hiển thị.']
+  rejection_reason varchar(1000) [note: 'Lý do từ chối.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  template_policy varchar(16) [not null, note: 'Loại mẫu: STANDARD_PTE (chuẩn PTE) hoặc CUSTOM (tự tùy chỉnh).']
+  version integer [not null, note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+  tenant_id uuid [note: 'Tổ chức sở hữu mẫu; null là mẫu mặc định của nền tảng.']
+  base_definition_public_id uuid [note: 'Mẫu gốc mà mẫu này được sao chép/dẫn xuất.']
+  sw_min_seconds integer [note: 'Thời gian tối thiểu phần Speaking & Writing (giây).']
+  sw_max_seconds integer [note: 'Thời gian tối đa phần Speaking & Writing (giây).']
+  reading_min_seconds integer [note: 'Thời gian tối thiểu phần Reading (giây).']
+  reading_max_seconds integer [note: 'Thời gian tối đa phần Reading (giây).']
+  listening_min_seconds integer [note: 'Thời gian tối thiểu phần Listening (giây).']
+  listening_max_seconds integer [note: 'Thời gian tối đa phần Listening (giây).']
+  total_max_seconds integer [note: 'Tổng thời gian tối đa của bài thi (giây).']
+  rubric_version_public_id uuid [note: 'Phiên bản rubric chấm điểm đã áp dụng.']
+  approved_at timestamptz [note: 'Thời điểm được duyệt.']
+  approved_by uuid [note: 'Người duyệt.']
+  reading_seconds integer [note: 'Thời gian phần Reading cố định (giây).']
+  listening_seconds integer [note: 'Thời gian phần Listening cố định (giây).']
+
+  Note: 'Mẫu bài thi (đề cương): cấu hình mode, thời gian, chính sách. tenant_id null là mẫu mặc định nền tảng.'
+}
+
+Table exam_definition_items {
+  exam_definition_id bigint [not null, note: 'Mẫu bài thi (FK tới exam_definitions.id).']
+  listening_weight numeric(5,2) [not null, note: 'Trọng số đóng góp vào điểm Listening.']
+  max_count integer [not null, note: 'Số câu tối đa của dạng này.']
+  min_count integer [not null, note: 'Số câu tối thiểu của dạng này.']
+  overall_weight numeric(5,2) [not null, note: 'Trọng số đóng góp vào điểm tổng.']
+  prep_seconds integer [not null, note: 'Thời gian chuẩn bị (giây).']
+  reading_weight numeric(5,2) [not null, note: 'Trọng số đóng góp vào điểm Reading.']
+  response_seconds integer [not null, note: 'Thời gian trả lời (giây).']
+  runtime_answer_schema_version integer [note: 'Phiên bản schema của payload câu trả lời mà app client gửi cho dạng câu này.']
+  runtime_authoring_contract_key varchar(96) [note: 'Khóa hợp đồng soạn câu hỏi (quy định các trường bắt buộc khi tác giả tạo câu).']
+  runtime_authoring_contract_version integer [note: 'Phiên bản hợp đồng soạn câu hỏi.']
+  runtime_behavior_key varchar(64) [note: 'Khóa hành vi chạy của dạng câu (cách app xử lý thời gian, thu âm, chuyển câu).']
+  runtime_contract_version integer [note: 'Phiên bản hợp đồng runtime giữa server và app client.']
+  runtime_min_app_version varchar(32) [note: 'Phiên bản app tối thiểu có thể hiển thị dạng câu này.']
+  runtime_profile_key varchar(96) [note: 'Khóa profile runtime: gói cấu hình quyết định cách app render và chấm dạng câu.']
+  runtime_profile_status varchar(16) [note: 'Trạng thái profile runtime (ví dụ ACTIVE).']
+  runtime_profile_version integer [note: 'Phiên bản của profile runtime.']
+  runtime_renderer_key varchar(96) [note: 'Khóa bộ render giao diện mà app dùng để hiển thị câu hỏi.']
+  runtime_required_client_capabilities varchar(512) [note: 'Danh sách tính năng client bắt buộc có (CSV), ví dụ ghi âm, phát audio.']
+  runtime_scoring_mode varchar(16) [note: 'Chế độ chấm của dạng câu (tự động, AI hoặc giảng viên).']
+  runtime_scoring_profile_key varchar(64) [note: 'Khóa profile chấm điểm áp dụng cho dạng câu.']
+  runtime_scoring_profile_version integer [note: 'Phiên bản profile chấm điểm.']
+  runtime_screen_key varchar(96) [note: 'Khóa màn hình app dùng để hiển thị dạng câu.']
+  scoring_method varchar(255) [not null, note: 'Cách chấm điểm (tự động, AI hoặc giảng viên).']
+  section varchar(255) [not null, note: 'Phần thi (Speaking, Writing, Reading, Listening).']
+  sequence integer [not null, note: 'Thứ tự mục trong mẫu bài thi.']
+  speaking_weight numeric(5,2) [not null, note: 'Trọng số đóng góp vào điểm Speaking.']
+  task_type varchar(255) [note: 'Dạng câu hỏi (task type).']
+  task_type_key varchar(64) [not null, note: 'Khóa dạng câu hỏi PTE (ví dụ Read Aloud).']
+  writing_weight numeric(5,2) [not null, note: 'Trọng số đóng góp vào điểm Writing.']
+
+  Note: 'Các phần/mục câu hỏi trong một mẫu bài thi.'
+
+  indexes {
+    (exam_definition_id, task_type_key) [unique]
+  }
+}
+
+Table exam_definition_cefr_targets {
+  exam_definition_id bigint [not null, note: 'Mẫu bài thi (FK tới exam_definitions.id).']
+  level varchar(2) [not null, note: 'Mức CEFR mục tiêu.']
+  percent integer [not null, note: 'Tỷ lệ phần trăm câu thuộc mức CEFR này.']
+
+  Note: 'Mức CEFR mục tiêu của một mẫu bài thi.'
+
+  indexes {
+    (exam_definition_id, level) [pk]
+  }
+}
+
+Table exam_blueprints {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  author_user_public_id uuid [note: 'Người tạo/soạn (users.public_id, không ràng buộc DB).']
+  name varchar(255) [not null, note: 'Tên hiển thị.']
+  rejection_reason varchar(255) [note: 'Lý do từ chối.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  tenant_id uuid [note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  version bigint [not null, note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+
+  Note: 'Bản thiết kế dùng để lắp ráp phiên bản đề thi.'
+}
+
+Table blueprint_items {
+  blueprint_id bigint [not null, note: 'Blueprint (FK tới exam_blueprints.id).']
+  order_index integer [not null, note: 'Thứ tự sắp xếp.']
+  question_public_id uuid [not null, note: 'Câu hỏi liên quan (questions.public_id).']
+  section varchar(255) [not null, note: 'Phần thi (Speaking, Writing, Reading, Listening).']
+
+  Note: 'Các mục (dạng câu, số lượng) của một blueprint.'
+}
+
+Table exam_versions {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  exam_definition_public_id uuid [not null, note: 'Mẫu bài thi liên quan (exam_definitions.public_id).']
+  exam_definition_version integer [not null, note: 'Phiên bản mẫu bài thi tại thời điểm tạo.']
+  generation_algorithm_version varchar(32) [note: 'Phiên bản thuật toán lắp đề.']
+  generation_seed bigint [note: 'Seed ngẫu nhiên để tái tạo đúng đề.']
+  name varchar(255) [not null, note: 'Tên hiển thị.']
+  pool_policy_fingerprint varchar(128) [note: 'Dấu vân tay chính sách chọn câu từ pool.']
+  source_blueprint_public_id uuid [not null, note: 'Blueprint dùng để lắp đề này.']
+  tenant_id uuid [note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  version integer [not null, note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+  assembly_report text [note: 'Báo cáo quá trình lắp đề (thiếu câu, cảnh báo).']
+
+  Note: 'Phiên bản đề thi đã lắp ráp và chốt từ blueprint/mẫu bài thi.'
+}
+
+Table exam_version_items {
+  exam_version_id bigint [not null, note: 'Phiên bản đề thi (FK tới exam_versions.id).']
+  audio_prompt_ref uuid [note: 'Tham chiếu tới media audio đề bài (media_objects).']
+  correct_answer_text text [note: 'Đáp án đúng.']
+  image_prompt_ref uuid [note: 'Tham chiếu tới media ảnh đề bài (media_objects).']
+  max_word_count integer [note: 'Số từ tối đa.']
+  min_word_count integer [note: 'Số từ tối thiểu.']
+  options_json text [note: 'Danh sách lựa chọn của câu hỏi dạng JSON (snapshot).']
+  order_index integer [not null, note: 'Thứ tự sắp xếp.']
+  prompt_text text [note: 'Nội dung đề/prompt hiển thị cho thí sinh.']
+  pte_task_type varchar(255) [note: 'Dạng câu hỏi PTE (task type).']
+  public_id uuid [not null, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  reference_answer_text text [note: 'Đáp án tham khảo.']
+  runtime_answer_schema_version integer [note: 'Phiên bản schema của payload câu trả lời mà app client gửi cho dạng câu này.']
+  runtime_authoring_contract_key varchar(96) [note: 'Khóa hợp đồng soạn câu hỏi (quy định các trường bắt buộc khi tác giả tạo câu).']
+  runtime_authoring_contract_version integer [note: 'Phiên bản hợp đồng soạn câu hỏi.']
+  runtime_behavior_key varchar(64) [note: 'Khóa hành vi chạy của dạng câu (cách app xử lý thời gian, thu âm, chuyển câu).']
+  runtime_contract_version integer [note: 'Phiên bản hợp đồng runtime giữa server và app client.']
+  runtime_mapping_status varchar(32) [note: 'Trạng thái ánh xạ câu hỏi sang profile runtime lúc chốt đề.']
+  runtime_mapping_version varchar(32) [note: 'Phiên bản ánh xạ sang profile runtime.']
+  runtime_min_supported_app_version varchar(32) [note: 'Phiên bản app tối thiểu có thể hiển thị câu này (chụp lúc chốt đề).']
+  runtime_profile_key varchar(96) [note: 'Khóa profile runtime: gói cấu hình quyết định cách app render và chấm dạng câu.']
+  runtime_profile_status varchar(16) [note: 'Trạng thái profile runtime (ví dụ ACTIVE).']
+  runtime_profile_version integer [note: 'Phiên bản của profile runtime.']
+  runtime_renderer_key varchar(96) [note: 'Khóa bộ render giao diện mà app dùng để hiển thị câu hỏi.']
+  runtime_required_client_capabilities varchar(512) [note: 'Danh sách tính năng client bắt buộc có (CSV), ví dụ ghi âm, phát audio.']
+  runtime_scoring_configuration_digest varchar(128) [note: 'Hash cấu hình chấm điểm lúc chốt đề, để phát hiện thay đổi.']
+  runtime_scoring_implementation_version varchar(96) [note: 'Phiên bản cài đặt bộ chấm lúc chốt đề.']
+  runtime_scoring_mode varchar(16) [note: 'Chế độ chấm của dạng câu (tự động, AI hoặc giảng viên).']
+  runtime_scoring_profile_key varchar(64) [note: 'Khóa profile chấm điểm áp dụng cho dạng câu.']
+  runtime_scoring_profile_version integer [note: 'Phiên bản profile chấm điểm.']
+  runtime_screen_key varchar(96) [note: 'Khóa màn hình app dùng để hiển thị dạng câu.']
+  section varchar(255) [not null, note: 'Phần thi (Speaking, Writing, Reading, Listening).']
+  source_question_public_id uuid [not null, note: 'Câu hỏi gốc trong ngân hàng mà bản chụp này lấy từ đó.']
+  task_type_code varchar(64) [note: 'Mã dạng câu (chụp lúc chốt đề).']
+  task_type_display_name varchar(128) [note: 'Tên hiển thị dạng câu (chụp lúc chốt đề).']
+  task_type_key varchar(64) [not null, note: 'Khóa dạng câu hỏi PTE (ví dụ Read Aloud).']
+  title varchar(255) [not null, note: 'Tiêu đề.']
+
+  Note: 'Từng câu hỏi cụ thể nằm trong một phiên bản đề thi.'
+}
+
+Table exam_sessions {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  capacity integer [not null, note: 'Sức chứa tối đa của ca thi.']
+  closes_at timestamptz [not null, note: 'Thời điểm đóng ca thi.']
+  draft_version bigint [not null, note: 'Số phiên bản bản nháp, chống ghi đè khi nhiều người sửa.']
+  exam_definition_public_id uuid [note: 'Mẫu bài thi liên quan (exam_definitions.public_id).']
+  exam_definition_version integer [note: 'Phiên bản mẫu bài thi tại thời điểm tạo.']
+  exam_mode varchar(16) [note: 'Chế độ thi (ví dụ thi thật hay luyện tập).']
+  exam_version_public_id uuid [note: 'Phiên bản đề thi liên quan (exam_versions.public_id).']
+  grading_completed_at timestamptz [note: 'Thời điểm chấm xong.']
+  grading_frozen_at timestamptz [note: 'Thời điểm đóng băng việc chấm.']
+  grading_frozen_by_public_id uuid [note: 'Người đóng băng việc chấm.']
+  grading_marking_mode varchar(24) [note: 'Chế độ chấm của ca thi.']
+  grading_preview_version varchar(128) [note: 'Phiên bản xem trước điểm khi chấm.']
+  grading_status varchar(16) [note: 'Tiến độ chấm của ca thi.']
+  license_key varchar(64) [not null, note: 'Mã license đã dùng.']
+  max_retries_per_student integer [not null, note: 'Số lần làm lại tối đa của mỗi học viên.']
+  name varchar(255) [not null, note: 'Tên hiển thị.']
+  opens_at timestamptz [not null, note: 'Thời điểm mở ca thi.']
+  answer_integrity_level varchar(255) [note: 'Mức bảo vệ tính toàn vẹn câu trả lời khi thi.']
+  device_check_required boolean [note: 'Bắt buộc kiểm tra thiết bị (mic, loa) trước khi thi.']
+  lockdown_mode varchar(255) [note: 'Chế độ khóa màn hình/chống thoát khi thi.']
+  proctor_required boolean [note: 'Bắt buộc có giám thị.']
+  replay_policy_limit integer [note: 'Số lần nghe lại tối đa.']
+  replay_policy_type varchar(255) [note: 'Kiểu chính sách nghe lại audio.']
+  publication_locked_at timestamptz [note: 'Thời điểm khóa không cho đổi sau khi công bố.']
+  publication_public_id uuid [note: 'Mã đợt công bố kết quả.']
+  reuse_policy varchar(40) [note: 'Chính sách tránh lặp câu: ALLOW, EXCLUDE_STARTED_IN_SERIES, EXCLUDE_ASSIGNED_IN_SERIES hoặc BLOCK_ON_SCHEDULE_OVERLAP.']
+  series_key varchar(128) [note: 'Khóa chuỗi ca thi, dùng để tránh lặp câu giữa các ca.']
+  session_code varchar(24) [not null, unique, note: 'Mã ca thi để thí sinh nhập/tham gia.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  subscription_id uuid [not null, note: 'Gói đăng ký (subscriptions).']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  avoid_repeated_questions boolean [not null, default: false, note: 'Bật chế độ tránh lặp câu hỏi giữa các lượt.']
+
+  Note: 'Ca thi do tổ chức lên lịch: thời gian, đối tượng, giám thị, chính sách.'
+}
+
+Table exam_session_selected_skills {
+  session_id bigint [not null, note: 'Ca thi (FK tới exam_sessions.id).']
+  skill varchar(16) [not null, note: 'Kỹ năng được chọn (Speaking, Writing, Reading, Listening).']
+
+  Note: 'Các kỹ năng được chọn thi trong một ca thi.'
+
+  indexes {
+    (session_id, skill) [pk]
+  }
+}
+
+Table exam_session_cefr_targets {
+  session_id bigint [not null, note: 'Ca thi (FK tới exam_sessions.id).']
+  level varchar(2) [not null, note: 'Mức CEFR (A1 đến C2).']
+  percent integer [not null, note: 'Tỷ lệ phần trăm câu thuộc mức CEFR này.']
+
+  Note: 'Mức CEFR mục tiêu của một ca thi.'
+
+  indexes {
+    (session_id, level) [pk]
+  }
+}
+
+Table exam_session_audience_sources {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  created_by uuid [note: 'Người tạo (users.public_id).']
+  source_public_id uuid [not null, note: 'Mã nguồn đối tượng (lớp hoặc chương trình).']
+  source_type varchar(16) [not null, note: 'Loại nguồn đối tượng.']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  session_id bigint [not null, note: 'Ca thi (FK tới exam_sessions.id).']
+
+  Note: 'Nguồn đối tượng thí sinh của ca thi (lớp, chương trình, danh sách...).'
+
+  indexes {
+    (session_id, source_type, source_public_id) [unique]
+  }
+}
+
+Table exam_session_proctors {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  proctor_public_id uuid [not null, note: 'Giám thị (users.public_id).']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  session_id bigint [not null, note: 'Ca thi (FK tới exam_sessions.id).']
+
+  Note: 'Giám thị được phân công cho một ca thi.'
+
+  indexes {
+    (session_id, proctor_public_id) [unique]
+  }
+}
+
+Table exam_registrations {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  attendance_status varchar(32) [not null, note: 'Điểm danh: UNMARKED, PRESENT, ABSENT hoặc LATE.']
+  attendance_version bigint [not null, note: 'Phiên bản điểm danh, chống ghi đè đồng thời.']
+  identity_note varchar(1000) [note: 'Ghi chú xác minh danh tính.']
+  identity_status varchar(32) [not null, note: 'Xác minh danh tính: UNVERIFIED, VERIFIED hoặc FAILED.']
+  last_action_at timestamptz [note: 'Thời điểm thao tác gần nhất.']
+  last_actor_public_id uuid [note: 'Người thao tác gần nhất.']
+  last_actor_role varchar(32) [note: 'Vai trò người thao tác gần nhất.']
+  last_reason_or_note varchar(1000) [note: 'Lý do hoặc ghi chú của thao tác gần nhất.']
+  license_key varchar(64) [not null, note: 'Mã license đã dùng.']
+  prior_session_name varchar(255) [note: 'Tên ca thi trước đó (khi chuyển ca).']
+  prior_session_public_id uuid [note: 'Ca thi trước đó (khi chuyển ca).']
+  prior_status varchar(16) [note: 'Trạng thái đăng ký trước khi chuyển ca.']
+  published_at timestamptz [note: 'Thời điểm công bố.']
+  reason varchar(32) [note: 'Lý do.']
+  source_summary varchar(1000) [note: 'Tóm tắt nguồn đăng ký (lớp, danh sách...).']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  student_public_id uuid [not null, note: 'Học viên liên quan (users.public_id, không ràng buộc DB).']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  session_id bigint [not null, note: 'Ca thi (FK tới exam_sessions.id).']
+
+  Note: 'Đăng ký dự thi của học viên vào một ca thi, kèm điểm danh và xác minh danh tính.'
+
+  indexes {
+    (session_id, student_public_id) [unique]
+  }
+}
+
+Table exam_attempts {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  active_section varchar(255) [note: 'Phần thi thí sinh đang làm.']
+  answer_integrity_level varchar(255) [not null, note: 'Mức bảo vệ tính toàn vẹn câu trả lời khi thi.']
+  attempt_number integer [not null, note: 'Lần làm thứ mấy của thí sinh trong ca thi.']
+  capability_fingerprint varchar(2048) [note: 'Dấu vân tay năng lực thiết bị/app của thí sinh.']
+  current_order_index integer [not null, default: 0, note: 'Vị trí câu hiện tại.']
+  device_check_passed_at timestamptz [note: 'Thời điểm qua kiểm tra thiết bị.']
+  device_check_required boolean [not null, note: 'Bắt buộc kiểm tra thiết bị (mic, loa) trước khi thi.']
+  exam_definition_public_id uuid [not null, note: 'Mẫu bài thi liên quan (exam_definitions.public_id).']
+  exam_definition_version integer [note: 'Phiên bản mẫu bài thi tại thời điểm tạo.']
+  exam_end_time timestamptz [note: 'Thời điểm kết thúc bài thi tính theo đồng hồ server.']
+  exam_mode varchar(16) [not null, note: 'Chế độ thi (ví dụ thi thật hay luyện tập).']
+  exam_version_public_id uuid [not null, note: 'Phiên bản đề thi liên quan (exam_versions.public_id).']
+  grading_excluded boolean [not null, note: 'Loại khỏi chấm điểm.']
+  grading_exclusion_reason varchar(500) [note: 'Lý do loại khỏi chấm điểm.']
+  last_play_allowed boolean [note: 'Lần phát audio gần nhất có được phép không.']
+  last_play_request_id varchar(255) [note: 'Mã yêu cầu phát audio gần nhất (chống phát trùng).']
+  last_seen_at timestamptz [note: 'Lần cuối client báo còn kết nối.']
+  lockdown_mode varchar(20) [note: 'Chế độ khóa màn hình/chống thoát khi thi.']
+  max_retries_per_student integer [not null, default: 0, note: 'Số lần làm lại tối đa của mỗi học viên.']
+  play_count integer [not null, default: 0, note: 'Số lần đã phát audio.']
+  proctor_required boolean [not null, note: 'Bắt buộc có giám thị.']
+  replay_policy_limit integer [note: 'Số lần nghe lại tối đa.']
+  replay_policy_type varchar(255) [not null, note: 'Kiểu chính sách nghe lại audio.']
+  section_started_at timestamptz [note: 'Thời điểm bắt đầu phần hiện tại.']
+  session_public_id uuid [not null, note: 'Ca thi liên quan (exam_sessions.public_id).']
+  started_at timestamptz [note: 'Thời điểm bắt đầu.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  student_public_id uuid [not null, note: 'Học viên liên quan (users.public_id, không ràng buộc DB).']
+  submitted_at timestamptz [note: 'Thời điểm nộp.']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  version bigint [note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+  reading_budget_seconds integer [note: 'Quỹ thời gian phần Reading (giây).']
+  listening_budget_seconds integer [note: 'Quỹ thời gian phần Listening (giây).']
+
+  Note: 'Lượt làm bài thi của một học viên trong ca thi (bắt đầu, nộp, thời gian từng phần).'
+
+  indexes {
+    (session_public_id, student_public_id, attempt_number) [unique]
+  }
+}
+
+Table attempt_answers {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  confidence varchar(16) [note: 'Độ tin cậy của kết quả chấm.']
+  expired boolean [not null, note: 'Câu đã hết giờ trả lời.']
+  item_order_index integer [not null, note: 'Thứ tự câu trong bài thi.']
+  item_public_id uuid [not null, note: 'Câu trong đề thi/luyện tập mà bản ghi này nói tới.']
+  payload text [note: 'Nội dung trả lời của thí sinh (văn bản/JSON/tham chiếu audio).']
+  selected_evaluation_public_id uuid [note: 'Bản chấm được chọn làm điểm chính thức.']
+  selected_score_source varchar(16) [note: 'Nguồn điểm được chọn (AI hoặc giảng viên).']
+  selected_score_source_at timestamptz [note: 'Thời điểm chọn nguồn điểm.']
+  selected_score_source_by uuid [note: 'Người chọn nguồn điểm.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  attempt_id bigint [not null, note: 'Lượt thi (FK tới exam_attempts.id).']
+
+  Note: 'Câu trả lời của thí sinh cho từng câu trong lượt thi.'
+
+  indexes {
+    (attempt_id, item_public_id) [unique]
+  }
+}
+
+Table exam_incidents {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  attempt_public_id uuid [note: 'Lượt thi liên quan (exam_attempts.public_id).']
+  client_event_id varchar(128) [note: 'Mã sự kiện do client sinh, chống ghi trùng.']
+  client_occurred_at timestamptz [note: 'Thời điểm sự cố theo đồng hồ client.']
+  current_owner_name varchar(255) [note: 'Tên người đang phụ trách xử lý.']
+  current_owner_role varchar(32) [not null, note: 'Vai trò người đang phụ trách.']
+  description text [note: 'Mô tả.']
+  detected_at timestamptz [not null, note: 'Thời điểm hệ thống phát hiện.']
+  origin varchar(16) [not null, note: 'Nguồn ghi nhận (client, giám thị, hệ thống).']
+  reporter_name varchar(255) [note: 'Tên người báo.']
+  reporter_public_id uuid [note: 'Người báo sự cố; null nếu hệ thống tự ghi.']
+  reporter_role varchar(32) [note: 'Vai trò người báo.']
+  resolution_summary text [note: 'Tóm tắt cách xử lý.']
+  session_public_id uuid [not null, note: 'Ca thi liên quan (exam_sessions.public_id).']
+  severity varchar(32) [not null, note: 'Mức nghiêm trọng.']
+  status varchar(32) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  student_public_id uuid [note: 'Học viên liên quan (users.public_id, không ràng buộc DB).']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  title varchar(255) [not null, note: 'Tiêu đề.']
+  type varchar(64) [not null, note: 'Loại.']
+
+  Note: 'Sự cố/vi phạm ghi nhận trong lúc thi (do giám thị hoặc hệ thống báo).'
+
+  indexes {
+    (attempt_public_id, client_event_id) [unique]
+  }
+}
+
+Table answer_evaluations {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  answer_public_id uuid [not null, note: 'Câu trả lời liên quan (attempt_answers.public_id).']
+  attempt_public_id uuid [not null, note: 'Lượt thi liên quan (exam_attempts.public_id).']
+  lock_version bigint [not null, note: 'Số phiên bản để khóa lạc quan, chống ghi đè đồng thời.']
+  score integer [note: 'Điểm cuối cùng của lần chấm này.']
+  scored_at timestamptz [note: 'Thời điểm chấm xong.']
+  session_public_id uuid [not null, note: 'Ca thi liên quan (exam_sessions.public_id).']
+  source varchar(16) [not null, note: 'Nguồn điểm: AI hoặc giảng viên (examiner).']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  ai_dispatched_at timestamptz [note: 'Thời điểm gửi bài sang AI chấm.']
+  ai_model varchar(160) [note: 'Model AI đã dùng để chấm.']
+  ai_provider varchar(64) [note: 'Nhà cung cấp AI đã dùng.']
+  ai_provider_category varchar(16) [note: 'Nhóm nhà cung cấp AI.']
+  ai_provider_version varchar(100) [note: 'Phiên bản provider AI đã dùng.']
+  criteria_scores_json text [note: 'Điểm theo từng tiêu chí (JSON).']
+  detail_json text [note: 'Chi tiết kết quả chấm (JSON).']
+  dispatch_token bigint [note: 'Token của lần gửi AI; chống xử lý kết quả cũ/trùng.']
+  exam_definition_public_id uuid [note: 'Mẫu bài thi liên quan (exam_definitions.public_id).']
+  failure_reason varchar(40) [note: 'Lý do chấm thất bại.']
+  fallback boolean [note: 'Điểm do cơ chế dự phòng (không phải provider chính).']
+  feedback text [note: 'Nhận xét cho học viên.']
+  item_public_id uuid [note: 'Câu trong đề thi/luyện tập mà bản ghi này nói tới.']
+  scoring_method varchar(16) [note: 'Cách chấm điểm (tự động, AI hoặc giảng viên).']
+  section varchar(255) [note: 'Phần thi (Speaking, Writing, Reading, Listening).']
+  status varchar(16) [note: 'Trạng thái hiện tại của bản ghi.']
+  task_type varchar(255) [note: 'Dạng câu hỏi (task type).']
+  teacher_score integer [note: 'Điểm giảng viên chấm.']
+  teacher_scored_at timestamptz [note: 'Thời điểm giảng viên chấm.']
+  transcript text [note: 'Văn bản phiên âm của bài nói.']
+  assignment_id bigint [note: 'Phân công chấm (FK tới grading_assignments.id).']
+  comment varchar(2000) [note: 'Bình luận của giảng viên.']
+  decision_kind varchar(32) [note: 'Cách quyết định điểm: CONFIRM_AI, MANUAL hoặc LEGACY_IMPORTED.']
+  draft_version bigint [note: 'Số phiên bản bản nháp, chống ghi đè khi nhiều người sửa.']
+  examiner_public_id uuid [note: 'Giám khảo/giảng viên chấm.']
+  expected_review_version varchar(128) [note: 'Phiên bản bản chấm mà giảng viên đang xem, để phát hiện xung đột.']
+  request_fingerprint varchar(128) [note: 'Dấu vân tay yêu cầu, chống gửi trùng.']
+  request_public_id uuid [note: 'Mã yêu cầu chấm (idempotency).']
+  reviewed_ai_score integer [note: 'Điểm AI mà giảng viên đã xem xét.']
+  reviewed_ai_version varchar(128) [note: 'Phiên bản kết quả AI mà giảng viên đã xem.']
+  saved_at timestamptz [note: 'Thời điểm lưu bản chấm.']
+  examiner_status varchar(16) [note: 'Trạng thái bản chấm của giảng viên: DRAFT hoặc SUBMITTED.']
+  submitted_at timestamptz [note: 'Thời điểm nộp.']
+  carried_over_from_examiner_public_id uuid [note: 'Giảng viên cũ nếu bài được chuyển giao (kế thừa bản chấm nháp).']
+  rubric_version_public_id uuid [note: 'Phiên bản rubric chấm điểm đã áp dụng.']
+  trait_scores_json text [note: 'Điểm theo từng trait của rubric (JSON).']
+  ai_gap_reasons_json text [note: 'Lý do giảng viên chấm lệch so với AI (JSON).']
+
+  Note: 'Kết quả chấm một câu trả lời (điểm, điểm thành phần, độ tin cậy, rubric áp dụng).'
+
+  indexes {
+    (answer_public_id, source) [unique]
+  }
+}
+
+Table grading_assignments {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  assigned_at timestamptz [not null, note: 'Thời điểm phân công.']
+  assigned_by_public_id uuid [not null, note: 'Người phân công.']
+  attempt_public_id uuid [not null, note: 'Lượt thi liên quan (exam_attempts.public_id).']
+  eligible_answer_count integer [not null, note: 'Số câu trả lời đủ điều kiện được chấm.']
+  examiner_public_id uuid [not null, note: 'Giám khảo/giảng viên chấm.']
+  finalized_at timestamptz [note: 'Thời điểm chốt kết quả chấm.']
+  session_public_id uuid [not null, note: 'Ca thi liên quan (exam_sessions.public_id).']
+  started_at timestamptz [note: 'Thời điểm bắt đầu.']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  work_version bigint [not null, note: 'Phiên bản công việc chấm, chống ghi đè.']
+
+  Note: 'Phân công giảng viên/giám khảo chấm một bài.'
+
+  indexes {
+    (session_public_id, attempt_public_id) [unique]
+  }
+}
+
+Table grading_issues {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  answer_public_id uuid [note: 'Câu trả lời liên quan (attempt_answers.public_id).']
+  assignment_id bigint [not null, note: 'Phân công chấm (FK tới grading_assignments.id).']
+  description varchar(2000) [not null, note: 'Mô tả.']
+  reported_at timestamptz [not null, note: 'Thời điểm báo vấn đề.']
+  reported_by uuid [not null, note: 'Người báo cáo (users.public_id).']
+  resolution varchar(2000) [note: 'Cách giải quyết.']
+  resolved_at timestamptz [note: 'Thời điểm giải quyết.']
+  resolved_by uuid [note: 'Người xử lý xong (users.public_id).']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  type varchar(255) [not null, note: 'Loại.']
+
+  Note: 'Vấn đề phát sinh khi chấm (khiếu nại, lỗi) và cách giải quyết.'
+}
+
+Table exam_results {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  attempt_public_id uuid [not null, unique, note: 'Lượt thi liên quan (exam_attempts.public_id).']
+  listening_score integer [note: 'Điểm Listening.']
+  overall_score integer [note: 'Điểm tổng.']
+  publication_cohort_size integer [note: 'Số thí sinh trong đợt công bố.']
+  publication_public_id uuid [note: 'Mã đợt công bố kết quả.']
+  published boolean [not null, note: 'Đã công bố cho học viên chưa.']
+  published_at timestamptz [note: 'Thời điểm công bố.']
+  published_by_public_id uuid [note: 'Người công bố.']
+  reading_score integer [note: 'Điểm Reading.']
+  report_snapshot_json text [note: 'Ảnh chụp báo cáo điểm lúc công bố (JSON).']
+  session_public_id uuid [not null, note: 'Ca thi liên quan (exam_sessions.public_id).']
+  snapshot_public_id uuid [note: 'Mã snapshot đề thi dùng cho kết quả này.']
+  speaking_score integer [note: 'Điểm Speaking.']
+  student_public_id uuid [not null, note: 'Học viên liên quan (users.public_id, không ràng buộc DB).']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  writing_score integer [note: 'Điểm Writing.']
+
+  Note: 'Kết quả tổng của một lượt thi và trạng thái công bố.'
+}
+
+Table scoring_rubric_versions {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  lock_version bigint [not null, default: 0, note: 'Số phiên bản để khóa lạc quan, chống ghi đè đồng thời.']
+  version_no integer [not null, unique, note: 'Số phiên bản rubric.']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  parameters jsonb [not null, note: 'Tham số chấm điểm (JSON).']
+  catalog_version integer [not null, note: 'Phiên bản danh mục dạng câu mà rubric áp dụng.']
+  author_user_public_id uuid [note: 'Người tạo/soạn (users.public_id, không ràng buộc DB).']
+  approver_user_public_id uuid [note: 'Người duyệt.']
+  rejection_reason varchar(1000) [note: 'Lý do từ chối.']
+  submitted_at timestamptz [note: 'Thời điểm nộp.']
+  decided_at timestamptz [note: 'Thời điểm quyết định duyệt.']
+  activated_at timestamptz [note: 'Thời điểm kích hoạt.']
+  retired_at timestamptz [note: 'Thời điểm ngừng sử dụng.']
+  updated_by_user_public_id uuid [note: 'Người cập nhật gần nhất.']
+
+  Note: 'Các phiên bản rubric chấm điểm; một phiên bản đang active.'
+}
+
+Table scoring_rubric_activation_audits {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  version_public_id uuid [not null, note: 'Phiên bản rubric được kích hoạt.']
+  previous_active_public_id uuid [note: 'Phiên bản đang active trước đó.']
+  actor_user_public_id uuid [not null, note: 'Người kích hoạt.']
+  activated_at timestamptz [not null, note: 'Thời điểm kích hoạt.']
+  diff_summary text [note: 'Tóm tắt khác biệt so với bản trước.']
+  reason varchar(1000) [note: 'Lý do.']
+
+  Note: 'Nhật ký mỗi lần kích hoạt rubric: ai đổi, từ bản nào, lý do.'
+}
+
+Table practice_student_profiles {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  student_public_id uuid [not null, unique, note: 'Học viên liên quan (users.public_id, không ràng buộc DB).']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  exam_date date [note: 'Ngày thi dự kiến của học viên.']
+  version bigint [note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+  gender varchar(16) [note: 'Giới tính.']
+
+  Note: 'Hồ sơ luyện tập của học viên (mục tiêu, tiến độ).'
+}
+
+Table practice_sessions {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  catalog_version varchar(32) [not null, note: 'Phiên bản danh mục dạng câu lúc bắt đầu.']
+  client_capabilities text [note: 'Tính năng client khai báo lúc bắt đầu.']
+  completed_at timestamptz [note: 'Thời điểm hoàn tất.']
+  deadline_at timestamptz [note: 'Hạn kết thúc buổi luyện tập.']
+  discarded_at timestamptz [note: 'Thời điểm hủy buổi.']
+  last_activity_at timestamptz [note: 'Hoạt động gần nhất.']
+  product_code varchar(64) [not null, note: 'Mã sản phẩm luyện tập.']
+  selected_task_types text [note: 'Các dạng câu học viên chọn.']
+  source_type varchar(16) [not null, note: 'Nguồn buổi luyện (tự chọn hay đề thử).']
+  start_idempotency_key varchar(128) [not null, note: 'Khóa chống bắt đầu trùng.']
+  start_request_hash varchar(64) [not null, note: 'Hash yêu cầu bắt đầu.']
+  started_at timestamptz [note: 'Thời điểm bắt đầu.']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  student_public_id uuid [not null, note: 'Học viên liên quan (users.public_id, không ràng buộc DB).']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  time_limit_seconds integer [not null, default: 0, note: 'Giới hạn thời gian (giây).']
+  title varchar(128) [not null, note: 'Tiêu đề.']
+  version bigint [note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+  timing_mode varchar(16) [note: 'Chế độ tính giờ.']
+  question_count integer [note: 'Số câu của buổi.']
+  kind varchar(16) [note: 'Loại.']
+  skill_code varchar(16) [note: 'Kỹ năng luyện tập.']
+  mock_test_id bigint [note: 'Đề thi thử (FK tới practice_mock_tests.id).']
+
+  Note: 'Một buổi luyện tập (tự do hoặc theo đề thử), kèm chế độ tính giờ.'
+}
+
+Table practice_responses {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  ai_detail_json text [note: 'Chi tiết điểm AI (JSON).']
+  ai_feedback text [note: 'Nhận xét của AI.']
+  ai_model varchar(160) [note: 'Model AI đã dùng để chấm.']
+  ai_provider varchar(64) [note: 'Nhà cung cấp AI đã dùng.']
+  ai_provider_version varchar(100) [note: 'Phiên bản provider AI đã dùng.']
+  ai_result_hash varchar(64) [note: 'Hash kết quả AI.']
+  ai_score integer [note: 'Điểm AI.']
+  ai_score_status varchar(32) [note: 'Trạng thái chấm AI.']
+  ai_scored_at timestamptz [note: 'Thời điểm AI chấm xong.']
+  ai_sub_scores_json text [note: 'Điểm thành phần của AI (JSON).']
+  ai_transcript text [note: 'Văn bản phiên âm do AI tạo.']
+  answer_schema_version integer [note: 'Phiên bản schema câu trả lời.']
+  answered_at timestamptz [note: 'Thời điểm trả lời.']
+  audio_prompt_ref uuid [note: 'Tham chiếu tới media audio đề bài (media_objects).']
+  confidence varchar(16) [note: 'Độ tin cậy của kết quả chấm.']
+  contract_version integer [note: 'Phiên bản hợp đồng runtime của câu.']
+  correct_answer_text text [note: 'Đáp án đúng.']
+  display_name varchar(128) [not null, note: 'Tên hiển thị dạng câu.']
+  image_prompt_ref uuid [note: 'Tham chiếu tới media ảnh đề bài (media_objects).']
+  max_word_count integer [note: 'Số từ tối đa.']
+  min_word_count integer [note: 'Số từ tối thiểu.']
+  objective_evaluated_at timestamptz [note: 'Thời điểm chấm tự động câu khách quan.']
+  objective_options_json text [note: 'Lựa chọn dùng để chấm khách quan (JSON).']
+  objective_score integer [note: 'Điểm chấm tự động câu khách quan.']
+  options_json text [note: 'Danh sách lựa chọn của câu hỏi dạng JSON (snapshot).']
+  order_index integer [not null, note: 'Thứ tự sắp xếp.']
+  practice_session_id bigint [not null, note: 'Buổi luyện tập (FK tới practice_sessions.id).']
+  prompt_text text [note: 'Nội dung đề/prompt hiển thị cho thí sinh.']
+  reference_answer_text text [note: 'Đáp án tham khảo.']
+  renderer_key varchar(128) [not null, note: 'Khóa bộ render câu hỏi.']
+  saved_payload text [note: 'Câu trả lời đã lưu tạm.']
+  scoring_attempts integer [not null, note: 'Số lần thử chấm.']
+  scoring_dispatch_token uuid [note: 'Token lần gửi chấm, chống xử lý kết quả cũ.']
+  scoring_dispatched_at timestamptz [note: 'Thời điểm gửi chấm.']
+  scoring_failure_code varchar(32) [note: 'Mã lỗi chấm.']
+  scoring_redispatch_count integer [not null, note: 'Số lần gửi chấm lại.']
+  scoring_requested_at timestamptz [note: 'Thời điểm yêu cầu chấm.']
+  scoring_status varchar(16) [not null, note: 'Trạng thái chấm.']
+  section varchar(32) [not null, note: 'Phần thi (Speaking, Writing, Reading, Listening).']
+  skipped_at timestamptz [note: 'Thời điểm bỏ qua câu.']
+  source_question_public_id uuid [note: 'Câu hỏi gốc trong ngân hàng mà bản chụp này lấy từ đó.']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  task_code varchar(64) [not null, note: 'Mã dạng câu.']
+  version bigint [note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+  pre_listen_seconds integer [note: 'Thời gian nghe trước (giây).']
+  pre_record_seconds integer [note: 'Thời gian chuẩn bị trước khi ghi âm (giây).']
+  response_seconds integer [note: 'Thời gian trả lời (giây).']
+  answer_hint_vi text [note: 'Gợi ý đáp án bằng tiếng Việt.']
+  answer_hint_en text [note: 'Gợi ý đáp án bằng tiếng Anh.']
+  feedback_language varchar(2) [note: 'Ngôn ngữ nhận xét (vi hoặc en).']
+
+  Note: 'Câu trả lời của học viên trong buổi luyện tập.'
+
+  indexes {
+    (practice_session_id, order_index) [unique]
+  }
+}
+
+Table practice_mock_tests {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  sequence_no integer [not null, unique, note: 'Số thứ tự tăng dần dùng để sắp xếp.']
+  title varchar(128) [not null, note: 'Tiêu đề.']
+  seed bigint [not null, note: 'Seed ngẫu nhiên để tái tạo đề thử.']
+  template_public_id uuid [note: 'Mẫu bài thi dùng để sinh đề thử.']
+  template_version integer [note: 'Phiên bản mẫu dùng để sinh.']
+  status varchar(16) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  item_count integer [not null, note: 'Số câu của đề.']
+  estimated_minutes integer [not null, note: 'Thời lượng ước tính (phút).']
+  version bigint [note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+
+  Note: 'Đề thi thử do hệ thống/giảng viên tạo cho luyện tập.'
+}
+
+Table practice_mock_test_items {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  mock_test_id bigint [not null, note: 'Đề thi thử (FK tới practice_mock_tests.id).']
+  question_public_id uuid [not null, note: 'Câu hỏi liên quan (questions.public_id).']
+  task_code varchar(64) [not null, note: 'Mã dạng câu của mục này.']
+  section varchar(32) [not null, note: 'Phần thi (Speaking, Writing, Reading, Listening).']
+  order_index integer [not null, note: 'Thứ tự sắp xếp.']
+
+  Note: 'Các câu hỏi được ghim vào một đề thi thử.'
+
+  indexes {
+    (mock_test_id, order_index) [unique]
+  }
+}
+
+Table notifications {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, default: `CURRENT_TIMESTAMP`, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, default: `gen_random_uuid()`, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, default: `CURRENT_TIMESTAMP`, note: 'Thời điểm cập nhật gần nhất.']
+  body varchar(5000) [not null, note: 'Nội dung.']
+  category varchar(32) [not null, note: 'Phân loại.']
+  event_key varchar(255) [not null, unique, note: 'Khóa sự kiện sinh ra thông báo, dùng chống tạo trùng.']
+  importance varchar(16) [not null, note: 'Mức độ quan trọng.']
+  notification_type varchar(48) [not null, note: 'Loại thông báo.']
+  payload_hash varchar(64) [not null, note: 'Hash payload để phát hiện nội dung trùng.']
+  schema_version integer [not null, note: 'Phiên bản cấu trúc payload.']
+  target_public_id uuid [not null, note: 'Đối tượng mà thông báo trỏ tới.']
+  target_type varchar(32) [not null, note: 'Loại đối tượng mà thông báo trỏ tới.']
+  title varchar(150) [not null, note: 'Tiêu đề.']
+
+  Note: 'Nội dung thông báo gốc (tiêu đề, nội dung, loại, đối tượng liên quan), dùng chung cho nhiều người nhận.'
+}
+
+Table notification_announcements {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, default: `CURRENT_TIMESTAMP`, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, default: `gen_random_uuid()`, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, default: `CURRENT_TIMESTAMP`, note: 'Thời điểm cập nhật gần nhất.']
+  affected_from timestamptz [note: 'Thông báo áp dụng từ thời điểm này.']
+  affected_until timestamptz [note: 'Thông báo áp dụng đến thời điểm này.']
+  author_user_public_id uuid [not null, note: 'Người tạo/soạn (users.public_id, không ràng buộc DB).']
+  body varchar(5000) [not null, note: 'Nội dung.']
+  category varchar(32) [not null, note: 'Phân loại.']
+  correction_of_public_id uuid [note: 'Thông báo gốc mà bản này đính chính.']
+  importance varchar(16) [not null, note: 'Mức độ quan trọng.']
+  published_at timestamptz [note: 'Thời điểm công bố.']
+  published_content_public_id uuid [note: 'Nội dung thông báo đã phát hành (notifications.public_id).']
+  title varchar(150) [not null, note: 'Tiêu đề.']
+  version bigint [not null, default: 0, note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+
+  Note: 'Thông báo do quản trị soạn và đăng (có thể là bản đính chính của thông báo trước).'
+}
+
+Table notification_recipients {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, default: `CURRENT_TIMESTAMP`, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, default: `gen_random_uuid()`, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, default: `CURRENT_TIMESTAMP`, note: 'Thời điểm cập nhật gần nhất.']
+  attempts integer [not null, default: 0, note: 'Số lần đã thử gửi.']
+  claim_token uuid [note: 'Token của worker đang xử lý, tránh hai worker gửi trùng.']
+  completed_at timestamptz [note: 'Thời điểm hoàn tất.']
+  content_public_id uuid [not null, note: 'Thông báo gốc (notifications.public_id).']
+  delivered_at timestamptz [note: 'Thời điểm gửi thành công.']
+  last_failure_code varchar(64) [note: 'Mã lỗi lần gửi gần nhất.']
+  lease_until timestamptz [note: 'Worker giữ bản ghi này đến thời điểm này; hết hạn thì worker khác được nhận.']
+  next_attempt_at timestamptz [not null, note: 'Lần thử gửi lại kế tiếp.']
+  read_at timestamptz [note: 'Thời điểm đã đọc.']
+  recipient_user_public_id uuid [not null, note: 'Người nhận (users.public_id, không ràng buộc DB).']
+  sequence_no bigint [note: 'Số thứ tự tăng dần dùng để sắp xếp.']
+  status varchar(16) [not null, default: 'PENDING', note: 'Trạng thái hiện tại của bản ghi.']
+  tenant_id uuid [note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+
+  Note: 'Mỗi người nhận một thông báo: trạng thái gửi/đọc, số lần thử, thứ tự trong inbox.'
+
+  indexes {
+    (content_public_id, recipient_user_public_id) [unique]
+    (recipient_user_public_id, sequence_no) [unique]
+  }
+}
+
+Table notification_recipient_streams {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, default: `CURRENT_TIMESTAMP`, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, default: false, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, default: `gen_random_uuid()`, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, default: `CURRENT_TIMESTAMP`, note: 'Thời điểm cập nhật gần nhất.']
+  last_sequence bigint [not null, default: 0, note: 'Số thứ tự thông báo mới nhất đã cấp cho người này.']
+  read_revision bigint [not null, default: 0, note: 'Tăng mỗi khi trạng thái đọc đổi; dùng để client biết cần tải lại.']
+  recipient_user_public_id uuid [not null, unique, note: 'Người nhận (users.public_id, không ràng buộc DB).']
+  tenant_id uuid [note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+
+  Note: 'Bộ đếm theo từng người nhận: số thứ tự thông báo mới nhất và read_revision.'
+}
+
+Table support_ticket {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  category varchar(255) [not null, note: 'Phân loại.']
+  description varchar(2000) [not null, note: 'Mô tả.']
+  entity_id varchar(36) [note: 'Mã đối tượng mà phiếu nói tới.']
+  entity_type varchar(32) [note: 'Loại đối tượng mà phiếu nói tới.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  submitter_user_public_id uuid [not null, note: 'Người gửi phiếu.']
+  tenant_id uuid [not null, note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+  version bigint [not null, note: 'Số phiên bản để khóa lạc quan, chống hai người sửa đè nhau.']
+
+  Note: 'Phiếu hỗ trợ do người dùng gửi.'
+}
+
+Table support_ticket_note {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  admin_public_id uuid [not null, note: 'Quản trị viên viết ghi chú.']
+  content text [not null, note: 'Nội dung chi tiết.']
+  ticket_id bigint [not null, note: 'Phiếu hỗ trợ (FK tới support_ticket.id).']
+  ticket_public_id uuid [not null, note: 'Phiếu hỗ trợ (support_ticket.public_id).']
+
+  Note: 'Ghi chú/trao đổi xử lý trong một phiếu hỗ trợ.'
+}
+
+Table notification_logs {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  body text [not null, note: 'Nội dung.']
+  dedupe_key varchar(255) [note: 'Khóa chống gửi trùng email.']
+  notification_type varchar(255) [not null, note: 'Loại thông báo email.']
+  recipient_email varchar(255) [not null, note: 'Địa chỉ email nhận.']
+  recipient_user_public_id uuid [note: 'Người nhận (users.public_id, không ràng buộc DB).']
+  sent_at timestamptz [note: 'Thời điểm đã gửi.']
+  status varchar(255) [not null, note: 'Trạng thái hiện tại của bản ghi.']
+  subject varchar(255) [not null, note: 'Tiêu đề email.']
+  tenant_id uuid [note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+
+  Note: 'Nhật ký email gửi đi (người nhận, tiêu đề, trạng thái, khóa chống gửi trùng).'
+}
+
+Table notification_inbox_snapshots {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  public_id uuid [not null, unique, default: `gen_random_uuid()`, note: 'Token snapshot trả cho client; client gửi lại token này khi lật trang hoặc đánh dấu đã đọc tất cả.']
+  recipient_user_public_id uuid [not null, note: 'Người dùng sở hữu snapshot (users.public_id, không ràng buộc DB).']
+  tenant_id uuid [note: 'Tổ chức của người dùng lúc chụp; null nếu là người dùng nền tảng. Phải khớp khi dùng lại token.']
+  upper_sequence bigint [not null, note: 'Mốc sequence_no mới nhất lúc chụp. Chỉ thông báo có sequence_no <= giá trị này nằm trong snapshot.']
+  read_revision bigint [not null, note: 'read_revision của luồng thông báo lúc chụp, để biết trạng thái đọc đã đổi chưa.']
+  created_at timestamptz [not null, default: `CURRENT_TIMESTAMP`, note: 'Thời điểm tạo snapshot.']
+  expires_at timestamptz [not null, note: 'Hết hạn sau 15 phút; bản ghi hết hạn bị xóa theo lô 200 mỗi lần.']
+
+  Note: 'Ảnh chụp tạm thời của inbox để phân trang ổn định. Khi mở inbox, hệ thống chốt số thứ tự mới nhất (upper_sequence); các trang sau và "đánh dấu đã đọc tất cả" chỉ tính tới mốc đó, nên thông báo đến giữa chừng không làm lệch danh sách. Hết hạn sau 15 phút và được dọn định kỳ.'
+}
+
+Table audit_logs {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  action varchar(255) [not null, note: 'Hành động đã thực hiện.']
+  actor_role varchar(255) [note: 'Vai trò của người thực hiện.']
+  actor_user_id uuid [not null, note: 'Người thực hiện (users.public_id).']
+  after_state jsonb [note: 'Trạng thái đối tượng sau thay đổi (JSON).']
+  aggregate_id varchar(255) [not null, note: 'Mã đối tượng bị tác động.']
+  aggregate_type varchar(255) [not null, note: 'Loại đối tượng bị tác động.']
+  before_state jsonb [note: 'Trạng thái đối tượng trước thay đổi (JSON).']
+  request_public_id uuid [note: 'Mã yêu cầu HTTP gây ra thay đổi.']
+  resource_code varchar(255) [note: 'Mã tài nguyên bị tác động.']
+  resource_name varchar(255) [note: 'Tên tài nguyên bị tác động.']
+  summary varchar(500) [not null, note: 'Tóm tắt hành động cho người đọc.']
+  tenant_id uuid [note: 'Tổ chức sở hữu bản ghi (tham chiếu organizations.public_id, không có ràng buộc DB). Null nếu thuộc nền tảng.']
+
+  Note: 'Nhật ký kiểm toán: ai làm gì, lên đối tượng nào, khi nào.'
+}
+
+Table chat_usage {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  student_id uuid [not null, note: 'Học viên (users.public_id).']
+  usage_date date [not null, note: 'Ngày thống kê.']
+  used integer [not null, default: 0, note: 'Số lượt chat đã dùng trong ngày.']
+
+  Note: 'Đếm lượt dùng chat AI của học viên theo ngày (phục vụ giới hạn).'
+
+  indexes {
+    (student_id, usage_date) [unique]
+  }
+}
+
+Table chat_usage_daily {
+  usage_date date [not null, note: 'Ngày thống kê.']
+  model varchar(64) [not null, note: 'Tên model AI.']
+  messages integer [not null, default: 0, note: 'Tổng số tin nhắn trong ngày.']
+  ok integer [not null, default: 0, note: 'Số lượt thành công.']
+  refused integer [not null, default: 0, note: 'Số lượt bị từ chối.']
+  failed integer [not null, default: 0, note: 'Tổng số lượt lỗi.']
+  tokens_in bigint [not null, default: 0, note: 'Số token đầu vào gửi tới AI.']
+  tokens_out bigint [not null, default: 0, note: 'Số token AI trả về.']
+  tokens_thinking bigint [not null, default: 0, note: 'Số token dùng cho bước suy luận.']
+  cost_usd numeric(14,6) [not null, default: 0, note: 'Chi phí ước tính (USD).']
+  failed_timeout integer [not null, default: 0, note: 'Lỗi quá thời gian.']
+  failed_rate_limited integer [not null, default: 0, note: 'Lỗi bị giới hạn tần suất.']
+  failed_auth integer [not null, default: 0, note: 'Lỗi xác thực với provider.']
+  failed_unavailable integer [not null, default: 0, note: 'Lỗi provider không khả dụng.']
+  failed_truncated integer [not null, default: 0, note: 'Lỗi câu trả lời bị cắt.']
+  failed_other integer [not null, default: 0, note: 'Lỗi khác.']
+
+  Note: 'Thống kê lượt dùng chat AI gộp theo ngày.'
+
+  indexes {
+    (usage_date, model) [pk]
+  }
+}
+
+Table idempotency_keys {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  completed boolean [not null, note: 'Yêu cầu đã xử lý xong.']
+  expires_at timestamptz [not null, note: 'Thời điểm hết hạn.']
+  idempotency_key varchar(128) [not null, note: 'Khóa do client gửi để nhận ra yêu cầu lặp.']
+  organization_id uuid [not null, note: 'Tổ chức liên quan (FK tới organizations.id).']
+  request_hash varchar(128) [not null, note: 'Hash nội dung yêu cầu; cùng khóa mà khác hash là lỗi.']
+  result jsonb [note: 'Kết quả đã lưu (JSON) để trả lại khi yêu cầu lặp.']
+  scope varchar(32) [not null, note: 'Phạm vi áp dụng khóa (loại thao tác).']
+
+  Note: 'Khóa idempotency chống xử lý trùng yêu cầu (lưu hash yêu cầu và kết quả).'
+
+  indexes {
+    (scope, idempotency_key, organization_id) [unique]
+  }
+}
+
+Table platform_settings {
+  id bigint [pk, increment, note: 'Khóa chính nội bộ, dùng cho JOIN và FK trong DB; không lộ ra ngoài.']
+  created_at timestamptz [not null, note: 'Thời điểm tạo bản ghi.']
+  deleted boolean [not null, note: 'Cờ xóa mềm: true là đã xóa, dữ liệu vẫn còn trong DB.']
+  public_id uuid [not null, unique, note: 'Mã uuid công khai dùng ở API và để module khác tham chiếu (không đoán được).']
+  updated_at timestamptz [not null, note: 'Thời điểm cập nhật gần nhất.']
+  description varchar(255) [note: 'Mô tả.']
+  setting_key varchar(100) [not null, unique, note: 'Tên cấu hình.']
+  value varchar(255) [not null, note: 'Giá trị cấu hình.']
+
+  Note: 'Cấu hình toàn nền tảng dạng khóa-giá trị.'
+}
+
+TableGroup identity_and_tenancy {
+  organizations
+  organization_quota_grants
+  users
+  user_roles
+  refresh_tokens
+  password_reset_tokens
+  programs
+  classes
+  class_students
+}
+
+TableGroup billing_and_licensing {
+  service_plans
+  orders
+  order_payments
+  subscriptions
+  license_codes
+}
+
+TableGroup question_bank {
+  question_types
+  questions
+  question_options
+  media_objects
+}
+
+TableGroup ai_generation_and_configuration {
+  question_generation_batches
+  question_generation_jobs
+  question_generation_job_items
+  ai_providers
+  ai_feature_bindings
+  ai_prompt_versions
+  ai_config_revision
+  generation_usage_daily
+  application_questions
+}
+
+TableGroup exam_templates_and_versions {
+  exam_definitions
+  exam_definition_items
+  exam_definition_cefr_targets
+  exam_blueprints
+  blueprint_items
+  exam_versions
+  exam_version_items
+}
+
+TableGroup scheduling_and_registration {
+  exam_sessions
+  exam_session_selected_skills
+  exam_session_cefr_targets
+  exam_session_audience_sources
+  exam_session_proctors
+  exam_registrations
+}
+
+TableGroup attempts_and_proctoring {
+  exam_attempts
+  attempt_answers
+  exam_incidents
+}
+
+TableGroup scoring_and_reporting {
+  answer_evaluations
+  grading_assignments
+  grading_issues
+  exam_results
+  scoring_rubric_versions
+  scoring_rubric_activation_audits
+}
+
+TableGroup practice {
+  practice_student_profiles
+  practice_sessions
+  practice_responses
+  practice_mock_tests
+  practice_mock_test_items
+}
+
+TableGroup notification_and_support {
+  notifications
+  notification_announcements
+  notification_recipients
+  notification_recipient_streams
+  support_ticket
+  support_ticket_note
+  notification_logs
+  notification_inbox_snapshots
+}
+
+TableGroup platform_operations {
+  audit_logs
+  chat_usage
+  chat_usage_daily
+  idempotency_keys
+  platform_settings
+}
+
+// Foreign keys declared in the database
+Ref: ai_feature_bindings.backup_provider_id > ai_providers.id
+Ref: ai_feature_bindings.provider_id > ai_providers.id
+Ref: attempt_answers.attempt_id > exam_attempts.id
+Ref: blueprint_items.blueprint_id > exam_blueprints.id
+Ref: class_students.class_id > classes.id
+Ref: classes.program_id > programs.id
+Ref: exam_definition_cefr_targets.exam_definition_id > exam_definitions.id
+Ref: exam_definition_items.exam_definition_id > exam_definitions.id
+Ref: exam_registrations.session_id > exam_sessions.id
+Ref: exam_session_audience_sources.session_id > exam_sessions.id
+Ref: exam_session_cefr_targets.session_id > exam_sessions.id
+Ref: exam_session_proctors.session_id > exam_sessions.id
+Ref: exam_session_selected_skills.session_id > exam_sessions.id
+Ref: exam_version_items.exam_version_id > exam_versions.id
+Ref: notification_inbox_snapshots.recipient_user_public_id > users.id
+Ref: order_payments.order_id > orders.id
+Ref: organization_quota_grants.organization_id > organizations.id
+Ref: password_reset_tokens.user_id > users.id
+Ref: practice_mock_test_items.mock_test_id > practice_mock_tests.id
+Ref: practice_sessions.mock_test_id > practice_mock_tests.id
+Ref: programs.organization_id > organizations.id
+Ref: question_generation_job_items.job_id > question_generation_jobs.id
+Ref: question_generation_jobs.batch_id > question_generation_batches.id
+Ref: question_options.question_id > questions.id
+Ref: scoring_rubric_activation_audits.version_public_id > scoring_rubric_versions.id
+Ref: scoring_rubric_activation_audits.previous_active_public_id > scoring_rubric_versions.id
+Ref: user_roles.user_id > users.id
+
+// ---- References by uuid without a database constraint (commented out) ----
+// Ref: organization_quota_grants.actor_user_id > users.public_id
+// Ref: class_students.student_public_id > users.public_id
+// Ref: orders.plan_id > service_plans.public_id
+// Ref: orders.tenant_id > organizations.public_id
+// Ref: subscriptions.plan_id > service_plans.public_id
+// Ref: subscriptions.tenant_id > organizations.public_id
+// Ref: license_codes.plan_id > service_plans.public_id
+// Ref: license_codes.subscription_id > subscriptions.public_id
+// Ref: question_types.author_user_public_id > users.public_id
+// Ref: questions.author_user_public_id > users.public_id
+// Ref: questions.tenant_id > organizations.public_id
+// Ref: questions.generation_job_public_id > question_generation_jobs.public_id
+// Ref: media_objects.practice_session_public_id > practice_sessions.public_id
+// Ref: media_objects.tenant_id > organizations.public_id
+// Ref: question_generation_batches.requested_by_user_public_id > users.public_id
+// Ref: question_generation_jobs.requested_by_user_public_id > users.public_id
+// Ref: question_generation_job_items.question_public_id > questions.public_id
+// Ref: ai_prompt_versions.author_user_public_id > users.public_id
+// Ref: ai_prompt_versions.approver_user_public_id > users.public_id
+// Ref: exam_definitions.author_user_public_id > users.public_id
+// Ref: exam_definitions.tenant_id > organizations.public_id
+// Ref: exam_definitions.rubric_version_public_id > scoring_rubric_versions.public_id
+// Ref: exam_blueprints.author_user_public_id > users.public_id
+// Ref: exam_blueprints.tenant_id > organizations.public_id
+// Ref: blueprint_items.question_public_id > questions.public_id
+// Ref: exam_versions.exam_definition_public_id > exam_definitions.public_id
+// Ref: exam_versions.source_blueprint_public_id > exam_blueprints.public_id
+// Ref: exam_versions.tenant_id > organizations.public_id
+// Ref: exam_version_items.source_question_public_id > questions.public_id
+// Ref: exam_sessions.exam_definition_public_id > exam_definitions.public_id
+// Ref: exam_sessions.exam_version_public_id > exam_versions.public_id
+// Ref: exam_sessions.subscription_id > subscriptions.public_id
+// Ref: exam_sessions.tenant_id > organizations.public_id
+// Ref: exam_session_audience_sources.tenant_id > organizations.public_id
+// Ref: exam_session_proctors.proctor_public_id > users.public_id
+// Ref: exam_session_proctors.tenant_id > organizations.public_id
+// Ref: exam_registrations.student_public_id > users.public_id
+// Ref: exam_registrations.tenant_id > organizations.public_id
+// Ref: exam_attempts.exam_definition_public_id > exam_definitions.public_id
+// Ref: exam_attempts.exam_version_public_id > exam_versions.public_id
+// Ref: exam_attempts.session_public_id > exam_sessions.public_id
+// Ref: exam_attempts.student_public_id > users.public_id
+// Ref: exam_attempts.tenant_id > organizations.public_id
+// Ref: exam_incidents.attempt_public_id > exam_attempts.public_id
+// Ref: exam_incidents.reporter_public_id > users.public_id
+// Ref: exam_incidents.session_public_id > exam_sessions.public_id
+// Ref: exam_incidents.student_public_id > users.public_id
+// Ref: exam_incidents.tenant_id > organizations.public_id
+// Ref: answer_evaluations.answer_public_id > attempt_answers.public_id
+// Ref: answer_evaluations.attempt_public_id > exam_attempts.public_id
+// Ref: answer_evaluations.session_public_id > exam_sessions.public_id
+// Ref: answer_evaluations.tenant_id > organizations.public_id
+// Ref: answer_evaluations.exam_definition_public_id > exam_definitions.public_id
+// Ref: answer_evaluations.examiner_public_id > users.public_id
+// Ref: answer_evaluations.rubric_version_public_id > scoring_rubric_versions.public_id
+// Ref: grading_assignments.assigned_by_public_id > users.public_id
+// Ref: grading_assignments.attempt_public_id > exam_attempts.public_id
+// Ref: grading_assignments.examiner_public_id > users.public_id
+// Ref: grading_assignments.session_public_id > exam_sessions.public_id
+// Ref: grading_assignments.tenant_id > organizations.public_id
+// Ref: grading_issues.answer_public_id > attempt_answers.public_id
+// Ref: grading_issues.tenant_id > organizations.public_id
+// Ref: exam_results.attempt_public_id > exam_attempts.public_id
+// Ref: exam_results.published_by_public_id > users.public_id
+// Ref: exam_results.session_public_id > exam_sessions.public_id
+// Ref: exam_results.student_public_id > users.public_id
+// Ref: exam_results.tenant_id > organizations.public_id
+// Ref: scoring_rubric_versions.author_user_public_id > users.public_id
+// Ref: scoring_rubric_versions.approver_user_public_id > users.public_id
+// Ref: practice_student_profiles.student_public_id > users.public_id
+// Ref: practice_student_profiles.tenant_id > organizations.public_id
+// Ref: practice_sessions.student_public_id > users.public_id
+// Ref: practice_sessions.tenant_id > organizations.public_id
+// Ref: practice_responses.source_question_public_id > questions.public_id
+// Ref: practice_mock_tests.template_public_id > exam_definitions.public_id
+// Ref: practice_mock_test_items.question_public_id > questions.public_id
+// Ref: notification_announcements.author_user_public_id > users.public_id
+// Ref: notification_recipients.content_public_id > notifications.public_id
+// Ref: notification_recipients.recipient_user_public_id > users.public_id
+// Ref: notification_recipients.tenant_id > organizations.public_id
+// Ref: notification_recipient_streams.recipient_user_public_id > users.public_id
+// Ref: notification_recipient_streams.tenant_id > organizations.public_id
+// Ref: support_ticket.submitter_user_public_id > users.public_id
+// Ref: support_ticket.tenant_id > organizations.public_id
+// Ref: support_ticket_note.admin_public_id > users.public_id
+// Ref: notification_logs.recipient_user_public_id > users.public_id
+// Ref: notification_logs.tenant_id > organizations.public_id
+// Ref: notification_inbox_snapshots.tenant_id > organizations.public_id
+// Ref: audit_logs.actor_user_id > users.public_id
+// Ref: audit_logs.tenant_id > organizations.public_id
