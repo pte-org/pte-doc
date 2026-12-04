@@ -16,7 +16,7 @@ ATTEMPT_ALLOW_LEGACY_MISSING_MANIFEST=true
 ```
 
 The normalization fixture used by API/client contract checks is
-`pte-doc/projects/plans/quang-dynamic-task-type-screen-contract/fixtures/task-type-normalization.json`.
+`pte-doc/plans/quang-dynamic-task-type-screen-contract/fixtures/task-type-normalization.json`.
 
 The old `/api/v1/question-types` projection remains available and standard-only.
 The canonical `/api/v1/task-types` read path may be enabled before custom
