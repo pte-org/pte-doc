@@ -1,0 +1,38 @@
+<mxfile host="65bd71144e">
+    <diagram id="kv0TWlO9gDrlSc1Xl1A5" name="Page-1">
+        <mxGraphModel dx="672" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="Tu6MmrqA6-PcgsSCR8Az-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=351;height=28;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontFamily=Arial;fontSize=13;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="&lt;b&gt;class&lt;/b&gt; Submit, approve and activate an exam definition" vertex="1">
+                    <mxGeometry height="595" width="351" x="140" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tu6MmrqA6-PcgsSCR8Az-2" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«controller»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;ExamDefinitionController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;+changeStatus(publicId, request)&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="76" width="283" x="174" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tu6MmrqA6-PcgsSCR8Az-3" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;ExamDefinition&lt;br&gt;AdminService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;+submitApproval(publicId, caller)&lt;br&gt;+activate(publicId, caller)&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="129" width="291" x="170" y="412" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tu6MmrqA6-PcgsSCR8Az-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«entity»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;ExamDefinition&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;PK id&lt;br&gt;FK authorUserPublicId&lt;br&gt;FK tenantId&lt;br&gt;FK baseDefinitionPublicId&lt;br&gt;FK rubricVersionPublicId&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="148" width="224" x="203" y="617" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tu6MmrqA6-PcgsSCR8Az-5" edge="1" parent="1" source="Tu6MmrqA6-PcgsSCR8Az-2" style="fontFamily=Arial;html=1;fontSize=13;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;" target="Tu6MmrqA6-PcgsSCR8Az-3" value="Uses">
+                    <mxGeometry relative="1" x="-0.5526" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="315" y="370"/>
+                            <mxPoint x="315" y="380"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Tu6MmrqA6-PcgsSCR8Az-6" edge="1" parent="1" source="Tu6MmrqA6-PcgsSCR8Az-3" style="fontFamily=Arial;html=1;fontSize=13;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;" target="Tu6MmrqA6-PcgsSCR8Az-4" value="Uses">
+                    <mxGeometry relative="1" x="-0.6184" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="315" y="570"/>
+                            <mxPoint x="315" y="590"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

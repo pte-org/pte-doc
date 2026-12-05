@@ -1,0 +1,143 @@
+<mxfile host="65bd71144e">
+    <diagram id="wb7wn9C147FSTssmC4L-" name="Page-1">
+        <mxGraphModel dx="672" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontFamily=Arial;html=1;fontSize=11;" value="Academic Manager" vertex="1">
+                    <mxGeometry height="46" width="30" x="345" y="314" as="geometry"/>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="360" y="376" as="sourcePoint"/>
+                        <mxPoint x="360" y="726" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-3" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="Platform web" vertex="1">
+                    <mxGeometry height="40" width="96" x="511" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="559" y="360" as="sourcePoint"/>
+                        <mxPoint x="559" y="726" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-5" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="ExamDefinitionController" vertex="1">
+                    <mxGeometry height="40" width="172" x="765" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="851" y="360" as="sourcePoint"/>
+                        <mxPoint x="851" y="726" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-7" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="ExamDefinitionAdminService" vertex="1">
+                    <mxGeometry height="40" width="186" x="955" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-8" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1048" y="360" as="sourcePoint"/>
+                        <mxPoint x="1048" y="726" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-9" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="Database" vertex="1">
+                    <mxGeometry height="40" width="96" x="1222" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1270" y="360" as="sourcePoint"/>
+                        <mxPoint x="1270" y="726" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-11" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="27" width="10" x="1265" y="517" as="geometry"/>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-12" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="27" width="10" x="1265" y="571" as="geometry"/>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-13" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="135" width="10" x="1043" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-14" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="225" width="10" x="846" y="427" as="geometry"/>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-15" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="279" width="10" x="554" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-16" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="1. Activate the exam definition">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="365" y="400" as="sourcePoint"/>
+                        <mxPoint x="554" y="400" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-17" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="2. Send request PATCH /exam-definitions/{id}/status">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="564" y="427" as="sourcePoint"/>
+                        <mxPoint x="846" y="427" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-18" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;align=left;spacingLeft=4;" value="3. Authorize request (JWT + role)">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="886" y="454"/>
+                            <mxPoint x="886" y="472"/>
+                        </Array>
+                        <mxPoint x="856" y="454" as="sourcePoint"/>
+                        <mxPoint x="856" y="472" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-19" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="4. Call activate(definitionId)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="856" y="490" as="sourcePoint"/>
+                        <mxPoint x="1043" y="490" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-20" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="5. Retire the current ACTIVE version">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1053" y="517" as="sourcePoint"/>
+                        <mxPoint x="1265" y="517" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-21" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="6. Return result">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1265" y="544" as="sourcePoint"/>
+                        <mxPoint x="1053" y="544" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-22" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="7. Update status to ACTIVE">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1053" y="571" as="sourcePoint"/>
+                        <mxPoint x="1265" y="571" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-23" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="8. Return saved result">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1265" y="598" as="sourcePoint"/>
+                        <mxPoint x="1053" y="598" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-24" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="9. Return result">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1043" y="625" as="sourcePoint"/>
+                        <mxPoint x="856" y="625" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-25" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="10. Return success response">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="846" y="652" as="sourcePoint"/>
+                        <mxPoint x="564" y="652" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-26" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="11. Display &quot;definition active&quot;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="554" y="679" as="sourcePoint"/>
+                        <mxPoint x="365" y="679" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="DNLqzS2Ao_m5uVdMXt_G-27" parent="1" style="text;fontFamily=Arial;html=1;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;Submit, approve and activate an exam definition - Activate the exam definition Sequence Diagram&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="26" width="1020" x="320" y="270" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
