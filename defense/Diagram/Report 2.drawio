@@ -466,7 +466,7 @@
         <mxCell id="CTOfiW7PqcQ6mn5cRP---5" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C5CE7;fontColor=#1F2A56;fontSize=13;align=center;verticalAlign=middle;strokeWidth=1.5;" value="&lt;b&gt;main&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;stable release&lt;/font&gt;" vertex="1">
           <mxGeometry height="70" width="150" x="770" y="660" as="geometry" />
         </mxCell>
-        <mxCell id="CTOfiW7PqcQ6mn5cRP---6" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ECE9FD;strokeColor=#6C5CE7;fontColor=#1F2A56;fontSize=13;align=center;verticalAlign=middle;strokeWidth=1.5;" value="&lt;b&gt;GitHub Actions&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;validate, then SSH deploy&lt;br&gt;(api, web, practice)&lt;/font&gt;" vertex="1">
+        <mxCell id="CTOfiW7PqcQ6mn5cRP---6" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ECE9FD;strokeColor=#6C5CE7;fontColor=#1F2A56;fontSize=13;align=center;verticalAlign=middle;strokeWidth=1.5;" value="&lt;b&gt;GitHub Actions&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;lint, tests and build, then SSH deploy&lt;br&gt;(api, web, practice)&lt;/font&gt;" vertex="1">
           <mxGeometry height="70" width="170" x="970" y="660" as="geometry" />
         </mxCell>
         <mxCell id="CTOfiW7PqcQ6mn5cRP---7" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#DFF5E8;strokeColor=#2E9E5B;fontColor=#1F2A56;fontSize=13;align=center;verticalAlign=middle;strokeWidth=1.5;" value="&lt;b&gt;Oracle Cloud VPS: Docker Compose&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Nginx + Certbot (TLS)&lt;br&gt;pte-api (Spring Boot / Modulith), tenant, vendor and practice web apps&lt;br&gt;PostgreSQL, Redis, RabbitMQ, Jaeger&lt;/font&gt;" vertex="1">
@@ -500,7 +500,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="CTOfiW7PqcQ6mn5cRP---16" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" value="External services used by the stack: PayOS, Azure Speech, Gemini, Cloudinary, SMTP email." vertex="1">
+        <mxCell id="CTOfiW7PqcQ6mn5cRP---16" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" value="External services used by the stack: PayOS, Azure Speech, the language-model providers, Cloudinary, SMTP email." vertex="1">
           <mxGeometry height="20" width="800" x="80" y="950" as="geometry" />
         </mxCell>
       </root>
