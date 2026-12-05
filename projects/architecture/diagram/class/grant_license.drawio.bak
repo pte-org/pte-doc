@@ -1,0 +1,38 @@
+<mxfile host="65bd71144e">
+    <diagram id="TVI4ODk01Yv5gZ3xcD2N" name="Page-1">
+        <mxGraphModel dx="912" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="WqTeiPPNbvea5NpCFvp6-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=309;height=28;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontFamily=Arial;fontSize=13;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="&lt;b&gt;class&lt;/b&gt; Platform grants a license to an organization" vertex="1">
+                    <mxGeometry height="595" width="309" x="230" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="WqTeiPPNbvea5NpCFvp6-2" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«controller»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;AdminLicense&lt;br&gt;GrantController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;+grant(key, request)&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="93" width="182" x="293" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="WqTeiPPNbvea5NpCFvp6-3" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;LicenseGrantService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;+grant(request, key, caller)&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="94" width="249" x="260" y="639" as="geometry"/>
+                </mxCell>
+                <mxCell id="WqTeiPPNbvea5NpCFvp6-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«entity»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;LicenseCode&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;PK id&lt;br&gt;FK planId&lt;br&gt;FK redeemedByTenantId&lt;br&gt;FK subscriptionId&lt;br&gt;FK boundTenantId&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="166" width="190" x="289" y="809" as="geometry"/>
+                </mxCell>
+                <mxCell id="WqTeiPPNbvea5NpCFvp6-5" edge="1" parent="1" source="WqTeiPPNbvea5NpCFvp6-2" style="fontFamily=Arial;html=1;fontSize=13;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;" target="WqTeiPPNbvea5NpCFvp6-3" value="Uses">
+                    <mxGeometry relative="1" x="-0.5132" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="384" y="600"/>
+                            <mxPoint x="384" y="610"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="WqTeiPPNbvea5NpCFvp6-6" edge="1" parent="1" source="WqTeiPPNbvea5NpCFvp6-3" style="fontFamily=Arial;html=1;fontSize=13;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;" target="WqTeiPPNbvea5NpCFvp6-4" value="Uses">
+                    <mxGeometry relative="1" x="-0.5132" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="384" y="770"/>
+                            <mxPoint x="384" y="780"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
