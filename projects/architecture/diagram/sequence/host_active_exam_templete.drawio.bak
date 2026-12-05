@@ -1,0 +1,170 @@
+<mxfile host="65bd71144e">
+    <diagram id="rv6rCuziSIbdOcQ045sD" name="Page-1">
+        <mxGraphModel dx="672" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontFamily=Arial;html=1;fontSize=11;" value="Host" vertex="1">
+                    <mxGeometry height="46" width="30" x="335" y="404" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="466" as="sourcePoint"/>
+                        <mxPoint x="350" y="907" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-3" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="Tenant web" vertex="1">
+                    <mxGeometry height="40" width="96" x="487" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="535" y="450" as="sourcePoint"/>
+                        <mxPoint x="535" y="907" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-5" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="HostExamTemplateController" vertex="1">
+                    <mxGeometry height="40" width="186" x="753" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="846" y="450" as="sourcePoint"/>
+                        <mxPoint x="846" y="907" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-7" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="HostExamTemplateService" vertex="1">
+                    <mxGeometry height="40" width="166" x="971" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-8" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1054" y="450" as="sourcePoint"/>
+                        <mxPoint x="1054" y="907" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-9" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="Database" vertex="1">
+                    <mxGeometry height="40" width="96" x="1313" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1361" y="450" as="sourcePoint"/>
+                        <mxPoint x="1361" y="907" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-11" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="27" width="10" x="1356" y="633" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-12" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="107" width="10" x="1049" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-13" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="197" width="10" x="841" y="517" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-14" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="251" width="10" x="530" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-15" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="20" width="10" x="1049" y="772" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-16" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="47" width="10" x="841" y="772" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-17" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="74" width="10" x="530" y="772" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-18" parent="1" style="shape=umlFrame;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fontStyle=1;width=40;height=18;fillColor=none;swimlaneFillColor=none;" value="alt" vertex="1">
+                    <mxGeometry height="278" width="1121" x="310" y="589" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-19" parent="1" style="text;fontFamily=Arial;html=1;fontSize=11;align=left;verticalAlign=top;fontStyle=1;" value="[template valid and enough questions]" vertex="1">
+                    <mxGeometry height="18" width="560" x="356" y="590" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-20" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="310" y="760" as="sourcePoint"/>
+                        <mxPoint x="1431" y="760" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-21" parent="1" style="text;fontFamily=Arial;html=1;fontSize=11;align=left;verticalAlign=top;fontStyle=1;" value="[template invalid]" vertex="1">
+                    <mxGeometry height="18" width="560" x="318" y="761" as="geometry"/>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-22" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="1. Activate the template">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="355" y="490" as="sourcePoint"/>
+                        <mxPoint x="530" y="490" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-23" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="2. Send request POST /host/exam-templates/{id}/activate">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="540" y="517" as="sourcePoint"/>
+                        <mxPoint x="841" y="517" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-24" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;align=left;spacingLeft=4;" value="3. Authorize request (JWT + role)">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="881" y="544"/>
+                            <mxPoint x="881" y="562"/>
+                        </Array>
+                        <mxPoint x="851" y="544" as="sourcePoint"/>
+                        <mxPoint x="851" y="562" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-25" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="4. Call activate(templateId)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="851" y="580" as="sourcePoint"/>
+                        <mxPoint x="1049" y="580" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-26" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="5.1 Retire the old version and save the template ACTIVE">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1059" y="633" as="sourcePoint"/>
+                        <mxPoint x="1356" y="633" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-27" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="6.1 Return saved result">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1356" y="660" as="sourcePoint"/>
+                        <mxPoint x="1059" y="660" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-28" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="7.1 Return result">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1049" y="687" as="sourcePoint"/>
+                        <mxPoint x="851" y="687" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-29" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="8.1 Return success response">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="841" y="714" as="sourcePoint"/>
+                        <mxPoint x="540" y="714" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-30" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="9.1 Display &quot;template active&quot;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="530" y="741" as="sourcePoint"/>
+                        <mxPoint x="355" y="741" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-31" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="5.2 Return error (cannot activate)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1049" y="792" as="sourcePoint"/>
+                        <mxPoint x="851" y="792" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-32" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="6.2 Return error response (409)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="841" y="819" as="sourcePoint"/>
+                        <mxPoint x="540" y="819" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-33" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="7.2 Display error message">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="530" y="846" as="sourcePoint"/>
+                        <mxPoint x="355" y="846" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="k-m6QT8AQYUse0V1cdPL-34" parent="1" style="text;fontFamily=Arial;html=1;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;Host creates, checks and activates an exam template - Activate the template Sequence Diagram&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="26" width="1121" x="310" y="360" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
