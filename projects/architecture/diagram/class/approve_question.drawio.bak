@@ -1,0 +1,38 @@
+<mxfile host="65bd71144e">
+    <diagram id="KVJSXmzjmNE1kB8dTgN2" name="Page-1">
+        <mxGraphModel dx="672" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="7Fx9gX4OhMCAdbHQem6S-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=204;height=28;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontFamily=Arial;fontSize=13;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="&lt;b&gt;class&lt;/b&gt; Approve a question" vertex="1">
+                    <mxGeometry height="560" width="343" x="270" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="7Fx9gX4OhMCAdbHQem6S-2" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«controller»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;QuestionController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;+changeStatus(publicId, request)&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="76" width="283" x="300" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="7Fx9gX4OhMCAdbHQem6S-3" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;ItembankService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;+approve(publicId, caller)&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="94" width="232" x="325" y="612" as="geometry"/>
+                </mxCell>
+                <mxCell id="7Fx9gX4OhMCAdbHQem6S-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«entity»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;Question&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;PK id&lt;br&gt;FK authorUserPublicId&lt;br&gt;FK revisionGroupPublicId&lt;br&gt;FK supersedesPublicId&lt;br&gt;FK tenantId&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="148" width="216" x="333" y="782" as="geometry"/>
+                </mxCell>
+                <mxCell id="7Fx9gX4OhMCAdbHQem6S-5" edge="1" parent="1" source="7Fx9gX4OhMCAdbHQem6S-2" style="fontFamily=Arial;html=1;fontSize=13;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;" target="7Fx9gX4OhMCAdbHQem6S-3" value="Uses">
+                    <mxGeometry relative="1" x="-0.5526" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="441" y="570"/>
+                            <mxPoint x="441" y="580"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="7Fx9gX4OhMCAdbHQem6S-6" edge="1" parent="1" source="7Fx9gX4OhMCAdbHQem6S-3" style="fontFamily=Arial;html=1;fontSize=13;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;" target="7Fx9gX4OhMCAdbHQem6S-4" value="Uses">
+                    <mxGeometry relative="1" x="-0.5526" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="441" y="740"/>
+                            <mxPoint x="441" y="750"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
