@@ -25,7 +25,7 @@
       "name": "Host",
       "kind": "person",
       "in": [
-        "Organization registration, plan purchase and license codes",
+        "Organization registration, plan purchase and payment",
         "Students, classes and exam staff accounts",
         "Exam drafts, audience and Proctor assignment",
         "Score review and result publication",
@@ -94,7 +94,7 @@
       "name": "Platform Admin",
       "kind": "person",
       "in": [
-        "Plans, license codes and direct grants",
+        "Plans and package grants",
         "AI provider, model, key and feature settings",
         "Platform settings, announcements and staff accounts"
       ],
