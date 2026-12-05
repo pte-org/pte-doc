@@ -1,0 +1,175 @@
+<mxfile host="65bd71144e">
+    <diagram id="qY_UJo6ePJO7iefgSID-" name="Page-1">
+        <mxGraphModel dx="672" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontFamily=Arial;html=1;fontSize=11;" value="User" vertex="1">
+                    <mxGeometry height="46" width="30" x="305" y="374" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="320" y="436" as="sourcePoint"/>
+                        <mxPoint x="320" y="895" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-3" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="Reset password page" vertex="1">
+                    <mxGeometry height="40" width="139" x="496" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="566" y="420" as="sourcePoint"/>
+                        <mxPoint x="566" y="895" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-5" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="AuthController" vertex="1">
+                    <mxGeometry height="40" width="106" x="796" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="849" y="420" as="sourcePoint"/>
+                        <mxPoint x="849" y="895" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-7" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="PasswordResetService" vertex="1">
+                    <mxGeometry height="40" width="146" x="1003" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-8" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1076" y="420" as="sourcePoint"/>
+                        <mxPoint x="1076" y="895" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-9" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="Database" vertex="1">
+                    <mxGeometry height="40" width="96" x="1193" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1241" y="420" as="sourcePoint"/>
+                        <mxPoint x="1241" y="895" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-11" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="27" width="10" x="1236" y="541" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-12" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="27" width="10" x="1236" y="621" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-13" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="161" width="10" x="1071" y="514" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-14" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="215" width="10" x="844" y="487" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-15" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="269" width="10" x="561" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-16" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="20" width="10" x="1071" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-17" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="47" width="10" x="844" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-18" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="74" width="10" x="561" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-19" parent="1" style="shape=umlFrame;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fontStyle=1;width=40;height=18;fillColor=none;swimlaneFillColor=none;" value="alt" vertex="1">
+                    <mxGeometry height="278" width="1031" x="280" y="577" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-20" parent="1" style="text;fontFamily=Arial;html=1;fontSize=11;align=left;verticalAlign=top;fontStyle=1;" value="[token valid]" vertex="1">
+                    <mxGeometry height="18" width="560" x="326" y="578" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-21" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="280" y="748" as="sourcePoint"/>
+                        <mxPoint x="1311" y="748" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-22" parent="1" style="text;fontFamily=Arial;html=1;fontSize=11;align=left;verticalAlign=top;fontStyle=1;" value="[token expired or already used]" vertex="1">
+                    <mxGeometry height="18" width="560" x="288" y="749" as="geometry"/>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-23" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="1. Open the link and enter a new password">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="325" y="460" as="sourcePoint"/>
+                        <mxPoint x="561" y="460" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-24" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="2. Send request POST /auth/password-reset/confirm">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="571" y="487" as="sourcePoint"/>
+                        <mxPoint x="844" y="487" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-25" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="3. Call confirm(token, newPassword)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="854" y="514" as="sourcePoint"/>
+                        <mxPoint x="1071" y="514" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-26" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="4. Find the reset token">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1081" y="541" as="sourcePoint"/>
+                        <mxPoint x="1236" y="541" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-27" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="5. Return result">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1236" y="568" as="sourcePoint"/>
+                        <mxPoint x="1081" y="568" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-28" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="6.1 Save the new password">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1081" y="621" as="sourcePoint"/>
+                        <mxPoint x="1236" y="621" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-29" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="7.1 Return saved result">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1236" y="648" as="sourcePoint"/>
+                        <mxPoint x="1081" y="648" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-30" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="8.1 Return result">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1071" y="675" as="sourcePoint"/>
+                        <mxPoint x="854" y="675" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-31" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="9.1 Return success response">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="844" y="702" as="sourcePoint"/>
+                        <mxPoint x="571" y="702" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-32" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="10.1 Display &quot;password changed&quot;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="561" y="729" as="sourcePoint"/>
+                        <mxPoint x="325" y="729" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-33" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="6.2 Return error (invalid reset token)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1071" y="780" as="sourcePoint"/>
+                        <mxPoint x="854" y="780" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-34" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="7.2 Return error response (400)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="844" y="807" as="sourcePoint"/>
+                        <mxPoint x="571" y="807" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-35" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="8.2 Display error message">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="561" y="834" as="sourcePoint"/>
+                        <mxPoint x="325" y="834" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xwWcVhKA2mTlDaopWyPm-36" parent="1" style="text;fontFamily=Arial;html=1;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;Reset a forgotten password - Open the link and enter a new password Sequence Diagram&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="26" width="1031" x="280" y="330" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
