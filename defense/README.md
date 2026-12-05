@@ -6,7 +6,10 @@ The Word and Excel reports are the source of truth; edit them directly. The draw
 |---|---|
 | `Report/` | Reports 1–7 (`.docx`), Report 5 test workbooks and Project Tracking (`.xlsx`). |
 | `Diagram/` | draw.io sources, one multi-tab file per report. In `Report 4.drawio`, every tab is named after its figure caption (`Figure 3.1.1.1 - ...`). |
+| `Diagram-by-type/` | The same diagrams regrouped as one file per type (`use-case`, `class`, `sequence`, `erd`, ...). Generated: do not edit; run `python -I tools/group_diagrams.py` after changing `Diagram/`. |
 | `tools/check_reports.py` | Checks the reports and diagrams (below). Python 3.10+, standard library only. |
+| `tools/class_diagram/` | Generates Report 4 class diagrams from the Java code (`generate.py`, one JSON spec per figure in `specs/`) into `Diagram-generated/`; `verify.py` checks that no edge crosses a box or another edge and no label overlaps. |
+| `tools/context_diagram/` | Generates the Report 3 context diagram from `spec.json` into `Diagram-generated/context-diagram.drawio`. |
 | `tools/drawio/` | `drawio.mjs` (Node.js) to inspect, validate and open `.drawio` files, plus the editing rules in `SKILL.md`. Adapted from the SmartDroneInspection-Docs toolkit. |
 
 ## Checking the reports
@@ -46,5 +49,13 @@ node tools/drawio/drawio.mjs check "Diagram/Report 4.drawio" --verbose      # va
 node tools/drawio/drawio.mjs extract "Diagram/Report 4.drawio" --page "Figure 2.1 - Conceptual ERD of PTE Prep"
 node tools/drawio/drawio.mjs open  "Diagram/Report 4.drawio"                # open all tabs in app.diagrams.net
 ```
+
+After editing a file in `Diagram/`, regenerate the per-type files:
+
+```powershell
+python -I tools/group_diagrams.py
+```
+
+A new tab is placed by its name (rules in `RULES` at the top of the script); a tab that matches no rule goes to `other.drawio` and the script prints a warning.
 
 When you add a figure to Report 4, name the new tab exactly like its caption so that `diagram-sync` can check it.

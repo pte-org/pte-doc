@@ -1,0 +1,21 @@
+{
+  "figure": "Figure 3.6.1.1 - Class diagram: Create an exam draft and run the preflight check",
+  "tab_id": "p-043",
+  "frame": "Create an exam draft and run the preflight check",
+  "classes": [
+    {"name": "SessionController", "stereotype": "controller",
+     "fields": ["draftService", "publishService"], "methods": ["createDraft", "preflight"]},
+    {"name": "ExamDraftService", "stereotype": "service",
+     "fields": ["sessionRepository", "access", "billingService"], "methods": ["createDraft"]},
+    {"name": "ExamPublishService", "stereotype": "service",
+     "fields": ["access", "resolver", "billingService"], "methods": ["preflight"]},
+    {"name": "ExamSessionAccess", "stereotype": "service",
+     "methods": ["owned", "lockedActiveSubscription", "assertTenantActive"]},
+    {"name": "AudienceResolver", "stereotype": "service", "methods": ["resolve"]},
+    {"name": "BillingService", "stereotype": "service", "methods": ["getSchedulableSubscription"]},
+    {"name": "ExamSessionRepository", "stereotype": "repository", "methods": ["findFirstOverlapping"]},
+    {"name": "ExamSession", "stereotype": "entity",
+     "fields": ["publicId", "tenantId", "subscriptionId", "examDefinitionPublicId", "name", "opensAt", "closesAt",
+                "capacity", "status"]}
+  ]
+}
