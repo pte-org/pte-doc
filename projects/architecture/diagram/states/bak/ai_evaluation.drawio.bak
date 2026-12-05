@@ -1,0 +1,85 @@
+<mxfile host="65bd71144e">
+    <diagram id="AULGrQqf1Aqx2w8AaG_i" name="Page-1">
+        <mxGraphModel dx="912" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-1" parent="1" style="ellipse;html=1;fillColor=#1e293b;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="22" width="22" x="140" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-2" parent="1" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontStyle=1;fontSize=12;fillColor=#eef2ff;strokeColor=#4f46e5;fontColor=#1e1b4b;strokeWidth=1.5;" value="PENDING" vertex="1">
+                    <mxGeometry height="42" width="120" x="400" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-3" parent="1" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontStyle=1;fontSize=12;fillColor=#eef2ff;strokeColor=#4f46e5;fontColor=#1e1b4b;strokeWidth=1.5;" value="AI_SCORING" vertex="1">
+                    <mxGeometry height="42" width="130" x="860" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-4" parent="1" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontStyle=1;fontSize=12;fillColor=#eef2ff;strokeColor=#4f46e5;fontColor=#1e1b4b;strokeWidth=1.5;" value="SCORED" vertex="1">
+                    <mxGeometry height="42" width="110" x="1330" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-5" parent="1" style="ellipse;html=1;shape=endState;fillColor=#1e293b;strokeColor=#1e293b;" value="" vertex="1">
+                    <mxGeometry height="26" width="26" x="1510" y="518" as="geometry"/>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-6" parent="1" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontStyle=1;fontSize=12;fillColor=#eef2ff;strokeColor=#4f46e5;fontColor=#1e1b4b;strokeWidth=1.5;" value="SCORING_FAILED" vertex="1">
+                    <mxGeometry height="42" width="160" x="845" y="658" as="geometry"/>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-7" edge="1" parent="1" source="km1j6Bdv-lweCdJT8Me8-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="km1j6Bdv-lweCdJT8Me8-2" value="/ create when the answer needs scoring">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-24" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-8" edge="1" parent="1" source="km1j6Bdv-lweCdJT8Me8-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="km1j6Bdv-lweCdJT8Me8-3" value="host requests scoring [AI scoring method]&lt;br&gt;/ markAiDispatched, dispatch_token + 1">
+                    <mxGeometry relative="1" y="26" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-9" edge="1" parent="1" source="km1j6Bdv-lweCdJT8Me8-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="km1j6Bdv-lweCdJT8Me8-4" value="host requests scoring [objective scoring method]&lt;br&gt;/ score synchronously">
+                    <mxGeometry relative="1" x="-0.5" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="460" y="400"/>
+                            <mxPoint x="1385" y="400"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-10" edge="1" parent="1" source="km1j6Bdv-lweCdJT8Me8-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="km1j6Bdv-lweCdJT8Me8-4" value="worker returns result&lt;br&gt;[token matches, results not published]">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-26" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-11" edge="1" parent="1" source="km1j6Bdv-lweCdJT8Me8-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="km1j6Bdv-lweCdJT8Me8-5" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-12" edge="1" parent="1" source="km1j6Bdv-lweCdJT8Me8-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=0.3;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" target="km1j6Bdv-lweCdJT8Me8-3" value="host requests scoring&lt;br&gt;[job stuck past timeout]">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-32" as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="899" y="465"/>
+                            <mxPoint x="951" y="465"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-13" edge="1" parent="1" source="km1j6Bdv-lweCdJT8Me8-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="km1j6Bdv-lweCdJT8Me8-2" value="host requests scoring&lt;br&gt;[no scoring method configured]">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="32" as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="430" y="595"/>
+                            <mxPoint x="490" y="595"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-14" edge="1" parent="1" source="km1j6Bdv-lweCdJT8Me8-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.3375;entryY=0;entryDx=0;entryDy=0;" target="km1j6Bdv-lweCdJT8Me8-6" value="AI provider error or job dead-lettered&lt;br&gt;/ record failure_reason">
+                    <mxGeometry relative="1" x="0.0566" y="-95" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="km1j6Bdv-lweCdJT8Me8-15" edge="1" parent="1" source="km1j6Bdv-lweCdJT8Me8-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=0.6625;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;" target="km1j6Bdv-lweCdJT8Me8-3" value="host requests rescoring&lt;br&gt;[isRescorable]">
+                    <mxGeometry relative="1" x="-0.0566" y="-63" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

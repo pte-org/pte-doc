@@ -1,0 +1,53 @@
+<mxfile host="65bd71144e">
+    <diagram id="lFqZo6o21Ue4Yd2v3b8O" name="Page-1">
+        <mxGraphModel dx="912" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-1" parent="1" style="ellipse;html=1;fillColor=#1e293b;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="22" width="22" x="260" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-2" parent="1" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontStyle=1;fontSize=12;fillColor=#eef2ff;strokeColor=#4f46e5;fontColor=#1e1b4b;strokeWidth=1.5;" value="CREATED" vertex="1">
+                    <mxGeometry height="42" width="120" x="500" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-3" parent="1" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontStyle=1;fontSize=12;fillColor=#eef2ff;strokeColor=#4f46e5;fontColor=#1e1b4b;strokeWidth=1.5;" value="IN_PROGRESS" vertex="1">
+                    <mxGeometry height="42" width="140" x="900" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-4" parent="1" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontStyle=1;fontSize=12;fillColor=#eef2ff;strokeColor=#4f46e5;fontColor=#1e1b4b;strokeWidth=1.5;" value="SUBMITTED" vertex="1">
+                    <mxGeometry height="42" width="130" x="1380" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-5" parent="1" style="ellipse;html=1;shape=endState;fillColor=#1e293b;strokeColor=#1e293b;" value="" vertex="1">
+                    <mxGeometry height="26" width="26" x="1600" y="518" as="geometry"/>
+                </mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-6" edge="1" parent="1" source="mQSOt0QT7ElsB7LzjTYw-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mQSOt0QT7ElsB7LzjTYw-2" value="/ student enters the session (preflight)">
+                    <mxGeometry relative="1" x="0.0275" y="13" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-7" edge="1" parent="1" source="mQSOt0QT7ElsB7LzjTYw-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mQSOt0QT7ElsB7LzjTYw-3" value="begin">
+                    <mxGeometry relative="1" x="-0.0429" y="13" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-8" edge="1" parent="1" source="mQSOt0QT7ElsB7LzjTYw-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="mQSOt0QT7ElsB7LzjTYw-3" value="answer, change section, resume">
+                    <mxGeometry relative="1" y="-15" as="geometry">
+                        <mxPoint as="offset"/>
+                        <Array as="points">
+                            <mxPoint x="935" y="595"/>
+                            <mxPoint x="1005" y="595"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-9" edge="1" parent="1" source="mQSOt0QT7ElsB7LzjTYw-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mQSOt0QT7ElsB7LzjTYw-4" value="student submits, completes the last task,&lt;br&gt;or the exam clock reaches 0&lt;br&gt;/ complete attempt"><mxGeometry relative="1" as="geometry"><mxPoint y="-26" as="offset"/></mxGeometry></mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-10" edge="1" parent="1" source="mQSOt0QT7ElsB7LzjTYw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mQSOt0QT7ElsB7LzjTYw-5" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-11" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fillColor=#fefce8;strokeColor=#ca8a04;fontColor=#713f12;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;" value="An attempt in progress is submitted automatically: by the app when the exam clock reaches 0, by the deadline sweeper (every 60 s), or when the session closes. A CREATED attempt is not submitted, only excluded from grading. CREATED is short-lived: the attempt is created and begun in the same request." vertex="1"><mxGeometry height="120" width="360" x="1085" y="690" as="geometry"/></mxCell>
+                <mxCell id="mQSOt0QT7ElsB7LzjTYw-12" edge="1" parent="1" source="mQSOt0QT7ElsB7LzjTYw-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;dashed=1;dashPattern=3 3;strokeColor=#ca8a04;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.1;entryY=1;entryDx=0;entryDy=0;" target="mQSOt0QT7ElsB7LzjTYw-4" value=""><mxGeometry relative="1" as="geometry"><mxPoint as="offset"/></mxGeometry></mxCell>
+<mxCell id="mQSOt0QT7ElsB7LzjTYw-13" edge="1" parent="1" source="mQSOt0QT7ElsB7LzjTYw-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=0.7;exitY=0;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;" target="mQSOt0QT7ElsB7LzjTYw-4" value="proctor force-submits [session open]&lt;br&gt;/ complete attempt"><mxGeometry relative="1" as="geometry"><mxPoint y="0" as="offset"/><Array as="points"><mxPoint x="998" y="455"/><mxPoint x="1419" y="455"/></Array></mxGeometry></mxCell><mxCell id="mQSOt0QT7ElsB7LzjTYw-14" edge="1" parent="1" source="mQSOt0QT7ElsB7LzjTYw-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=0.3;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" target="mQSOt0QT7ElsB7LzjTYw-4" value="deadline sweeper [past deadline, grace over]&lt;br&gt;/ complete attempt"><mxGeometry relative="1" as="geometry"><mxPoint y="0" as="offset"/><Array as="points"><mxPoint x="942" y="405"/><mxPoint x="1471" y="405"/></Array></mxGeometry></mxCell><mxCell id="mQSOt0QT7ElsB7LzjTYw-15" edge="1" parent="1" source="mQSOt0QT7ElsB7LzjTYw-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=0.9;exitY=1;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;" target="mQSOt0QT7ElsB7LzjTYw-4" value="session closed&lt;br&gt;/ complete attempt"><mxGeometry relative="1" as="geometry"><mxPoint y="0" as="offset"/><Array as="points"><mxPoint x="1026" y="640"/><mxPoint x="1471" y="640"/></Array></mxGeometry></mxCell><mxCell id="mQSOt0QT7ElsB7LzjTYw-16" edge="1" parent="1" source="mQSOt0QT7ElsB7LzjTYw-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=12;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#334155;labelBackgroundColor=#ffffff;endArrow=blockThin;endFill=1;endSize=7;strokeColor=#475569;strokeWidth=1.4;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="mQSOt0QT7ElsB7LzjTYw-2" value="session closed&lt;br&gt;/ exclude from grading (NOT_STARTED)"><mxGeometry relative="1" as="geometry"><mxPoint y="-24" as="offset"/><Array as="points"><mxPoint x="530" y="465"/><mxPoint x="590" y="465"/></Array></mxGeometry></mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
