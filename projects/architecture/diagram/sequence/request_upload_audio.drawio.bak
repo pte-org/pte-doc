@@ -1,0 +1,146 @@
+<mxfile host="65bd71144e">
+    <diagram id="68iy7secKnA3EP0QHoBv" name="Page-1">
+        <mxGraphModel dx="672" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontFamily=Arial;html=1;fontSize=11;" value="Academic Staff" vertex="1">
+                    <mxGeometry height="46" width="30" x="265" y="294" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="280" y="356" as="sourcePoint"/>
+                        <mxPoint x="280" y="679" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-3" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="Platform web" vertex="1">
+                    <mxGeometry height="40" width="96" x="435" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="483" y="340" as="sourcePoint"/>
+                        <mxPoint x="483" y="679" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-5" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="MediaController" vertex="1">
+                    <mxGeometry height="40" width="113" x="616" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="673" y="340" as="sourcePoint"/>
+                        <mxPoint x="673" y="679" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-7" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="CloudinaryMediaService" vertex="1">
+                    <mxGeometry height="40" width="159" x="834" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-8" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="913" y="340" as="sourcePoint"/>
+                        <mxPoint x="913" y="679" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-9" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="Database" vertex="1">
+                    <mxGeometry height="40" width="96" x="1059" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1107" y="340" as="sourcePoint"/>
+                        <mxPoint x="1107" y="679" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-11" parent="1" style="rounded=0;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;" value="Cloudinary" vertex="1">
+                    <mxGeometry height="40" width="96" x="1173" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-12" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#555555;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1221" y="340" as="sourcePoint"/>
+                        <mxPoint x="1221" y="679" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-13" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="27" width="10" x="1102" y="497" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-14" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="81" width="10" x="908" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-15" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="171" width="10" x="668" y="407" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-16" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="27" width="10" x="1216" y="605" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-17" parent="1" style="rounded=0;html=1;fillColor=#FFFFFF;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="269" width="10" x="478" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-18" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="1. Choose an image or audio file">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="285" y="380" as="sourcePoint"/>
+                        <mxPoint x="478" y="380" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-19" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="2. Send request POST /objects">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="488" y="407" as="sourcePoint"/>
+                        <mxPoint x="668" y="407" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-20" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;align=left;spacingLeft=4;" value="3. Authorize request (JWT + role)">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="708" y="434"/>
+                            <mxPoint x="708" y="452"/>
+                        </Array>
+                        <mxPoint x="678" y="434" as="sourcePoint"/>
+                        <mxPoint x="678" y="452" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-21" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="4. Call requestUpload(kind, contentType)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="678" y="470" as="sourcePoint"/>
+                        <mxPoint x="908" y="470" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-22" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="5. Save media (PENDING_UPLOAD)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="918" y="497" as="sourcePoint"/>
+                        <mxPoint x="1102" y="497" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-23" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="6. Return saved result">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1102" y="524" as="sourcePoint"/>
+                        <mxPoint x="918" y="524" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-24" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="7. Return signed upload parameters">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="908" y="551" as="sourcePoint"/>
+                        <mxPoint x="678" y="551" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-25" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="8. Return success response">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="668" y="578" as="sourcePoint"/>
+                        <mxPoint x="488" y="578" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-26" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=block;endFill=1;endSize=8;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="9. Upload the file">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="488" y="605" as="sourcePoint"/>
+                        <mxPoint x="1216" y="605" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-27" edge="1" parent="1" style="fontFamily=Arial;html=1;fontSize=10;endArrow=open;endSize=8;dashed=1;verticalAlign=bottom;labelBackgroundColor=#FFFFFF;" value="10. Return publicId and version">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1216" y="632" as="sourcePoint"/>
+                        <mxPoint x="488" y="632" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ri0e42Yu-6e5q43GKQHC-28" parent="1" style="text;fontFamily=Arial;html=1;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;Upload an image or audio file to Cloudinary - Request the upload Sequence Diagram&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="26" width="1051" x="240" y="250" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

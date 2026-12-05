@@ -1,0 +1,38 @@
+<mxfile host="65bd71144e">
+    <diagram id="lykDHvoNnS4DtakXZ-tE" name="Page-1">
+        <mxGraphModel dx="672" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="aDgW7iIwfi9gph4asx-R-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=384;height=28;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontFamily=Arial;fontSize=13;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="&lt;b&gt;class&lt;/b&gt; Upload an image or audio file to Cloudinary" vertex="1">
+                    <mxGeometry height="650" width="400" x="230" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="aDgW7iIwfi9gph4asx-R-2" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«controller»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;MediaController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;+requestUpload(request)&lt;br&gt;+completeUpload(publicId, request)&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="94" width="300" x="280" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="aDgW7iIwfi9gph4asx-R-3" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;CloudinaryMediaService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;+requestUpload(request, caller)&lt;br&gt;+completeUpload(mediaPublicId, request, caller)&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="112" width="340" x="260" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="aDgW7iIwfi9gph4asx-R-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«entity»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;MediaAsset&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:4px 0 0 8px;overflow-wrap:anywhere;font-family:&#39;Courier New&#39;,monospace;&quot;&gt;PK id&lt;br&gt;FK assetId&lt;br&gt;FK cloudinaryPublicId&lt;br&gt;FK ownerPublicId&lt;br&gt;FK practiceItemPublicId&lt;br&gt;FK practiceSessionPublicId&lt;br&gt;...&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="202" width="232" x="314" y="658" as="geometry"/>
+                </mxCell>
+                <mxCell id="aDgW7iIwfi9gph4asx-R-5" edge="1" parent="1" source="aDgW7iIwfi9gph4asx-R-2" style="fontFamily=Arial;html=1;fontSize=13;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;" target="aDgW7iIwfi9gph4asx-R-3" value="Uses">
+                    <mxGeometry relative="1" x="-0.5263" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="430" y="430"/>
+                            <mxPoint x="430" y="440"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="aDgW7iIwfi9gph4asx-R-6" edge="1" parent="1" source="aDgW7iIwfi9gph4asx-R-3" style="fontFamily=Arial;html=1;fontSize=13;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;" target="aDgW7iIwfi9gph4asx-R-4" value="Uses">
+                    <mxGeometry relative="1" x="-0.6316" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="430" y="610"/>
+                            <mxPoint x="430" y="630"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
