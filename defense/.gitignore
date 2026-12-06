@@ -2,3 +2,7 @@
 tools/out/
 __pycache__/
 ~$*
+
+# Screenshot tool output and local credentials
+tools/screenshots/out/
+tools/screenshots/.env.shots
