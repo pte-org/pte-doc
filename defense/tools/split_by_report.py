@@ -43,10 +43,12 @@ SOURCES = {
     "report3": "Report 3.drawio",
     "report4": "report04_edit.drawio",
 }
-# Whole files that replace a type of a report (the generated, reviewed versions).
+GENERATED = ROOT.parent / "Diagram-generated"
+# Files that replace a type of a report (the generated, reviewed versions): (file, tabs to keep).
 OVERRIDES = {
-    ("report3", "context"): ROOT.parent / "Diagram-generated" / "context-diagram.drawio",
-    ("report3", "use-case"): ROOT.parent / "Diagram-generated" / "use-case.drawio",
+    ("report3", "context"): (GENERATED / "context-diagram.drawio", r""),
+    ("report3", "use-case"): (GENERATED / "use-case.drawio", r""),
+    ("report4", "erd"): (GENERATED / "erd.drawio", r'name="Figure '),
 }
 SKIP = re.compile(r"^(Bản sao của|Copy of) ", re.I)
 
@@ -65,9 +67,9 @@ def main() -> int:
             if group == "other":
                 print(f"WARN  {folder}: no rule for \"{name}\"; written to other.drawio")
             groups.setdefault(group, []).append(tab)
-        for (f, group), path in OVERRIDES.items():
+        for (f, group), (path, keep) in OVERRIDES.items():
             if f == folder:
-                groups[group] = DIAGRAM_RE.findall(path.read_text(encoding="utf-8"))
+                groups[group] = [t for t in DIAGRAM_RE.findall(path.read_text(encoding="utf-8")) if re.search(keep, t[:300])]
         out = ROOT / folder
         out.mkdir(exist_ok=True)
         for stale in out.glob("*.drawio"):
