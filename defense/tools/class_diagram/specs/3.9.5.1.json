@@ -1,0 +1,25 @@
+{
+  "figure": "Figure 3.9.5.1 - Class diagram: Make the submitted Examiner score official",
+  "tab_id": "p-074",
+  "frame": "Make the submitted Examiner score official",
+  "classes": [
+    {"name": "ExaminerWorkController", "stereotype": "controller",
+     "fields": ["draftCommandService"], "methods": ["finalizeWork"]},
+    {"name": "ExaminerDraftCommandService", "stereotype": "service",
+     "fields": ["evaluationRepository", "finalizeSubmitter"], "methods": ["finalizeWork"]},
+    {"name": "ExaminerFinalizeSubmitter", "stereotype": "service",
+     "fields": ["evaluationRepository", "attemptService"], "methods": ["submitAll"]},
+    {"name": "ExaminerEvaluationRepository", "stereotype": "repository",
+     "methods": ["findByTenantIdAndAssignmentIdAndDeletedFalse"]},
+    {"name": "ExaminerEvaluation", "stereotype": "entity",
+     "fields": ["examinerPublicId", "status", "decisionKind", "draftVersion", "submittedAt"], "methods": ["submit"]},
+    {"name": "AttemptService", "stereotype": "service",
+     "fields": ["answerScoreSelectionService"], "methods": ["selectScoreSource"]},
+    {"name": "AnswerScoreSelectionService", "stereotype": "service",
+     "fields": ["answerRepository"], "methods": ["select"]},
+    {"name": "AttemptAnswerRepository", "stereotype": "repository",
+     "methods": ["findAllByPublicIdInAndAttempt_TenantId"]},
+    {"name": "AttemptAnswer", "stereotype": "entity",
+     "fields": ["selectedScoreSource", "selectedScoreSourceAt", "selectedEvaluationPublicId"]}
+  ]
+}

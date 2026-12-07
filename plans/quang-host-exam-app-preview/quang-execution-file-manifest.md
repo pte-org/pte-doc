@@ -68,9 +68,9 @@ It may only replace the notification type CHECK allowlist with old values plus
 
 | Path | State | Purpose / evidence |
 |---|---|---|
-| `D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-preflight.md` | new | Standards, session check, repository baseline, role matrix, discard and mocked baseline tests. |
-| `D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-contract.md` | new | DTO/timing/nullability/error/role/tenant/actor contract. |
-| `D:/GitHub/pte-org/pte-doc/plans/reports/assets/261029-quang-host-exam-app-preview-preflight/pte-app-security-flag-before-discard.patch` | new | 7,819-byte staged+unstaged patch; stat/reverse checks exit 0. |
+| `D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-preflight.md` | new | Standards, session check, repository baseline, role matrix, discard and mocked baseline tests. |
+| `D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-contract.md` | new | DTO/timing/nullability/error/role/tenant/actor contract. |
+| `D:/GitHub/pte-org/pte-doc/reports/assets/261029-quang-host-exam-app-preview-preflight/pte-app-security-flag-before-discard.patch` | new | 7,819-byte staged+unstaged patch; stat/reverse checks exit 0. |
 | `D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-execution-file-manifest.md` | modified | This exact inventory. |
 
 ## Phase 2 — API/runtime and client inventory
@@ -98,7 +98,7 @@ D:/GitHub/pte-org/pte-api/app/src/test/java/com/pte/session/internal/service/dra
 D:/GitHub/pte-org/pte-api/app/src/test/java/com/pte/session/internal/service/draft/HostExamPreviewReadOnlyTest.java
 D:/GitHub/pte-org/pte-web/packages/api-client/src/types/scheduling/index.ts
 D:/GitHub/pte-org/pte-web/packages/api-client/src/requests/scheduling/sessions.ts [verify; modify only if required]
-D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-contract.md
+D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-contract.md
 ```
 
 The moved timing config keeps the current JSON/resource and behavior. The
@@ -188,7 +188,7 @@ the path before writing. Existing SESSION target routing must remain unchanged.
 ```text
 D:/GitHub/pte-org/AGENTS.md
 D:/GitHub/pte-org/pte-app/README.md
-D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md
+D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-verification.md
 D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-acceptance-matrix.md
 ```
 
@@ -212,7 +212,7 @@ values may enter source or reports.
 |---|---|---|
 | `D:/GitHub/pte-org/AGENTS.md` | modified | Documents authenticated HOST_ADMIN read-only preview separately from student delivery. |
 | `D:/GitHub/pte-org/pte-app/README.md` | modified | Documents preview boundaries, local-only answers/audio, role/tenant enforcement, and student lockdown preservation. |
-| `D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md` | new | Exact Phase 5 command results, skips, failures, and handoff boundary. |
+| `D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-verification.md` | new | Exact Phase 5 command results, skips, failures, and handoff boundary. |
 | `D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-acceptance-matrix.md` | modified | Acceptance status/evidence ledger and explicit 22-code fixture-vs-live boundary. |
 | `D:/GitHub/pte-org/pte-api/app/src/main/java/com/pte/notification/internal/listener/ExamPreviewReadyNotificationListener.java` | modified | Final tenant-member guard; never accepts a recipient returned for another tenant. |
 | `D:/GitHub/pte-org/pte-api/app/src/test/java/com/pte/notification/internal/listener/ExamPreviewReadyNotificationListenerTest.java` | modified | Unit test for wrong-tenant member rejection. |

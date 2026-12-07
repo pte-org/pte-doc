@@ -123,5 +123,5 @@
       "reason": "Dedicated test database and controlled live environment unavailable."
     }
   ],
-  "report_path": "plans/reports/261029-quang-host-exam-app-preview-verification.md"
+  "report_path": "reports/261029-quang-host-exam-app-preview-verification.md"
 }

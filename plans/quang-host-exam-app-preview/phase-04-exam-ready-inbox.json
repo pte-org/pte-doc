@@ -161,7 +161,7 @@
       "output_files": [
         "D:/GitHub/pte-org/pte-api/app/src/test/java/com/pte/notification/internal/listener/ExamPreviewReadyNotificationListenerTest.java",
         "D:/GitHub/pte-org/pte-api/app/src/test/java/com/pte/notification/internal/repository/InboxDeliveryStorePostgresIntegrationTest.java",
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-verification.md"
       ],
       "ai_generated_code": "",
       "debug_logs": [],
