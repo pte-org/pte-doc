@@ -1,0 +1,201 @@
+{
+  "figure": "Context Diagram ",
+  "tab_id": "8o8d64NB66sA2D1iXId3",
+  "system": "PTE Prep System",
+  "palette": {
+    "_source": "pte-web packages/ui/src/styles/design-tokens.css (light theme)",
+    "system": {
+      "fill": "#0d6fbe",
+      "stroke": "#09538c",
+      "font": "#ffffff"
+    },
+    "person": {
+      "fill": "#ecf2ff",
+      "stroke": "#3359d2",
+      "font": "#18181b"
+    },
+    "service": {
+      "fill": "#fef5e5",
+      "stroke": "#9c6400",
+      "font": "#18181b"
+    }
+  },
+  "left": [
+    {
+      "name": "Host",
+      "kind": "person",
+      "in": [
+        "Organization registration, plan purchase and payment",
+        "Students, classes and exam staff accounts",
+        "Exam drafts, audience and Proctor assignment",
+        "Score review and result publication",
+        "Support tickets"
+      ],
+      "out": [
+        "Sign-in details and active packages",
+        "Preflight results and read-only exam preview",
+        "Scores, dashboard, audit log and ticket replies"
+      ]
+    },
+    {
+      "name": "Student",
+      "kind": "person",
+      "in": [
+        "Exam answers and speaking recordings",
+        "Device check and lockdown events",
+        "Practice answers and study-chat questions"
+      ],
+      "out": [
+        "Exam tasks and audio prompts",
+        "Practice items, scores, feedback and progress",
+        "Study-chat answers"
+      ]
+    },
+    {
+      "name": "Proctor",
+      "kind": "person",
+      "in": [
+        "Attendance marks",
+        "Incident reports and force submit"
+      ],
+      "out": [
+        "Assigned exam rosters",
+        "Integrity events"
+      ]
+    },
+    {
+      "name": "Examiner",
+      "kind": "person",
+      "in": [
+        "Trait scores and comments",
+        "Accepted or changed AI scores"
+      ],
+      "out": [
+        "Assigned answers and recordings",
+        "AI scores and rubric"
+      ]
+    },
+    {
+      "name": "Academic Staff",
+      "kind": "person",
+      "in": [
+        "Questions, media and answer keys",
+        "AI question generation requests and batches",
+        "Exam template and rubric version drafts"
+      ],
+      "out": [
+        "AI-drafted questions and reviewer notes",
+        "Review results and simulator scores"
+      ]
+    }
+  ],
+  "right": [
+    {
+      "name": "Platform Admin",
+      "kind": "person",
+      "in": [
+        "Plans and package grants",
+        "AI provider, model, key and feature settings",
+        "Platform settings, announcements and staff accounts"
+      ],
+      "out": [
+        "Audit log and overview dashboard",
+        "Orders, subscriptions and AI usage"
+      ]
+    },
+    {
+      "name": "Platform Manager",
+      "kind": "person",
+      "in": [
+        "Organization approvals and rejections",
+        "Support ticket replies and status"
+      ],
+      "out": [
+        "Organization applications",
+        "Support tickets and escalations"
+      ]
+    },
+    {
+      "name": "Academic Manager",
+      "kind": "person",
+      "in": [
+        "Question approvals and returns",
+        "Template and rubric activation decisions"
+      ],
+      "out": [
+        "Submitted questions and templates",
+        "Submitted rubric versions"
+      ]
+    },
+    {
+      "name": "PayOS",
+      "kind": "service",
+      "out": [
+        "Payment link requests"
+      ],
+      "in": [
+        "Signed payment webhooks"
+      ]
+    },
+    {
+      "name": "Cloudinary",
+      "kind": "service",
+      "out": [
+        "Signed upload parameters and checks"
+      ],
+      "in": [
+        "Uploaded image and audio URLs"
+      ]
+    },
+    {
+      "name": "Email (SMTP)",
+      "kind": "service",
+      "out": [
+        "Credentials and password reset links",
+        "Score reports, exam reminders and notifications"
+      ]
+    },
+    {
+      "name": "Azure Speech",
+      "kind": "service",
+      "out": [
+        "Speaking audio and reference text"
+      ],
+      "in": [
+        "Pronunciation, fluency and content scores"
+      ]
+    },
+    {
+      "name": "LLM provider\n(OpenAI-compatible)",
+      "kind": "service",
+      "out": [
+        "Writing answers for scoring",
+        "Generation, review and study-chat prompts"
+      ],
+      "in": [
+        "Trait scores and feedback",
+        "Drafted questions and study-chat answers"
+      ]
+    },
+    {
+      "name": "Kokoro TTS",
+      "kind": "service",
+      "out": [
+        "Question scripts and voices"
+      ],
+      "in": [
+        "Synthesized audio"
+      ]
+    },
+    {
+      "name": "Vietnam provinces API",
+      "kind": "service",
+      "out": [
+        "Province and ward lookups"
+      ],
+      "in": [
+        "Administrative address lists"
+      ]
+    }
+  ]
+}

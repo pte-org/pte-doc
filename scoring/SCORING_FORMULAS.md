@@ -1,6 +1,6 @@
 # Công thức chấm điểm
 
-Tài liệu tóm tắt các công thức đang chạy trong `pte-api` (module `com.pte.scoring` và `com.pte.reporting`). Cơ chế và lý do thiết kế xem `AI_LOGIC.md`; chi tiết quy đổi Azure xem `plans/reports/261110-pte-scoring-and-azure-band-mapping-report.md`.
+Tài liệu tóm tắt các công thức đang chạy trong `pte-api` (module `com.pte.scoring` và `com.pte.reporting`). Cơ chế và lý do thiết kế xem `AI_LOGIC.md`; chi tiết quy đổi Azure xem `reports/261110-pte-scoring-and-azure-band-mapping-report.md`.
 
 Cập nhật 2026-11-20: mục 1.2–1.4 viết lại theo `RubricScorer` (chấm theo tiêu chí, thay cho các công thức trung bình Azure/Gemini cũ).
 

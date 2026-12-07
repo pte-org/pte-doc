@@ -9,7 +9,7 @@
     "repository_conventions": [
       "Verification must use the repository's documented Flutter, Maven, and pnpm commands and preserve unrelated dirty worktree changes.",
       "Evidence must distinguish unit/widget/fixture coverage from actual Postgres, network, and Windows release checks.",
-      "Reports belong under pte-doc/plans/reports and must record exact exits, test totals, skips, and untested boundaries."
+      "Reports belong under pte-doc/reports and must record exact exits, test totals, skips, and untested boundaries."
     ],
     "boundaries": [
       "Do not commit, push, deploy, reset, or discard unrelated changes during handoff.",
@@ -66,10 +66,10 @@
         "D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-agent-handoff.md",
         "D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-acceptance-matrix.md",
         "D:/GitHub/pte-org/pte-app/test/unit/core/security/lockdown_service_test.dart",
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-contract.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-contract.md"
       ],
       "output_files": [
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-verification.md"
       ],
       "ai_generated_code": "",
       "debug_logs": [],
@@ -84,10 +84,10 @@
       "input_files": [
         "D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-agent-handoff.md",
         "D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-acceptance-matrix.md",
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-verification.md"
       ],
       "output_files": [
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-verification.md"
       ],
       "ai_generated_code": "",
       "debug_logs": [],
@@ -102,10 +102,10 @@
       "input_files": [
         "D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-agent-handoff.md",
         "D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-acceptance-matrix.md",
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-verification.md"
       ],
       "output_files": [
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-verification.md"
       ],
       "ai_generated_code": "",
       "debug_logs": [],
@@ -120,11 +120,11 @@
       "input_files": [
         "D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-agent-handoff.md",
         "D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-acceptance-matrix.md",
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-verification.md"
       ],
       "output_files": [
         "D:/GitHub/pte-org/pte-doc/plans/quang-host-exam-app-preview/quang-acceptance-matrix.md",
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-verification.md"
       ],
       "ai_generated_code": "",
       "debug_logs": [],
