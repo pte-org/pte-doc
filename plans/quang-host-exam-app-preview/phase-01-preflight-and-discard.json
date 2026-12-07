@@ -55,9 +55,9 @@
         "D:/GitHub/pte-org/pte-app/lib/features/auth/domain/exam_access_policy.dart"
       ],
       "output_files": [
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-preflight.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-preflight.md"
       ],
-      "ai_generated_code": "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-preflight.md",
+      "ai_generated_code": "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-preflight.md",
       "debug_logs": [],
       "success_criteria": [
         "Báo cáo ghi đủ HEAD/status/index cho từng repo và standards đã đọc, role table khớp handoff."
@@ -77,9 +77,9 @@
         "D:/GitHub/pte-org/pte-app/test/unit/core/security/lockdown_service_test.dart"
       ],
       "output_files": [
-        "D:/GitHub/pte-org/pte-doc/plans/reports/assets/261029-quang-host-exam-app-preview-preflight/pte-app-security-flag-before-discard.patch"
+        "D:/GitHub/pte-org/pte-doc/reports/assets/261029-quang-host-exam-app-preview-preflight/pte-app-security-flag-before-discard.patch"
       ],
-      "ai_generated_code": "D:/GitHub/pte-org/pte-doc/plans/reports/assets/261029-quang-host-exam-app-preview-preflight/pte-app-security-flag-before-discard.patch",
+      "ai_generated_code": "D:/GitHub/pte-org/pte-doc/reports/assets/261029-quang-host-exam-app-preview-preflight/pte-app-security-flag-before-discard.patch",
       "debug_logs": [],
       "success_criteria": [
         "Backup file tồn tại, git apply --stat đọc được; manifest ghi đầy đủ staged/unstaged paths để phục hồi."
@@ -122,9 +122,9 @@
         "D:/GitHub/pte-org/pte-api/app/src/main/java/com/pte/session/internal/service/draft/SessionExamPreviewService.java"
       ],
       "output_files": [
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-preflight.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-preflight.md"
       ],
-      "ai_generated_code": "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-preflight.md",
+      "ai_generated_code": "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-preflight.md",
       "debug_logs": [],
       "success_criteria": [
         "Command logs có exit code security/auth baseline; không có native fullscreen activation trong test baseline."
@@ -141,9 +141,9 @@
         "D:/GitHub/pte-org/pte-api/app/src/main/java/com/pte/session/internal/service/draft/SessionExamPreviewService.java"
       ],
       "output_files": [
-        "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-contract.md"
+        "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-contract.md"
       ],
-      "ai_generated_code": "D:/GitHub/pte-org/pte-doc/plans/reports/261029-quang-host-exam-app-preview-contract.md",
+      "ai_generated_code": "D:/GitHub/pte-org/pte-doc/reports/261029-quang-host-exam-app-preview-contract.md",
       "debug_logs": [],
       "success_criteria": [
         "Contract artifact ghi đầy đủ field/nullability/timing source/error/recipient; đối chiếu existing endpoint signatures."

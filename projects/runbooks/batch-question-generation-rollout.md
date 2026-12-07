@@ -1,7 +1,7 @@
 # Batch AI question generation — rollout and rollback runbook
 
-Plan: `pte-doc/projects/plans/quang-batch-question-generation/`. FE contract:
-`pte-doc/projects/plans/quang-batch-question-generation/reports/fe-api-contract.md`.
+Plan: `pte-doc/plans/quang-batch-question-generation/`. FE contract:
+`pte-doc/plans/quang-batch-question-generation/reports/fe-api-contract.md`.
 
 This runbook is a checklist; it does not authorize production data changes or deployments on its own.
 

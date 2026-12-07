@@ -163,4 +163,4 @@ All 22 canonical codes below have `PASS` fixture/adapter/widget evidence and
 `HIGHLIGHT_INCORRECT_WORDS`, `WRITE_FROM_DICTATION`.
 
 The detailed command totals and skipped boundaries are in
-`pte-doc/plans/reports/261029-quang-host-exam-app-preview-verification.md`.
+`pte-doc/reports/261029-quang-host-exam-app-preview-verification.md`.

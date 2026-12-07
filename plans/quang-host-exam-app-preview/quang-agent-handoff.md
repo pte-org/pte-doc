@@ -40,7 +40,7 @@ Hash/statistics are evidence, not authorization to overwrite later edits.
 Before first code edit:
 1. Re-read full staged+unstaged diff of those five paths, confirm same flag-only hunks.
 2. Save recoverable git binary diff against HEAD, including staged state, to
-   pte-doc/plans/reports/assets/261029-quang-host-exam-app-preview-preflight/pte-app-security-flag-before-discard.patch.
+   pte-doc/reports/assets/261029-quang-host-exam-app-preview-preflight/pte-app-security-flag-before-discard.patch.
    Use shell-safe native redirection/encoding or an existing tool that preserves patch bytes. No secrets or .env.
 3. Validate backup exists/nonempty and is readable as a patch. Record exact paths and original staging; git diff --name-only alone is insufficient.
 4. Restore only confirmed paths to HEAD, including index only if those flag hunks were staged.
@@ -262,7 +262,7 @@ tests, client DTOs, migration filename and docs. Existing output_files are seed 
 update phase JSON after new filenames resolved and before writing them. All input paths must already exist or be produced earlier.
 No code generation hidden in planning artifacts. Keep all statuses pending until implementation starts.
 
-Artifacts under pte-doc/plans/reports and assets/261029-quang-host-exam-app-preview-*.
+Artifacts under pte-doc/reports and assets/261029-quang-host-exam-app-preview-*.
 Reports contain commands/exits/skips and screenshots/network/DB deltas; no passwords/tokens/.env values.
 No commit/push/merge/deploy without separate user request.
 
