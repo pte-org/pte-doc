@@ -75,7 +75,7 @@
         <mxCell id="wc7XMCJFfwlgIRxlRWi5-22" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Organization registers" vertex="1">
           <mxGeometry height="64" width="116" x="1690" y="1982" as="geometry" />
         </mxCell>
-        <mxCell id="wc7XMCJFfwlgIRxlRWi5-23" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Platform Admin approves" vertex="1">
+        <mxCell id="wc7XMCJFfwlgIRxlRWi5-23" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Platform Admin / Manager approves" vertex="1">
           <mxGeometry height="64" width="116" x="1828" y="1982" as="geometry" />
         </mxCell>
         <mxCell id="wc7XMCJFfwlgIRxlRWi5-24" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Host account created" vertex="1">
@@ -201,10 +201,10 @@
         <mxCell id="wc7XMCJFfwlgIRxlRWi5-64" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Student opens the chat box on a practice page" vertex="1">
           <mxGeometry height="64" width="140" x="1690" y="2280" as="geometry" />
         </mxCell>
-        <mxCell id="wc7XMCJFfwlgIRxlRWi5-65" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Daily limit checked" vertex="1">
+        <mxCell id="wc7XMCJFfwlgIRxlRWi5-65" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Entitlement checked; contact details hidden" vertex="1">
           <mxGeometry height="64" width="140" x="1870" y="2280" as="geometry" />
         </mxCell>
-        <mxCell id="wc7XMCJFfwlgIRxlRWi5-66" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Contact details hidden" vertex="1">
+        <mxCell id="wc7XMCJFfwlgIRxlRWi5-66" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Daily limit checked" vertex="1">
           <mxGeometry height="64" width="140" x="2050" y="2280" as="geometry" />
         </mxCell>
         <mxCell id="wc7XMCJFfwlgIRxlRWi5-67" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Question and earlier messages (held by the browser) sent to the AI provider" vertex="1">
@@ -231,7 +231,7 @@
         <mxCell id="wc7XMCJFfwlgIRxlRWi5-74" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Answer shown" vertex="1">
           <mxGeometry height="50" width="170" x="2540" y="2270" as="geometry" />
         </mxCell>
-        <mxCell id="wc7XMCJFfwlgIRxlRWi5-75" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Fixed out-of-scope refusal shown; question not counted" vertex="1">
+        <mxCell id="wc7XMCJFfwlgIRxlRWi5-75" parent="1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Fixed out-of-scope refusal shown; question still counted" vertex="1">
           <mxGeometry height="60" width="170" x="2540" y="2370" as="geometry" />
         </mxCell>
         <mxCell id="wc7XMCJFfwlgIRxlRWi5-76" edge="1" parent="1" source="wc7XMCJFfwlgIRxlRWi5-68" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#FFFFFF;rounded=0;endArrow=open;endFill=0;endSize=8;" target="wc7XMCJFfwlgIRxlRWi5-74" value="[in scope]">
@@ -263,7 +263,7 @@
         <mxCell id="wc7XMCJFfwlgIRxlRWi5-82" edge="1" parent="1" source="wc7XMCJFfwlgIRxlRWi5-78" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;strokeColor=#000000;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#FFFFFF;rounded=0;endArrow=open;endFill=0;endSize=8;" target="wc7XMCJFfwlgIRxlRWi5-81" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="wc7XMCJFfwlgIRxlRWi5-83" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;" value="Out-of-scope refusals and provider failures give the question back to the Student's daily count; the conversation lives only in the browser tab." vertex="1">
+        <mxCell id="wc7XMCJFfwlgIRxlRWi5-83" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=Arial;" value="Only provider failures give the question back to the Student's daily count; the conversation lives only in the browser tab." vertex="1">
           <mxGeometry height="40" width="1200" x="1690" y="2455" as="geometry" />
         </mxCell>
       <mxCell id="act-merge" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=11;strokeWidth=1;" vertex="1" parent="1"><mxGeometry x="2728" y="2328" width="28" height="28" as="geometry"/></mxCell><mxCell id="act-merge-e" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;endFill=0;endSize=8;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act-merge" target="wc7XMCJFfwlgIRxlRWi5-78"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell></root>

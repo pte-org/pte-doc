@@ -10,7 +10,7 @@
         <mxCell id="WU6O1gOvU2fexjCZWCBX-2" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="2. Reviewing&lt;br&gt;(Quality Gate +&lt;br&gt;Code Review)" vertex="1">
           <mxGeometry height="80" width="160" x="450" y="480" as="geometry" />
         </mxCell>
-        <mxCell id="WU6O1gOvU2fexjCZWCBX-3" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="3. Unit Testing&lt;br&gt;(core logic, ≥ 70% coverage)" vertex="1">
+        <mxCell id="WU6O1gOvU2fexjCZWCBX-3" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="3. Unit Testing&lt;br&gt;(core logic, target ≥ 70% coverage)" vertex="1">
           <mxGeometry height="80" width="160" x="650" y="480" as="geometry" />
         </mxCell>
         <mxCell id="WU6O1gOvU2fexjCZWCBX-4" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="4. Integration Testing&lt;br&gt;(Docker Compose, real&lt;br&gt;PostgreSQL / Redis / RabbitMQ)" vertex="1">
@@ -89,7 +89,7 @@
         <mxCell id="CTOfiW7PqcQ6mn5cRP---6" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=13;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="GitHub Actions&lt;br&gt;lint, tests and build, then SSH deploy&lt;br&gt;(api, web, practice)" vertex="1">
           <mxGeometry height="70" width="170" x="970" y="660" as="geometry" />
         </mxCell>
-        <mxCell id="CTOfiW7PqcQ6mn5cRP---7" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=13;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Oracle Cloud VPS: Docker Compose&lt;br&gt;Nginx + Certbot (TLS)&lt;br&gt;pte-api (Spring Boot / Modulith), tenant, vendor and practice web apps&lt;br&gt;PostgreSQL, Redis, RabbitMQ, Jaeger" vertex="1">
+        <mxCell id="CTOfiW7PqcQ6mn5cRP---7" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=13;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="Oracle Cloud VPS: Docker Compose&lt;br&gt;Nginx + Certbot (TLS)&lt;br&gt;pte-api (Spring Boot / Modulith), tenant, vendor and practice web apps&lt;br&gt;PostgreSQL, Redis, RabbitMQ, Mailpit" vertex="1">
           <mxGeometry height="170" width="380" x="900" y="780" as="geometry" />
         </mxCell>
         <mxCell id="CTOfiW7PqcQ6mn5cRP---8" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=13;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;strokeWidth=1;" value="pte-app: Flutter Windows exam client&lt;br&gt;built and distributed separately; no deploy workflow" vertex="1">
