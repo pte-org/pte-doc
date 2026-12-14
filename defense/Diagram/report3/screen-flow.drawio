@@ -19,13 +19,13 @@
         <mxCell id="NGFbYIB9QT_Y2kDadB-z-85" edge="1" parent="1" source="NGFbYIB9QT_Y2kDadB-z-81" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="NGFbYIB9QT_Y2kDadB-z-84" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="NGFbYIB9QT_Y2kDadB-z-86" edge="1" parent="1" source="NGFbYIB9QT_Y2kDadB-z-81" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="NGFbYIB9QT_Y2kDadB-z-82" value="[must change password]">
+        <mxCell id="NGFbYIB9QT_Y2kDadB-z-86" edge="1" parent="1" source="NGFbYIB9QT_Y2kDadB-z-81" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="NGFbYIB9QT_Y2kDadB-z-82" value="[temporary password]">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="NGFbYIB9QT_Y2kDadB-z-87" edge="1" parent="1" source="NGFbYIB9QT_Y2kDadB-z-81" style="startArrow=open;startFill=0;startSize=8;edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=0.5;exitY=0;entryX=0.5;entryY=1;dashed=1;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="NGFbYIB9QT_Y2kDadB-z-83" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="sf1-pwd-done" edge="1" parent="1" source="NGFbYIB9QT_Y2kDadB-z-82" target="NGFbYIB9QT_Y2kDadB-z-84" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;dashed=1;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="password changed"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="sf1-pwd-done" edge="1" parent="1" source="NGFbYIB9QT_Y2kDadB-z-82" target="NGFbYIB9QT_Y2kDadB-z-84" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="password changed"><mxGeometry relative="1" as="geometry" /></mxCell>
         <mxCell id="NGFbYIB9QT_Y2kDadB-z-88" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;verticalAlign=top;align=left;spacingLeft=8;fontStyle=2;fontSize=12;fillColor=none;strokeColor=#94a3b8;fontColor=#1e293b;fontFamily=Arial;strokeWidth=1;" value="Operations (Platform Admin, Platform Manager)" vertex="1">
           <mxGeometry height="400" width="1500" x="2780" y="2290" as="geometry" />
         </mxCell>
@@ -233,7 +233,13 @@
         <mxCell id="NGFbYIB9QT_Y2kDadB-z-158" edge="1" parent="1" source="NGFbYIB9QT_Y2kDadB-z-84" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="NGFbYIB9QT_Y2kDadB-z-153" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-      </root>
+      <mxCell id="legend-sf1-box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;" vertex="1" parent="1"><mxGeometry x="2300" y="4060" width="420" height="92" as="geometry" /></mxCell>
+<mxCell id="legend-sf1-title" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="2312" y="4066" width="200" height="20" as="geometry" /></mxCell>
+<mxCell id="legend-sf1-solid" value="" style="edgeStyle=none;html=1;strokeColor=#1e293b;strokeWidth=1;endArrow=open;endFill=0;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="2316" y="4102" as="sourcePoint" /><mxPoint x="2386" y="4102" as="targetPoint" /></mxGeometry></mxCell>
+<mxCell id="legend-sf1-solid-text" value="Main flow (a [condition] label marks a required branch)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="2396" y="4092" width="320" height="20" as="geometry" /></mxCell>
+<mxCell id="legend-sf1-dash" value="" style="edgeStyle=none;html=1;strokeColor=#1e293b;strokeWidth=1;endArrow=open;endFill=0;endSize=8;rounded=0;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="2316" y="4130" as="sourcePoint" /><mxPoint x="2386" y="4130" as="targetPoint" /></mxGeometry></mxCell>
+<mxCell id="legend-sf1-dash-text" value="Optional flow (only when the user chooses it)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="2396" y="4120" width="320" height="20" as="geometry" /></mxCell>
+</root>
     </mxGraphModel>
   </diagram>
   <diagram id="yUDPAe3cTRAR5EqYlonl" name="Screens Flow 2 - Organization web (Host, Examiner, Proctor)">
@@ -253,7 +259,7 @@
         <mxCell id="nFyMQCVVkMR3kXo7xhFz-5" edge="1" parent="1" source="nFyMQCVVkMR3kXo7xhFz-2" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="nFyMQCVVkMR3kXo7xhFz-3" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="nFyMQCVVkMR3kXo7xhFz-6" edge="1" parent="1" source="nFyMQCVVkMR3kXo7xhFz-3" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="nFyMQCVVkMR3kXo7xhFz-4" value="[must change password]">
+        <mxCell id="nFyMQCVVkMR3kXo7xhFz-6" edge="1" parent="1" source="nFyMQCVVkMR3kXo7xhFz-3" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="nFyMQCVVkMR3kXo7xhFz-4" value="[temporary password]">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="nFyMQCVVkMR3kXo7xhFz-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fontStyle=1;arcSize=18;fillColor=#e0f4e8;strokeColor=#169a5a;fontColor=#1e293b;fontFamily=Arial;strokeWidth=1;" value="Host dashboard" vertex="1">
@@ -530,8 +536,14 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="sf2-pwd-done" edge="1" parent="1" source="nFyMQCVVkMR3kXo7xhFz-4" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;dashed=1;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="password changed"><mxGeometry relative="1" x="1" as="geometry"><mxPoint x="52" y="0" as="offset" /><mxPoint x="2770" y="2726" as="targetPoint" /></mxGeometry></mxCell>
-      </root>
+        <mxCell id="sf2-pwd-done" edge="1" parent="1" source="nFyMQCVVkMR3kXo7xhFz-4" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="password changed"><mxGeometry relative="1" x="1" as="geometry"><mxPoint x="52" y="0" as="offset" /><mxPoint x="2770" y="2726" as="targetPoint" /></mxGeometry></mxCell>
+      <mxCell id="legend-sf2-box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;" vertex="1" parent="1"><mxGeometry x="2530" y="4100" width="420" height="92" as="geometry" /></mxCell>
+<mxCell id="legend-sf2-title" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="2542" y="4106" width="200" height="20" as="geometry" /></mxCell>
+<mxCell id="legend-sf2-solid" value="" style="edgeStyle=none;html=1;strokeColor=#1e293b;strokeWidth=1;endArrow=open;endFill=0;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="2546" y="4142" as="sourcePoint" /><mxPoint x="2616" y="4142" as="targetPoint" /></mxGeometry></mxCell>
+<mxCell id="legend-sf2-solid-text" value="Main flow (a [condition] label marks a required branch)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="2626" y="4132" width="320" height="20" as="geometry" /></mxCell>
+<mxCell id="legend-sf2-dash" value="" style="edgeStyle=none;html=1;strokeColor=#1e293b;strokeWidth=1;endArrow=open;endFill=0;endSize=8;rounded=0;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="2546" y="4170" as="sourcePoint" /><mxPoint x="2616" y="4170" as="targetPoint" /></mxGeometry></mxCell>
+<mxCell id="legend-sf2-dash-text" value="Optional flow (only when the user chooses it)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="2626" y="4160" width="320" height="20" as="geometry" /></mxCell>
+</root>
     </mxGraphModel>
   </diagram>
   <diagram id="3dd-i454ae0uyluWsAeV" name="Screens Flow 3 - Student channels (Windows exam client and practice web)">
@@ -626,10 +638,10 @@
         <mxCell id="kz_w3t9Am5-Q4v6sFpKj-30" edge="1" parent="1" source="kz_w3t9Am5-Q4v6sFpKj-22" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="f3-home" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kz_w3t9Am5-Q4v6sFpKj-31" edge="1" parent="1" source="kz_w3t9Am5-Q4v6sFpKj-22" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="kz_w3t9Am5-Q4v6sFpKj-23" value="[temporary password]">
+        <mxCell id="kz_w3t9Am5-Q4v6sFpKj-31" edge="1" parent="1" source="kz_w3t9Am5-Q4v6sFpKj-22" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="kz_w3t9Am5-Q4v6sFpKj-23" value="[temporary password]">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kz_w3t9Am5-Q4v6sFpKj-32" edge="1" parent="1" source="kz_w3t9Am5-Q4v6sFpKj-23" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.75;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="f3-home" value="password changed">
+        <mxCell id="kz_w3t9Am5-Q4v6sFpKj-32" edge="1" parent="1" source="kz_w3t9Am5-Q4v6sFpKj-23" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=1;exitY=0.5;entryX=0;entryY=0.75;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="f3-home" value="password changed">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="2155" y="2820" />
@@ -680,7 +692,13 @@
             </Array>
           </mxGeometry>
         </mxCell>
-      </root>
+      <mxCell id="legend-sf3-box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;" vertex="1" parent="1"><mxGeometry x="1890" y="3030" width="420" height="92" as="geometry" /></mxCell>
+<mxCell id="legend-sf3-title" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1902" y="3036" width="200" height="20" as="geometry" /></mxCell>
+<mxCell id="legend-sf3-solid" value="" style="edgeStyle=none;html=1;strokeColor=#1e293b;strokeWidth=1;endArrow=open;endFill=0;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1906" y="3072" as="sourcePoint" /><mxPoint x="1976" y="3072" as="targetPoint" /></mxGeometry></mxCell>
+<mxCell id="legend-sf3-solid-text" value="Main flow (a [condition] label marks a required branch)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1986" y="3062" width="320" height="20" as="geometry" /></mxCell>
+<mxCell id="legend-sf3-dash" value="" style="edgeStyle=none;html=1;strokeColor=#1e293b;strokeWidth=1;endArrow=open;endFill=0;endSize=8;rounded=0;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1906" y="3100" as="sourcePoint" /><mxPoint x="1976" y="3100" as="targetPoint" /></mxGeometry></mxCell>
+<mxCell id="legend-sf3-dash-text" value="Optional flow (only when the user chooses it)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1986" y="3090" width="320" height="20" as="geometry" /></mxCell>
+</root>
     </mxGraphModel>
   </diagram>
 </mxfile>
