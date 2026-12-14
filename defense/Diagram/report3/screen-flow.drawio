@@ -641,7 +641,7 @@
         <mxCell id="kz_w3t9Am5-Q4v6sFpKj-31" edge="1" parent="1" source="kz_w3t9Am5-Q4v6sFpKj-22" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="kz_w3t9Am5-Q4v6sFpKj-23" value="[temporary password]">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kz_w3t9Am5-Q4v6sFpKj-32" edge="1" parent="1" source="kz_w3t9Am5-Q4v6sFpKj-23" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=1;exitY=0.5;entryX=0;entryY=0.75;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="f3-home" value="password changed">
+        <mxCell id="kz_w3t9Am5-Q4v6sFpKj-32" edge="1" parent="1" source="kz_w3t9Am5-Q4v6sFpKj-23" style="dashed=1;edgeStyle=orthogonalEdgeStyle;html=1;fontSize=10;exitX=1;exitY=0.5;entryX=0;entryY=0.75;strokeColor=#1e293b;fontColor=#000000;strokeWidth=1;fontFamily=Arial;labelBackgroundColor=#ffffff;rounded=0;endArrow=open;endFill=0;endSize=8;" target="f3-home" value="password changed">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="2155" y="2820" />
@@ -692,12 +692,12 @@
             </Array>
           </mxGeometry>
         </mxCell>
-      <mxCell id="legend-sf3-box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;" vertex="1" parent="1"><mxGeometry x="1890" y="3030" width="420" height="92" as="geometry" /></mxCell>
-<mxCell id="legend-sf3-title" value="&lt;b&gt;Legend&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1902" y="3036" width="200" height="20" as="geometry" /></mxCell>
-<mxCell id="legend-sf3-solid" value="" style="edgeStyle=none;html=1;strokeColor=#1e293b;strokeWidth=1;endArrow=open;endFill=0;endSize=8;rounded=0;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1906" y="3072" as="sourcePoint" /><mxPoint x="1976" y="3072" as="targetPoint" /></mxGeometry></mxCell>
-<mxCell id="legend-sf3-solid-text" value="Main flow (a [condition] label marks a required branch)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1986" y="3062" width="320" height="20" as="geometry" /></mxCell>
-<mxCell id="legend-sf3-dash" value="" style="edgeStyle=none;html=1;strokeColor=#1e293b;strokeWidth=1;endArrow=open;endFill=0;endSize=8;rounded=0;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="1906" y="3100" as="sourcePoint" /><mxPoint x="1976" y="3100" as="targetPoint" /></mxGeometry></mxCell>
-<mxCell id="legend-sf3-dash-text" value="Optional flow (only when the user chooses it)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1986" y="3090" width="320" height="20" as="geometry" /></mxCell>
+      
+
+
+
+
+
 </root>
     </mxGraphModel>
   </diagram>
