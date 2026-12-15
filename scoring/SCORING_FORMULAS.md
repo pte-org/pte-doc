@@ -2,7 +2,7 @@
 
 Tài liệu tóm tắt các công thức đang chạy trong `pte-api` (module `com.pte.scoring` và `com.pte.reporting`). Cơ chế và lý do thiết kế xem `AI_LOGIC.md`; chi tiết quy đổi Azure xem `reports/261110-pte-scoring-and-azure-band-mapping-report.md`.
 
-Cập nhật 2026-11-20: mục 1.2–1.4 viết lại theo `RubricScorer` (chấm theo tiêu chí, thay cho các công thức trung bình Azure/Gemini cũ).
+Cập nhật 2026-12-15: mục 1.2 viết lại theo công thức điểm câu chỉnh được cho từng dạng bài, bỏ trọng số tiêu chí.
 
 Điểm đi qua ba tầng:
 
@@ -37,14 +37,41 @@ Câu trả lời ──► Điểm từng tiêu chí ──► Điểm câu 0–
 
 ### 1.2 Câu chấm theo tiêu chí (`RubricScorer`, 10 dạng)
 
+Công thức mặc định:
+
 ```
-Điểm câu = làm tròn nửa lên( Σ(trọng số × đạt được / tối đa) ÷ Σ trọng số × 100 )
+Điểm câu = làm tròn( Σ điểm đạt ÷ Σ điểm tối đa × 100 )
 ```
 
-- Trọng số mặc định bằng điểm tối đa của tiêu chí, nên công thức rút gọn thành **Σ đạt được ÷ Σ tối đa × 100**.
-- **Cổng điểm 0 (gate):** tiêu chí có gate bằng 0 thì cả câu được 0 (Score Guide tr. 8).
-- Điểm tiêu chí phải là số nguyên trong thang; ngoài thang thì báo lỗi, không tự kẹp.
-- Thang và gate theo PTE Academic Test Taker Score Guide (bản 2026, tr. 15–44).
+Thứ tự khi chấm:
+
+1. Kiểm tra từng điểm tiêu chí: phải có, là số nguyên trong thang; ngoài thang thì báo lỗi, không tự kẹp.
+2. **Cổng điểm 0 (gate):** tiêu chí có gate bằng 0 thì cả câu được 0, không tính công thức (Score Guide tr. 8).
+3. Tính công thức của dạng bài; dạng không có công thức riêng dùng công thức mặc định.
+4. Làm tròn về số nguyên theo kiểu làm tròn của dạng bài, rồi giữ trong khoảng 0–100.
+
+Không còn trọng số tiêu chí: tiêu chí có điểm tối đa càng cao thì càng nặng trong công thức mặc định.
+
+Thang và gate theo PTE Academic Test Taker Score Guide (bản 2026, tr. 15–44).
+
+#### Công thức riêng cho từng dạng bài
+
+Công thức điểm câu nằm trong **phiên bản rubric** (cùng với thang và gate), nên đổi công thức đi qua quy trình soạn → duyệt → kích hoạt như mọi thay đổi rubric khác.
+
+- Khối dùng được: `[tiêu chí: đạt]`, `[tiêu chí: tối đa]`, `+ − × ÷`, `( )`, số. Không có Σ. Cổng và làm tròn nằm ngoài công thức.
+- Kiểu làm tròn: làm tròn gần nhất (HALF_UP, mặc định), làm tròn chẵn (HALF_EVEN), làm tròn xuống (FLOOR), làm tròn lên (CEILING).
+- Công thức riêng được thử trên các tổ hợp điểm của dạng bài trước khi lưu. Bị chặn lưu khi:
+
+| Mã lỗi | Khi nào |
+|---|---|
+| `ITEM_FORMULA_INVALID` | Sai cấu trúc (thiếu số hạng, thiếu toán tử, ngoặc rỗng, biến không thuộc dạng bài…) |
+| `ITEM_FORMULA_DIVIDE_BY_ZERO` | Có tổ hợp điểm làm công thức chia cho 0 |
+| `ITEM_FORMULA_OUT_OF_RANGE` | Có tổ hợp điểm cho kết quả ngoài 0–100 |
+| `ITEM_FORMULA_NOT_ALLOWED` | Đặt công thức cho dạng bài không chấm theo tiêu chí |
+
+- Không thể thử mọi tổ hợp (ví dụ Read Aloud theo độ dài đoạn văn), nên lúc chấm không bao giờ lỗi vì công thức: kết quả > 100 giữ ở 100, < 0 giữ ở 0, chia cho 0 thì dùng công thức mặc định.
+- Dấu vết chấm (`ScoreTrace`) lưu công thức và kiểu làm tròn đã dùng, nên điểm đã chấm vẫn giải thích được sau khi đổi phiên bản.
+- Trang công khai "Về PTE" đọc công thức của phiên bản **đang hiệu lực** qua `GET /api/v1/scoring-rubrics/active/item-rules` và tính điểm thử qua `POST /api/v1/scoring-rubrics/active/item-scores`.
 
 | Dạng | Tiêu chí (tối đa · nguồn) | Σ tối đa | Gate |
 |---|---|---|---|
@@ -56,7 +83,7 @@ Câu trả lời ──► Điểm từng tiêu chí ──► Điểm câu 0–
 | Summarize Spoken Text | Content 4, Form 2 (máy), Grammar 2, Vocabulary 2, Spelling 2 | 12 | Content, Form |
 | Write Essay | Content 6, Form 2 (máy), Development/Structure/Coherence 6, Grammar 2, General Linguistic Range 6, Vocabulary Range 2, Spelling 2 | 26 | Content, Form |
 
-Tiêu chí không ghi nguồn là do LLM chấm. Giám khảo có thể ghi đè điểm tiêu chí.
+Bảng trên là cấu hình mặc định; phiên bản rubric đang hiệu lực có thể đổi thang và bật/tắt gate. Tiêu chí không ghi nguồn là do LLM chấm. Giám khảo có thể ghi đè điểm tiêu chí.
 
 **Content do máy tính:**
 - Read Aloud: N = số từ của đoạn văn; mỗi từ thay, bỏ sót hoặc chèn thêm là 1 lỗi; Content = `max(0, N − số lỗi)`.
@@ -73,6 +100,16 @@ Tiêu chí không ghi nguồn là do LLM chấm. Giám khảo có thể ghi đè
 
 Form cũng bằng 0 khi bài viết toàn chữ in hoa, không có dấu câu, hoặc chỉ gồm gạch đầu dòng.
 
+#### Phiên bản rubric dùng để chấm
+
+Thang tiêu chí, cổng, mô tả mức và công thức điểm câu lấy từ một phiên bản rubric. Phiên bản nào được dùng (`RubricResolver.examPin`):
+
+1. **Kỳ thi**: phiên bản đang hiệu lực lúc sinh đề, ghim vào `exam_sessions.rubric_version_public_id` (`ExamPublishService.generate`, hoặc `SessionCreationService.create` với đường tạo cũ). Không có bản đang hiệu lực thì không sinh đề được (`EXAM_RUBRIC_NOT_ACTIVE`).
+2. **Template**: kỳ thi sinh đề trước khi có ghim theo kỳ thi thì dùng `exam_definitions.rubric_version_public_id` của template. Template tạo mới không còn ghim.
+3. **Bản đang hiệu lực** lúc chấm: khi cả hai đều trống, và với luyện tập.
+
+Kích hoạt phiên bản mới không đổi kỳ thi đã sinh đề. AI, giám khảo và báo cáo cùng đọc theo thứ tự trên. Công thức điểm kỹ năng (mục 2) không ghim: dùng bản đang hiệu lực lúc tính, báo cáo đã phát hành giữ bản đã lưu.
+
 ### 1.3 Quy đổi Azure sang mức Pearson 0–5 (bảng phiên bản 1)
 
 - **Pronunciation** dùng `AccuracyScore`.
@@ -86,6 +123,8 @@ Form cũng bằng 0 khi bài viết toàn chữ in hoa, không có dấu câu, h
 Bảng do nhóm tự đặt, **chưa hiệu chỉnh với điểm người chấm** (`calibrated = false`).
 
 ### 1.4 Ví dụ
+
+Theo công thức mặc định và làm tròn gần nhất:
 
 - Describe Image: Content 4, Pronunciation 3, Oral Fluency 2 → (4 + 3 + 2) / 16 = 56,25% → **56**. Content = 0 thì cả câu **0**.
 - Read Aloud đoạn 50 từ, 5 lỗi, Pronunciation 3, Oral Fluency 2 → (45 + 3 + 2) / 60 = 83,3% → **83**.
@@ -146,7 +185,9 @@ Writing có Summarize Written Text (w = 1, avgRaw = 60) và Write Essay (w = 2, 
 | Nội dung | File |
 |---|---|
 | Câu có đáp án sẵn | `scoring/internal/service/objective/*Scorer.java`, `ObjectiveScoringService.java` |
-| Điểm câu theo tiêu chí | `scoring/rubric/RubricScorer.java` |
+| Điểm câu theo tiêu chí | `scoring/rubric/RubricScorer.java`, `ItemFormula.java` |
+| Kiểm tra công thức khi lưu | `scoring/internal/rubric/formula/**` |
+| API công khai cho trang "Về PTE" | `scoring/internal/rubric/published/**` |
 | Thang, gate, Form | `scoring/internal/rubric/catalog/**` |
 | Quy đổi Azure | `scoring/internal/rubric/speech/SpeechBands.java`, `AzureBandMapping.java`, `catalog/AzureBandMappingCatalog.java` |
 | Content đo bằng máy | `scoring/internal/rubric/speech/ReadAloudContent.java`, `RepeatSentenceContent` |
