@@ -4412,7 +4412,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="p-fe8" name="FE-08 Grading Rubric | Figure 3.8.1.2 - Sequence diagram: Grading Rubric - Create and Submit a Rubric">
+  <diagram id="p-fe8" name="FE-08 Grading Rubric | Figure 3.8.1.2a - Sequence diagram: Grading Rubric - Create and Submit a Rubric">
     <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -4768,12 +4768,12 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="FE-08 Grading Rubric | Figure 3.8.1.2 - Sequence diagram: Grading Rubric - Review and Activate a Rubric Version" id="NVO8okLbEYvP7ig-IZUH">
+  <diagram name="FE-08 Grading Rubric | Figure 3.8.1.2b - Sequence diagram: Grading Rubric - Review and Activate a Rubric Version" id="NVO8okLbEYvP7ig-IZUH">
     <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="d4vBzoC0KxyyT8T5LvkK-0" />
         <mxCell id="d4vBzoC0KxyyT8T5LvkK-1" parent="d4vBzoC0KxyyT8T5LvkK-0" />
-        <mxCell id="v8nlbEDN5SOrBYkbU6ds-0" parent="1" style="shape=umlFrame;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=13;fontStyle=1;width=305;height=26;fillColor=none;swimlaneFillColor=none;align=left;spacingLeft=6;" value="sd Review and Activate a Rubric Version" vertex="1">
+        <mxCell id="v8nlbEDN5SOrBYkbU6ds-0" parent="d4vBzoC0KxyyT8T5LvkK-1" style="shape=umlFrame;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=13;fontStyle=1;width=305;height=26;fillColor=none;swimlaneFillColor=none;align=left;spacingLeft=6;" value="sd Review and Activate a Rubric Version" vertex="1">
           <mxGeometry height="1110" width="1448" x="1880" y="850" as="geometry" />
         </mxCell>
         <mxCell id="v8nlbEDN5SOrBYkbU6ds-1" parent="d4vBzoC0KxyyT8T5LvkK-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontFamily=Arial;html=1;fontSize=11;" value="Academic Manager / Platform Admin" vertex="1">
@@ -9048,7 +9048,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="p-fe10" name="FE-18 Dashboards | Figure 3.18.1.2 - Sequence diagram: Host Dashboard">
+  <diagram id="p-fe10" name="FE-18 Dashboards | Figure 3.18.1.2a - Sequence diagram: Host Dashboard">
     <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
@@ -9449,12 +9449,12 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="FE-18 Dashboards | Figure 3.18.1.2 - Sequence diagram: Admin Dashboards" id="LxdjylTpX9dIkqCDGijI">
+  <diagram name="FE-18 Dashboards | Figure 3.18.1.2b - Sequence diagram: Admin Dashboards" id="LxdjylTpX9dIkqCDGijI">
     <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="1smCs4KNPYh9b5H2Hhoz-0" />
         <mxCell id="1smCs4KNPYh9b5H2Hhoz-1" parent="1smCs4KNPYh9b5H2Hhoz-0" />
-        <mxCell id="tN0GDviOfvAq-aISfMGP-0" parent="1" style="shape=umlFrame;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=13;fontStyle=1;width=240;height=26;fillColor=none;swimlaneFillColor=none;align=left;spacingLeft=6;" value="sd Dashboards (Platform Admin)" vertex="1">
+        <mxCell id="tN0GDviOfvAq-aISfMGP-0" parent="1smCs4KNPYh9b5H2Hhoz-1" style="shape=umlFrame;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=13;fontStyle=1;width=240;height=26;fillColor=none;swimlaneFillColor=none;align=left;spacingLeft=6;" value="sd Dashboards (Platform Admin)" vertex="1">
           <mxGeometry height="2650" width="2740" x="250" y="280" as="geometry" />
         </mxCell>
         <mxCell id="tN0GDviOfvAq-aISfMGP-1" parent="1smCs4KNPYh9b5H2Hhoz-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontFamily=Arial;html=1;fontSize=11;" value="Platform Admin / Manager" vertex="1">
@@ -12343,7 +12343,7 @@
       <root>
         <mxCell id="AA8_iq1u_6dg2CoxMFCB-0" />
         <mxCell id="AA8_iq1u_6dg2CoxMFCB-1" parent="AA8_iq1u_6dg2CoxMFCB-0" />
-        <mxCell id="mnO0h-VIUc8D8IvtTSHQ-0" parent="1" style="shape=umlFrame;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=13;fontStyle=1;width=240;height=26;fillColor=none;swimlaneFillColor=none;align=left;spacingLeft=6;" value="sd View the Platform Audit Log" vertex="1">
+        <mxCell id="mnO0h-VIUc8D8IvtTSHQ-0" parent="AA8_iq1u_6dg2CoxMFCB-1" style="shape=umlFrame;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=13;fontStyle=1;width=240;height=26;fillColor=none;swimlaneFillColor=none;align=left;spacingLeft=6;" value="sd View the Platform Audit Log" vertex="1">
           <mxGeometry height="830" width="1000" x="1100" y="300" as="geometry" />
         </mxCell>
         <mxCell id="mnO0h-VIUc8D8IvtTSHQ-1" parent="AA8_iq1u_6dg2CoxMFCB-1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontFamily=Arial;html=1;fontSize=11;" value="Platform Admin / Manager" vertex="1">
@@ -12563,7 +12563,7 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="p-fe14" name="FE-23 AI Question Generation | Figure 3.23.1.2 - Sequence diagram: AI Question Generation - Submit an AI Question Generation Job">
+  <diagram id="p-fe14" name="FE-23 AI Question Generation | Figure 3.23.1.2a - Sequence diagram: AI Question Generation - Submit an AI Question Generation Job">
     <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
