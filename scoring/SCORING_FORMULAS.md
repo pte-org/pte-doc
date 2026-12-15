@@ -100,6 +100,16 @@ Bảng trên là cấu hình mặc định; phiên bản rubric đang hiệu l�
 
 Form cũng bằng 0 khi bài viết toàn chữ in hoa, không có dấu câu, hoặc chỉ gồm gạch đầu dòng.
 
+#### Phiên bản rubric dùng để chấm
+
+Thang tiêu chí, cổng, mô tả mức và công thức điểm câu lấy từ một phiên bản rubric. Phiên bản nào được dùng (`RubricResolver.examPin`):
+
+1. **Kỳ thi**: phiên bản đang hiệu lực lúc sinh đề, ghim vào `exam_sessions.rubric_version_public_id` (`ExamPublishService.generate`, hoặc `SessionCreationService.create` với đường tạo cũ). Không có bản đang hiệu lực thì không sinh đề được (`EXAM_RUBRIC_NOT_ACTIVE`).
+2. **Template**: kỳ thi sinh đề trước khi có ghim theo kỳ thi thì dùng `exam_definitions.rubric_version_public_id` của template. Template tạo mới không còn ghim.
+3. **Bản đang hiệu lực** lúc chấm: khi cả hai đều trống, và với luyện tập.
+
+Kích hoạt phiên bản mới không đổi kỳ thi đã sinh đề. AI, giám khảo và báo cáo cùng đọc theo thứ tự trên. Công thức điểm kỹ năng (mục 2) không ghim: dùng bản đang hiệu lực lúc tính, báo cáo đã phát hành giữ bản đã lưu.
+
 ### 1.3 Quy đổi Azure sang mức Pearson 0–5 (bảng phiên bản 1)
 
 - **Pronunciation** dùng `AccuracyScore`.
