@@ -32,8 +32,8 @@ Build lại `app`, `web-vendor`, `web-tenant`, `web-practice`.
 3. Nhân đôi Phát âm, chạy thử ra số mong đợi.
 4. Thử công thức chia cho 0 và công thức ra 150: không lưu được, có ví dụ.
 5. Đổi làm tròn, xem số ở mô phỏng.
-6. Kích hoạt; giám khảo chấm một câu theo đề mới, điểm khớp mô phỏng.
-7. Đề tạo trước khi kích hoạt vẫn chấm theo cách cũ.
+6. Kích hoạt; host tạo kỳ thi và **sinh đề sau khi kích hoạt** (template nào cũng được, nhờ phase 5), giám khảo chấm một câu: điểm khớp mô phỏng.
+7. Kỳ thi **sinh đề trước khi kích hoạt** vẫn chấm theo cách cũ. Kỳ thi sinh đề trước khi có phase 5 (như session 5) vẫn theo ghim của template.
 8. Trang Về PTE cho cùng điểm với mô phỏng.
 
 ## Hoàn thành khi

@@ -1,6 +1,6 @@
 # Plan: Công thức điểm câu do admin ghép khối, theo từng dạng bài
 
-Status: 🚧 Đã code xong phase 0–4; chờ nghiệm thu trên trình duyệt
+Status: 🚧 Đã code xong phase 0–4; chờ nghiệm thu trên trình duyệt. Phase 5 (ghim rubric theo kỳ thi) đã nghiệm thu
 Date: 2026-12-13
 Mode: Hard
 Test: default
@@ -47,6 +47,7 @@ Mọi đường chấm (Azure, Gemini, giám khảo, mô phỏng, chấm lại) 
 | 2 | [Công thức trong rubric (backend)](phase-02-item-formula-backend.md) | Lưu, kiểm tra, chấm, so sánh phiên bản, API | 0, 1 | [x] |
 | 3 | [Trình soạn công thức (vendor-web)](phase-03-web-formula-editor.md) | Tab kéo thả, làm tròn, chạy thử | 2 | [x] |
 | 4 | [Màn hiển thị, trang Về PTE, nghiệm thu](phase-04-displays-about-pte-verification.md) | Bỏ công thức viết sẵn, tài liệu | 2, 3 | [ ] |
+| 5 | [Ghim rubric theo kỳ thi](phase-05-pin-rubric-per-exam-session.md) | Rubric ghim lúc sinh đề của kỳ thi thay vì theo template | 2 | [x] đã nghiệm thu |
 
 Phase 0 chạy độc lập được và có thể commit riêng.
 
@@ -102,3 +103,10 @@ Tự phản biện, chưa có review độc lập (phiên này không có agent 
 - `app`, `web-vendor`, `web-tenant` phải build lại cùng nhau.
 - Việc tiếp theo: người dùng nghiệm thu 8 bước; đạt thì đánh dấu phase 4.
 
+### 2026-12-15 (tiếp)
+
+- Nghiệm thu phát hiện: rubric ghim theo **template**, không theo kỳ thi. Kỳ thi tạo sau khi kích hoạt v3 nhưng dùng template ngày 09/12 (ghim v1) nên điểm câu vẫn theo công thức mặc định (5/42 → 12). Không phải lỗi code; đúng thiết kế FR-02 hiện có. Công thức điểm kỹ năng thì dùng bản đang hiệu lực lúc tính, không ghim.
+- Người dùng muốn ghim theo kỳ thi: viết phase 5, chưa code. Đã chốt D1 (ghim lúc sinh đề), D3 (template thôi ghi ghim), D4 (không hiển thị); D2 cách (a): kỳ thi cũ giữ ghim của template, không viết lại dữ liệu. Chờ lệnh code.
+- Phase 5 đã code: migration V87 (dev đã có V84–V86, nên merge dev trước khi build), toàn bộ backend 6314 test đạt.
+- Phase 5 đã nghiệm thu sau khi merge dev: kỳ thi 6 ghim v3, điểm câu 100; kỳ thi 5 vẫn v1.
+- Cho tới khi làm phase 5, bước 6, 7 của phase 4 phải dùng **template tạo sau khi kích hoạt** (hoặc đổi ghim của template trong DB local sau khi người dùng đồng ý).
