@@ -508,6 +508,79 @@ Hai trọng số bằng nhau nên mỗi bên có xác suất 50%. Ví dụ `u = 
 
 Các con số trong ví dụ này là tính tay, chưa chạy riêng cho ví dụ. Thứ tự duyệt (5, 3) trước (6, 2) suy từ vòng lặp `for (count = min; count <= max; ...)` ở `PartCombos` dòng 53, chưa chạy thử.
 
+##### Ví dụ tính từng bước, ghi rõ mỗi số từ đâu ra
+
+Dùng lại đề bài ở trên: Dropdown 5–6 câu, Re-order 2–3 câu, cùng 120 giây mỗi câu, khung **900 đến 1000 giây**. Gọi `a` là số câu Dropdown, `b` là số câu Re-order.
+
+**Bước 1. Liệt kê mọi cách chọn `(a, b)`.**
+
+- `a` có 2 giá trị (5 hoặc 6), `b` có 2 giá trị (2 hoặc 3), nên có 2 × 2 = **4** cách.
+- Mỗi cách tốn `(a + b) × 120` giây vì mọi câu đều 120 giây:
+
+| (a, b) | Phép tính               | Tổng giây |
+| ------ | ----------------------- | --------- |
+| (5, 2) | (5 + 2) × 120 = 7 × 120 | 840       |
+| (5, 3) | (5 + 3) × 120 = 8 × 120 | 960       |
+| (6, 2) | (6 + 2) × 120 = 8 × 120 | 960       |
+| (6, 3) | (6 + 3) × 120 = 9 × 120 | 1080      |
+
+**Bước 2. Loại các cách nằm ngoài khung 900–1000.**
+
+- 840 < 900 nên loại (5, 2).
+- 1080 > 1000 nên loại (6, 3).
+- Còn **(5, 3)** và **(6, 2)**, cùng tổng 960.
+
+**Bước 3. Vì sao không để mỗi dạng tự tung đồng xu (cách A).**
+
+- Dropdown chọn 5 hoặc 6, xác suất mỗi giá trị là 1/2. Re-order chọn 2 hoặc 3, xác suất mỗi giá trị là 1/2.
+- Hai lần chọn độc lập nên mỗi cách trong 4 cách có xác suất 1/2 × 1/2 = **1/4 = 25%**.
+- Hai cách nằm ngoài khung là (5, 2) và (6, 3), tổng xác suất 25% + 25% = **50%**. Cứ hai đề thì một đề lệch khung. Cách B chỉ bốc trong hai cách đã lọt khung nên không có chuyện này.
+
+**Bước 4. Chấm trọng số cho (5, 3) và (6, 2).** Công thức: `trọng số = exp(−2 × d²) / (số tổ hợp cùng tổng)`.
+
+1. Giữa khung = (900 + 1000) / 2 = **950**.
+2. Nửa rộng = (1000 − 900) / 2 = **50**.
+3. Độ lệch `d = (tổng − giữa khung) / nửa rộng = (960 − 950) / 50 = 10 / 50 = 0,2`.
+4. `d² = 0,2 × 0,2 = 0,04`.
+5. `2 × d² = 2 × 0,04 = 0,08`.
+6. `exp(−0,08)`: dùng khai triển `exp(x) ≈ 1 + x + x²/2 + x³/6` với `x = −0,08`: 1 − 0,08 + 0,0032 − 0,0000853 ≈ **0,9231**.
+7. Số tổ hợp cùng tổng 960 là **2** (cả (5, 3) và (6, 2)).
+8. Trọng số mỗi tổ hợp = 0,9231 / 2 = **0,4616**.
+9. Tổng trọng số `W` = 0,4616 + 0,4616 = **0,9231**.
+
+**Bước 5. Lấy số `u` từ seed.** `u` là số đầu tiên của `Seeds.random(seed).nextDouble()` (xem Bước 1 của tài liệu để biết hàm này chạy thế nào). Hai ví dụ, số `u` lấy từ lần chạy thật công thức `Seeds.random` (seed = 1 và seed = 2 chỉ để minh hoạ, seed thật là số 64-bit rất lớn):
+
+| Seed | `u` (số đầu tiên) |
+| ---- | ----------------- |
+| 1    | 0,924502          |
+| 2    | 0,373781          |
+
+**Bước 6. Đổi `u` thành `target`.** `target = u × W`.
+
+- Seed 1: 0,924502 × 0,9231 = 0,83079 + 0,018462 + 0,004156 ≈ **0,8534**. (Tính 0,9231 × 0,9 = 0,83079; 0,9231 × 0,02 = 0,018462; 0,9231 × 0,004502 ≈ 0,004156.)
+- Seed 2: 0,373781 × 0,9231 = 0,27693 + 0,064617 + 0,003490 ≈ **0,3450**. (Tính 0,9231 × 0,3 = 0,27693; 0,9231 × 0,07 = 0,064617; 0,9231 × 0,003781 ≈ 0,00349.)
+
+**Bước 7. Cộng dồn theo thứ tự (5, 3) rồi (6, 2) và dừng ở cộng dồn đầu tiên ≥ target.**
+
+| Thứ tự | Tổ hợp | Trọng số | Cộng dồn                 |
+| ------ | ------ | -------- | ------------------------ |
+| 1      | (5, 3) | 0,4616   | 0,4616                   |
+| 2      | (6, 2) | 0,4616   | 0,4616 + 0,4616 = 0,9231 |
+
+- **Seed 1**, `target = 0,8534`. Tổ hợp 1: 0,4616 ≥ 0,8534? **Không**, đi tiếp. Tổ hợp 2: 0,9231 ≥ 0,8534? **Có**, dừng, chọn **(6, 2)**.
+- **Seed 2**, `target = 0,3450`. Tổ hợp 1: 0,4616 ≥ 0,3450? **Có**, dừng, chọn **(5, 3)**.
+
+**Bước 8. Đọc kết quả và kiểm tra lại.**
+
+| Seed | Chọn   | Dropdown | Re-order | Tổng giây kiểm lại  | Trong khung 900–1000? |
+| ---- | ------ | -------- | -------- | ------------------- | --------------------- |
+| 1    | (6, 2) | 6 câu    | 2 câu    | (6 + 2) × 120 = 960 | Có                    |
+| 2    | (5, 3) | 5 câu    | 3 câu    | (5 + 3) × 120 = 960 | Có                    |
+
+Đây chính là "Kết quả của bước 4": Dropdown mỗi đề có **một số cố định** thay vì khoảng 5–6, Re-order cũng vậy. Chạy lại cùng seed thì `u`, `target` và kết quả không đổi.
+
+_Ghi chú kiểm chứng:_ các phép tính ở Bước 1 đến 8 là tính tay, chưa chạy riêng cho ví dụ này. Hai giá trị `u` (0,924502 và 0,373781) lấy từ lần chạy thật bản sao công thức `Seeds.random`, không phải từ chính lớp `Seeds` của dự án. Thứ tự duyệt (5, 3) trước (6, 2) suy từ vòng lặp `PartCombos`, chưa chạy thử. Ví dụ chỉ có một phần; trong code thật trọng số của cả ba phần được nhân lại.
+
 ##### Ví dụ với số thật: phần Reading của template chuẩn
 
 Khung Reading **1380 đến 1800 giây** (giữa khung 1590, nửa rộng 210). Năm dạng câu Reading (đã tra trong DB: cả năm dạng đều thuộc section READING, số câu và giây khớp migration V24; Reading không có audio nên `stimulusSeconds` coi bằng 0):
@@ -693,6 +766,182 @@ Cuối cùng chỉ tiêu về (0, 0, 0): 2 câu B1, 4 câu B2, 1 câu C1.
 #### Kết quả của bước 7 (kết quả cuối của cả quy trình)
 
 **Một đề đã đóng băng** gắn với session, gồm danh sách câu có `orderIndex`, seed, phiên bản thuật toán, tham chiếu template (`publicId:version`) và báo cáo cách chọn. Session ở trạng thái READY. Gọi tạo đề lần nữa trên session này chỉ trả lại đề này (Bước 0).
+
+### Ví dụ trọn vẹn: random ra một đề, từ Bước 0 đến Bước 7
+
+Template, kho câu hỏi và khung thời gian dưới đây là **số giả định, rút gọn** để tính tay được từng bước. Seed = 1 chỉ để minh hoạ (seed thật là số 64-bit rất lớn). Mọi phép tính ghi rõ số từ đâu ra.
+
+**Giả định chung:**
+
+| Mục                       | Giá trị giả định                                                                                                   |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Template                  | `templatePolicy` = STANDARD_PTE (nên có Personal Introduction), đủ 4 kỹ năng, có khung thời gian                   |
+| Kho câu đã duyệt          | Personal Introduction 2 câu, Read Aloud 6, Summarize Written Text 4, Dropdown 5, Re-order 3, MC Listening Single 5 |
+| Tỉ lệ CEFR                | Không có (đi nhánh 6.2). Nhánh CEFR (6.3) có ví dụ riêng ở trên                                                    |
+| Ưu tiên câu chưa dùng     | Tắt                                                                                                                |
+| Trần tổng thời gian cả đề | 1000 giây                                                                                                          |
+
+Các dòng của template (đây là dữ liệu của Bước 2):
+
+| Dạng câu                    | Kỹ năng   | Số câu min–max | Giây/câu |
+| --------------------------- | --------- | -------------- | -------- |
+| READ_ALOUD                  | Speaking  | 2–3            | 100      |
+| SUMMARIZE_WRITTEN_TEXT      | Writing   | 1–1            | 150      |
+| FILL_IN_THE_BLANKS_DROPDOWN | Reading   | 2–3            | 100      |
+| RE_ORDER_PARAGRAPHS         | Reading   | 1–1            | 100      |
+| MC_LISTENING_SINGLE         | Listening | 1–1            | 100      |
+
+Khung thời gian: Speaking & Writing **350–470** giây, Reading **290–410** giây, Listening **80–120** giây.
+
+#### Bước 0. Cổng kiểm tra
+
+Giả sử host bấm "Tạo đề" với `idempotencyKey` không rỗng, session đang DRAFT, preflight không có issue, rubric đang active. Cả sáu cổng đạt nên đi tiếp. Chưa có dữ liệu đề nào.
+
+#### Bước 1. Bốc seed
+
+`secureRandom.nextLong()` cho một số `long`. Giả sử ra **seed = 1**. Seed này được truyền xuống mọi bước sau.
+
+Khi một bước cần số ngẫu nhiên, nó gọi `Seeds.random(seed)`. Với seed = 1 (chạy thật công thức):
+
+| Dòng code                      | Giá trị `z`          |
+| ------------------------------ | -------------------- |
+| `z = seed + GOLDEN_GAMMA`      | -7046029254386353130 |
+| `z = (z ^ (z >>> 30)) * MIX_1` | -5948977606990341989 |
+| `z = (z ^ (z >>> 27)) * MIX_2` | -7995527689642047718 |
+| `start = z ^ (z >>> 31)`       | -7995527694508729151 |
+
+`new Random(start)` rồi `nextDouble()` lần đầu cho **u = 0,924502**. Số này sẽ dùng ở Bước 4.
+
+#### Bước 2. Đọc template
+
+Lấy template ACTIVE ở bảng trên. Session không chọn kỹ năng nên `selectedSections` là cả 4 kỹ năng. Session không có CEFR, template cũng không, nên không có tỉ lệ CEFR.
+
+#### Bước 3. Dựng danh sách yêu cầu
+
+Duyệt kỹ năng theo thứ tự Speaking, Writing, Reading, Listening. Vì template không phải CUSTOM nên **Personal Introduction (1–1) đứng đầu Speaking**:
+
+| Vị trí | Dạng câu                    | min–max |
+| ------ | --------------------------- | ------- |
+| 1      | PERSONAL_INTRODUCTION       | 1–1     |
+| 2      | READ_ALOUD                  | 2–3     |
+| 3      | SUMMARIZE_WRITTEN_TEXT      | 1–1     |
+| 4      | FILL_IN_THE_BLANKS_DROPDOWN | 2–3     |
+| 5      | RE_ORDER_PARAGRAPHS         | 1–1     |
+| 6      | MC_LISTENING_SINGLE         | 1–1     |
+
+#### Bước 4. Chọn số câu (cách B, vì có khung thời gian và đủ 4 kỹ năng)
+
+Personal Introduction không nằm trong kế hoạch B nên lấy `minCount` = 1. Năm dòng còn lại do planner chọn.
+
+**4.1. Liệt kê tổ hợp từng phần** (tổng giây = số câu × giây/câu, cộng các dạng trong phần):
+
+- **Speaking & Writing:** READ_ALOUD 2 hoặc 3, SUMMARIZE_WRITTEN_TEXT 1.
+  - READ_ALOUD 2: 2 × 100 + 1 × 150 = **350** (trong 350–470).
+  - READ_ALOUD 3: 3 × 100 + 1 × 150 = **450** (trong 350–470).
+- **Reading:** Dropdown 2 hoặc 3, Re-order 1.
+  - Dropdown 2: 2 × 100 + 1 × 100 = **300** (trong 290–410).
+  - Dropdown 3: 3 × 100 + 1 × 100 = **400** (trong 290–410).
+- **Listening:** MC Listening Single 1: 1 × 100 = **100** (trong 80–120).
+
+**4.2. Chấm trọng số từng tổ hợp** (`exp(−2d²) / số tổ hợp cùng tổng`; ở đây mỗi tổng chỉ có 1 tổ hợp nên mẫu số bằng 1):
+
+- Speaking & Writing: giữa khung (350 + 470) / 2 = 410, nửa rộng (470 − 350) / 2 = 60.
+  - Tổng 350: d = (350 − 410) / 60 = −1; 2d² = 2; `exp(−2)` ≈ **0,1353**.
+  - Tổng 450: d = (450 − 410) / 60 = 0,6667; d² = 0,4444; 2d² = 0,8889; `exp(−0,8889)` ≈ **0,4111**.
+- Reading: giữa khung (290 + 410) / 2 = 350, nửa rộng (410 − 290) / 2 = 60.
+  - Tổng 300: d = (300 − 350) / 60 = −0,8333; d² = 0,6944; 2d² = 1,3889; `exp(−1,3889)` ≈ **0,2494**.
+  - Tổng 400: d = (400 − 350) / 60 = +0,8333; cùng kết quả **0,2494**.
+- Listening: giữa khung (80 + 120) / 2 = 100, nửa rộng (120 − 80) / 2 = 20. Tổng 100: d = 0; `exp(0)` = **1**.
+
+**4.3. Ghép ba phần.** Số cách ghép = 2 × 2 × 1 = 4. Trọng số cả đề = tích ba trọng số. Liệt kê theo thứ tự "bánh xe đồng hồ" (phần cuối đổi nhanh nhất):
+
+| #   | Speaking & Writing | Reading | Listening | Tổng giây | Tích trọng số                     | Ghi chú                                                                 |
+| --- | ------------------ | ------- | --------- | --------- | --------------------------------- | ----------------------------------------------------------------------- |
+| 1   | 350                | 300     | 100       | 750       | 0,1353 × 0,2494 × 1               | **Toàn min** (mọi dạng ở số câu tối thiểu) nên trọng số bị đặt về **0** |
+| 2   | 350                | 400     | 100       | 850       | 0,1353 × 0,2494 × 1 = **0,03375** |                                                                         |
+| 3   | 450                | 300     | 100       | 850       | 0,4111 × 0,2494 × 1 = **0,10251** |                                                                         |
+| 4   | 450                | 400     | 100       | 950       | 0,4111 × 0,2494 × 1               | **Toàn max** nên trọng số bị đặt về **0**                               |
+
+Cả 4 cách đều có tổng ≤ trần 1000 giây nên đều hợp lệ. Tổng trọng số `W` = 0 + 0,03375 + 0,10251 + 0 = **0,13626**.
+
+**4.4. Roulette.** `u` = 0,924502 (Bước 1). `target = u × W = 0,924502 × 0,13626 ≈ 0,12597`. Cộng dồn từng cách ghép và dừng ở cộng dồn đầu tiên ≥ target:
+
+| #   | Trọng số | Cộng dồn | Cộng dồn ≥ 0,12597? |
+| --- | -------- | -------- | ------------------- |
+| 1   | 0        | 0        | Bỏ qua (trọng số 0) |
+| 2   | 0,03375  | 0,03375  | Không               |
+| 3   | 0,10251  | 0,13626  | **Có** → chọn       |
+
+Chọn **cách ghép #3**: Speaking & Writing = 450, Reading = 300, Listening = 100, tổng 850 giây.
+
+**4.5. Đổi cách ghép #3 thành số câu:**
+
+| Dạng câu                    | Số câu `n` | Kiểm tra giây                   |
+| --------------------------- | ---------- | ------------------------------- |
+| PERSONAL_INTRODUCTION       | 1          | (không tính giờ)                |
+| READ_ALOUD                  | **3**      | 3 × 100 = 300                   |
+| SUMMARIZE_WRITTEN_TEXT      | **1**      | 1 × 150 = 150, cộng 300 = 450 ✔ |
+| FILL_IN_THE_BLANKS_DROPDOWN | **2**      | 2 × 100 = 200                   |
+| RE_ORDER_PARAGRAPHS         | **1**      | 1 × 100 = 100, cộng 200 = 300 ✔ |
+| MC_LISTENING_SINGLE         | **1**      | 1 × 100 = 100 ✔                 |
+
+Tổng 9 câu. Đây là **kết quả của Bước 4**.
+
+#### Bước 5. Kiểm tra kho
+
+So số câu cần với số câu trong kho:
+
+| Dạng câu                    | Cần | Có trong kho | Đủ? |
+| --------------------------- | --- | ------------ | --- |
+| PERSONAL_INTRODUCTION       | 1   | 2            | ✔   |
+| READ_ALOUD                  | 3   | 6            | ✔   |
+| SUMMARIZE_WRITTEN_TEXT      | 1   | 4            | ✔   |
+| FILL_IN_THE_BLANKS_DROPDOWN | 2   | 5            | ✔   |
+| RE_ORDER_PARAGRAPHS         | 1   | 3            | ✔   |
+| MC_LISTENING_SINGLE         | 1   | 5            | ✔   |
+
+Mọi dạng đủ nên đi tiếp. (Nếu READ_ALOUD chỉ có 2 câu thì ném `InsufficientQuestionBankException`: cần 3, có 2.)
+
+#### Bước 6. Bốc câu cụ thể (nhánh 6.2, không có CEFR)
+
+Với mỗi dạng, xáo kho bằng `new Random(seed ^ taskTypeKey.hashCode() ^ section.name().hashCode())` rồi lấy `n` câu đầu. Gọi các câu trong kho của mỗi dạng là Q1, Q2, ... (giả sử kho trả về theo thứ tự này). Kết quả xáo **chạy thật** với seed = 1:
+
+| Dạng câu                    | Kho   | Thứ tự sau xáo         | Lấy `n` đầu    |
+| --------------------------- | ----- | ---------------------- | -------------- |
+| PERSONAL_INTRODUCTION       | Q1–Q2 | Q1, Q2                 | **Q1**         |
+| READ_ALOUD                  | Q1–Q6 | Q4, Q1, Q6, Q5, Q2, Q3 | **Q4, Q1, Q6** |
+| SUMMARIZE_WRITTEN_TEXT      | Q1–Q4 | Q1, Q3, Q2, Q4         | **Q1**         |
+| FILL_IN_THE_BLANKS_DROPDOWN | Q1–Q5 | Q3, Q4, Q2, Q5, Q1     | **Q3, Q4**     |
+| RE_ORDER_PARAGRAPHS         | Q1–Q3 | Q1, Q2, Q3             | **Q1**         |
+| MC_LISTENING_SINGLE         | Q1–Q5 | Q2, Q5, Q4, Q3, Q1     | **Q2**         |
+
+Mỗi dạng có seed xáo riêng (do `hashCode` của tên dạng và tên kỹ năng khác nhau) nên các lần xáo không bị giống nhau.
+
+#### Bước 7. Lưu đề
+
+Mỗi câu nhận `orderIndex` tăng dần theo thứ tự Bước 3 (không xáo thứ tự):
+
+| orderIndex | Kỹ năng   | Dạng câu                    | Câu |
+| ---------- | --------- | --------------------------- | --- |
+| 0          | Speaking  | PERSONAL_INTRODUCTION       | Q1  |
+| 1          | Speaking  | READ_ALOUD                  | Q4  |
+| 2          | Speaking  | READ_ALOUD                  | Q1  |
+| 3          | Speaking  | READ_ALOUD                  | Q6  |
+| 4          | Writing   | SUMMARIZE_WRITTEN_TEXT      | Q1  |
+| 5          | Reading   | FILL_IN_THE_BLANKS_DROPDOWN | Q3  |
+| 6          | Reading   | FILL_IN_THE_BLANKS_DROPDOWN | Q4  |
+| 7          | Reading   | RE_ORDER_PARAGRAPHS         | Q1  |
+| 8          | Listening | MC_LISTENING_SINGLE         | Q2  |
+
+(Các "Q1, Q4..." thuộc kho của từng dạng riêng, không phải cùng một danh sách.) Đề được lưu thành snapshot đóng băng kèm seed = 1, phiên bản thuật toán, `publicId:version` của template và báo cáo cách chọn. Session chuyển sang READY. Gọi lại với cùng seed, template và kho sẽ ra đúng đề này.
+
+**Kiểm chứng và giả định:**
+
+- Các phép tính ở Bước 4 và các lần xáo ở Bước 6 đã **chạy thật** bằng bản sao công thức trong một file Java riêng: trọng số, `W` = 0,136258, `target` = 0,125971 và thứ tự xáo khớp bảng trên. Không chạy qua chính code dự án.
+- Template, kho, khung thời gian, trần 1000 giây và seed = 1 là **số giả định**.
+- Thứ tự ghép ba phần (Speaking & Writing, Reading, Listening) và thứ tự kho câu Q1, Q2... là giả định. Nếu thứ tự ghép khác, cách ghép #2 và #3 có thể đổi chỗ và kết quả với cùng `u` có thể khác.
+- "Toàn min" và "toàn max" được hiểu là mọi dạng câu trong cả đề cùng ở số câu tối thiểu hoặc tối đa, theo `isAllMinimum`/`isAllMaximum` của `PartCombos`.
+- Trong hệ thống thật thường có tỉ lệ CEFR, nên Bước 6 đi nhánh 6.3 thay vì 6.2.
 
 ---
 
