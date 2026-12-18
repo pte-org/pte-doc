@@ -149,3 +149,5 @@ Thêm kiểu làm tròn khác; làm tròn đến số lẻ thập phân; đổi 
 - Người dùng chạy compose: V90 lỗi vì trigger của V80 chặn sửa dòng ACTIVE và RETIRED (`RETIRED row is immutable`). V88, V89 đã áp; V90 rollback, không ghi vào `flyway_schema_history`.
 - Sửa V90: tắt trigger update của `skill_score_formulas` và `scoring_rubric_versions` trong lúc đổi dữ liệu rồi bật lại (giống V81). Chạy thử trên DB local trong transaction rồi ROLLBACK: đổi 12 dòng, không lỗi.
 - Thêm `SkillFormulaRoundingMigrationIT` (V90 trên DB có bản RETIRED dùng `CEILING`), đạt cùng `SkillFormulaNameMigrationIT`.
+- Sau khi nhánh được merge `hung/feat/practice-skill-formula-pin` (có `V90__practice_session_scoring_pins.sql`), migration-guard của PR #181 báo trùng version 90. Đổi file của mình thành **`V91__score_rounding_half_up_down.sql`** (file chưa có trên `dev` nên được đổi số); giữ V90 của nhánh Hùng. Guard chạy local với `origin/dev` đạt; 95 test Postgres và migration đạt. Các chỗ ghi "V90" ở trên nay là V91.
+- DB local đã ghi version 90 = score rounding trong `flyway_schema_history`, nên phải xoá dòng đó để Flyway chạy V90 của Hùng rồi V91 (V91 chạy lại không đổi gì thêm).
