@@ -1,0 +1,837 @@
+<mxfile host="65bd71144e">
+    <diagram id="X11BdHNW89uqTr6KA9qw" name="Page-1">
+        <mxGraphModel dx="1943" dy="1875" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="vjcREvFdz33FEFiLFwDk-3" edge="1" parent="1" source="vjcREvFdz33FEFiLFwDk-1" style="edgeStyle=none;html=1;" target="vjcREvFdz33FEFiLFwDk-2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="vjcREvFdz33FEFiLFwDk-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Khi host bấm tạo đề&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="-90" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="vjcREvFdz33FEFiLFwDk-6" edge="1" parent="1" source="vjcREvFdz33FEFiLFwDk-2" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="vjcREvFdz33FEFiLFwDk-5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="vjcREvFdz33FEFiLFwDk-2" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="một số ngẫu nhiên 64-bit &lt;b&gt;(seed)&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="210" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="vjcREvFdz33FEFiLFwDk-9" edge="1" parent="1" source="vjcREvFdz33FEFiLFwDk-5" style="edgeStyle=none;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="vjcREvFdz33FEFiLFwDk-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="vjcREvFdz33FEFiLFwDk-10" edge="1" parent="1" source="vjcREvFdz33FEFiLFwDk-5" style="edgeStyle=none;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="vjcREvFdz33FEFiLFwDk-8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="vjcREvFdz33FEFiLFwDk-5" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Nó sẽ quyết định 2 việc" vertex="1">
+                    <mxGeometry height="150" width="240" x="150" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="vjcREvFdz33FEFiLFwDk-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Mỗi dạng câu lấy bao nhiêu câu" vertex="1">
+                    <mxGeometry height="60" width="120" x="50" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="vjcREvFdz33FEFiLFwDk-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Cụ thể là những câu nào" vertex="1">
+                    <mxGeometry height="60" width="120" x="350" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="6RgbmhkFBkf6K74Mzu0l-1" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=10;align=center;" value="&lt;div&gt;&lt;font&gt;Ba điều cần nhớ:&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font&gt;1. Cả session làm chung một đề Không phải mỗi học viên một đề.&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font&gt;2. Random chỉ chọn câu nào, không xáo thứ tự.Thứ tự câu theo template.&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font&gt;3. Seed không phải mã đề Mã đề là nhãn để gọi đề; seed là số đầu vào để dựng nội dung đề.&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="110" width="290" x="-50" as="geometry"/>
+                </mxCell>
+                <mxCell id="6RgbmhkFBkf6K74Mzu0l-6" edge="1" parent="1" source="6RgbmhkFBkf6K74Mzu0l-3" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6RgbmhkFBkf6K74Mzu0l-5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="6RgbmhkFBkf6K74Mzu0l-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Khi Host bấm tạo đề" vertex="1">
+                    <mxGeometry height="60" width="120" x="890" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="6RgbmhkFBkf6K74Mzu0l-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Các bước" vertex="1">
+                    <mxGeometry height="30" width="60" x="670" y="-30" as="geometry"/>
+                </mxCell>
+                <mxCell id="6RgbmhkFBkf6K74Mzu0l-5" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 0a: Các cổng kiểm tra khi host bấm Tạo đề (hàm generate)" vertex="1">
+                    <mxGeometry height="1270" width="1100" x="1120" y="-120" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-resx-s0a" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Kết quả của Bước 0a&lt;/b&gt;: ba kết cục. (1) Session đã READY → trả lại đề đã có, dừng. (2) Một cổng không đạt → ném lỗi có mã, không ra đề. (3) Mọi cổng đạt → sang Bước 0b. Chưa tạo dữ liệu đề nào." vertex="1"><mxGeometry height="80" width="1040" x="30" y="1170" as="geometry"/></mxCell>
+                <mxCell id="gen0-r0" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Host bấm &lt;b&gt;Tạo đề&lt;/b&gt;&lt;br&gt;FE gửi &lt;font face=&quot;Courier New&quot;&gt;idempotencyKey&lt;/font&gt; = &lt;font face=&quot;Courier New&quot;&gt;crypto.randomUUID()&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="70" width="330" x="30" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-r1" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="&lt;b&gt;Cổng 1&lt;/b&gt;: &lt;font face=&quot;Courier New&quot;&gt;idempotencyKey&lt;/font&gt; có giá trị (không rỗng)?" vertex="1">
+                    <mxGeometry height="100" width="330" x="30" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-r2" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Cổng 2&lt;/b&gt;: khoá dòng session trong DB (&lt;font face=&quot;Courier New&quot;&gt;findOwnedWithLock&lt;/font&gt;), rồi kiểm tra tenant còn hoạt động" vertex="1">
+                    <mxGeometry height="80" width="330" x="30" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-r3" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="&lt;b&gt;Cổng 3&lt;/b&gt;: session đã &lt;b&gt;READY&lt;/b&gt;?" vertex="1">
+                    <mxGeometry height="100" width="330" x="30" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-r4" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="&lt;b&gt;Cổng 4&lt;/b&gt;: session đang &lt;b&gt;DRAFT&lt;/b&gt;?" vertex="1">
+                    <mxGeometry height="100" width="330" x="30" y="550" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-r5" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Cổng 5&lt;/b&gt;: chạy &lt;font face=&quot;Courier New&quot;&gt;preflightInternal&lt;/font&gt; (chi tiết ở Bước 0b bên dưới)" vertex="1">
+                    <mxGeometry height="70" width="330" x="30" y="690" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-r6" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="Preflight &lt;font face=&quot;Courier New&quot;&gt;ready = true&lt;/font&gt;?" vertex="1">
+                    <mxGeometry height="100" width="330" x="30" y="800" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-r7" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="&lt;b&gt;Cổng 6&lt;/b&gt;: có phiên bản rubric đang active?" vertex="1">
+                    <mxGeometry height="100" width="330" x="30" y="940" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-r8" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Qua đủ 6 cổng → &lt;b&gt;Bước 1&lt;/b&gt;: bốc seed" vertex="1">
+                    <mxGeometry height="60" width="330" x="30" y="1080" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-o1" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="Từ chối: &lt;font face=&quot;Courier New&quot;&gt;EXAM_GENERATION_KEY_REQUIRED&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="70" width="290" x="430" y="165" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-o3" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Trả lại đề cũ&lt;/b&gt; (replay), không bốc seed mới. Một session chỉ có một đề đóng băng." vertex="1">
+                    <mxGeometry height="80" width="290" x="430" y="420" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-o4" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;GenerationNotReadyException&lt;/font&gt;: chỉ DRAFT mới được tạo đề" vertex="1">
+                    <mxGeometry height="70" width="290" x="430" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-o6" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;ExamPublishBlockedException&lt;/font&gt; kèm danh sách &lt;font face=&quot;Courier New&quot;&gt;issues&lt;/font&gt; (các lý do) → không tạo đề" vertex="1">
+                    <mxGeometry height="90" width="290" x="430" y="805" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-o7" parent="6RgbmhkFBkf6K74Mzu0l-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;ExamRubricNotActiveException&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="290" x="430" y="960" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-n1" parent="6RgbmhkFBkf6K74Mzu0l-5" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;idempotencyKey&lt;/b&gt; nghĩa là &quot;đây là _một_ lần bấm, gửi lại thì đừng làm lần hai&quot;. Backend &lt;b&gt;chỉ kiểm khoá không rỗng, không lưu, không so sánh&lt;/b&gt;. Gửi lại với UUID khác vẫn cho cùng kết quả. Chống tạo đề hai lần dựa vào cổng 2 và cổng 3." vertex="1">
+                    <mxGeometry height="160" width="310" x="760" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-n2" parent="6RgbmhkFBkf6K74Mzu0l-5" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Vì sao khoá dòng&lt;/b&gt;: host bấm hai lần (mạng chậm) thì request 2 phải chờ request 1 xong, rồi thấy READY ở cổng 3 và trả đề cũ. Không có khoá thì 2 request đồng thời có thể cùng thấy DRAFT và cùng bốc seed (suy luận từ code, chưa thử)." vertex="1">
+                    <mxGeometry height="140" width="310" x="760" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-n3" parent="6RgbmhkFBkf6K74Mzu0l-5" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Cổng 3 đứng &lt;b&gt;trước&lt;/b&gt; cổng 4 và trước preflight: session đã READY không bị preflight chạy lại." vertex="1">
+                    <mxGeometry height="70" width="310" x="760" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-n6" parent="6RgbmhkFBkf6K74Mzu0l-5" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;font face=&quot;Courier New&quot;&gt;ready = true&lt;/font&gt; khi danh sách &lt;font face=&quot;Courier New&quot;&gt;issues&lt;/font&gt; rỗng. Mỗi điều kiện không đạt thêm một mã lỗi, nên host thấy &lt;b&gt;toàn bộ&lt;/b&gt; lý do trong một lần." vertex="1">
+                    <mxGeometry height="110" width="310" x="760" y="790" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-n7" parent="6RgbmhkFBkf6K74Mzu0l-5" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Đề được gắn rubric đang active &lt;b&gt;tại thời điểm tạo&lt;/b&gt;, không phải rubric template từng pin." vertex="1">
+                    <mxGeometry height="70" width="310" x="760" y="940" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e0" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r0" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen0-r1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e1" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen0-r2" value="Có">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e1n" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen0-o1" value="Không">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e2" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r2" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen0-r3" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e3" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r3" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen0-o3" value="Có">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e3n" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r3" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen0-r4" value="Không">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e4n" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r4" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen0-o4" value="Không">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e4" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r4" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen0-r5" value="Có">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e5" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r5" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen0-r6" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e6n" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r6" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen0-o6" value="Không">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e6" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r6" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen0-r7" value="Có">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e7n" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r7" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen0-o7" value="Không">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-e7" edge="1" parent="6RgbmhkFBkf6K74Mzu0l-5" source="gen0-r7" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen0-r8" value="Có">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-pf" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 0b: Preflight chi tiết (preflightInternal), mọi điều kiện đều phải đạt" vertex="1">
+                    <mxGeometry height="1173" width="1100" x="1120" y="1190" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-resx-s0b" parent="gen0-pf" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Kết quả của Bước 0b&lt;/b&gt;: &lt;font face=&quot;Courier New&quot;&gt;ready = true&lt;/font&gt; (không có issue nào) thì kiểm tra rubric active rồi sang Bước 1; &lt;font face=&quot;Courier New&quot;&gt;ready = false&lt;/font&gt; thì ném &lt;font face=&quot;Courier New&quot;&gt;ExamPublishBlockedException&lt;/font&gt; kèm danh sách &lt;font face=&quot;Courier New&quot;&gt;issues&lt;/font&gt;, không ra đề. Phụ tác dụng: ở trạng thái DRAFT, danh sách thí sinh được lưu vào &lt;font face=&quot;Courier New&quot;&gt;ExamRegistration&lt;/font&gt;." vertex="1"><mxGeometry height="80" width="1040" x="30" y="1073" as="geometry"/></mxCell>
+                <mxCell id="gen0-h1" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Kiểm tra" vertex="1">
+                    <mxGeometry height="30" width="240" x="20" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-h2" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Điều kiện cụ thể" vertex="1">
+                    <mxGeometry height="30" width="480" x="270" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-h3" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Mã lỗi khi không đạt" vertex="1">
+                    <mxGeometry height="30" width="320" x="760" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k0a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="1. Kho đủ câu cho template" vertex="1">
+                    <mxGeometry height="90" width="240" x="20" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k0b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Với mỗi dạng câu của các kỹ năng được chọn (gồm Personal Introduction ngầm): số câu &lt;b&gt;đã duyệt&lt;/b&gt; trong kho ≥ &lt;font face=&quot;Courier New&quot;&gt;maxCount&lt;/font&gt; của dạng đó. &lt;b&gt;Chỉ kiểm khi session chưa READY.&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="90" width="480" x="270" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k0c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="PREFLIGHT_TEMPLATE_POOL_INSUFFICIENT" vertex="1">
+                    <mxGeometry height="90" width="320" x="760" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k1a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="2. Gói đăng ký dùng được" vertex="1">
+                    <mxGeometry height="70" width="240" x="20" y="178" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k1b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Subscription của session tồn tại, thuộc tenant, chưa xoá, trạng thái ACTIVE và chưa hết hạn (gói bắt đầu sau vẫn được)." vertex="1">
+                    <mxGeometry height="70" width="480" x="270" y="178" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k1c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="SESSION_SUBSCRIPTION_NOT_FOUND" vertex="1">
+                    <mxGeometry height="70" width="320" x="760" y="178" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k2a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="3. Khung giờ nằm trong gói" vertex="1">
+                    <mxGeometry height="55" width="240" x="20" y="256" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k2b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;opensAt&lt;/font&gt; của session ≥ &lt;font face=&quot;Courier New&quot;&gt;startsAt&lt;/font&gt; của gói &lt;b&gt;và&lt;/b&gt; &lt;font face=&quot;Courier New&quot;&gt;closesAt&lt;/font&gt; ≤ &lt;font face=&quot;Courier New&quot;&gt;expiresAt&lt;/font&gt; của gói." vertex="1">
+                    <mxGeometry height="55" width="480" x="270" y="256" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k2c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="SESSION_WINDOW_OUTSIDE_SUBSCRIPTION" vertex="1">
+                    <mxGeometry height="55" width="320" x="760" y="256" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k3a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="4. Không trùng giờ session khác" vertex="1">
+                    <mxGeometry height="70" width="240" x="20" y="319" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k3b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Không có session khác &lt;b&gt;cùng gói&lt;/b&gt;, đang SCHEDULED hoặc OPEN, giao khoảng giờ. Session DRAFT hoặc READY không tính." vertex="1">
+                    <mxGeometry height="70" width="480" x="270" y="319" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k3c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="SESSION_TIME_CONFLICT" vertex="1">
+                    <mxGeometry height="70" width="320" x="760" y="319" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k4a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="5. Có thí sinh" vertex="1">
+                    <mxGeometry height="55" width="240" x="20" y="397" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k4b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Nguồn thí sinh (lớp, chương trình, học viên) cho ra ít nhất 1 học viên." vertex="1">
+                    <mxGeometry height="55" width="480" x="270" y="397" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k4c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="PREFLIGHT_AUDIENCE_EMPTY" vertex="1">
+                    <mxGeometry height="55" width="320" x="760" y="397" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k5a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="6. Có thí sinh đủ điều kiện" vertex="1">
+                    <mxGeometry height="90" width="240" x="20" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k5b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Có học viên nhưng &lt;b&gt;ít nhất 1 người&lt;/b&gt; ở trạng thái ELIGIBLE. Lý do bị loại: ALREADY_ASSIGNED, ALREADY_STARTED (theo reusePolicy trong series), SCHEDULE_OVERLAP, MISSING_PHOTO, CAPACITY_EXCEEDED." vertex="1">
+                    <mxGeometry height="90" width="480" x="270" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k5c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="PREFLIGHT_AUDIENCE_NO_ELIGIBLE" vertex="1">
+                    <mxGeometry height="90" width="320" x="760" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k6a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="7. Không thí sinh bị chặn vì trùng lịch" vertex="1">
+                    <mxGeometry height="90" width="240" x="20" y="558" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k6b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Học viên đã ghi danh kỳ thi khác (SCHEDULED/OPEN) giao khung giờ bị loại với lý do SCHEDULE_OVERLAP. &lt;b&gt;Chỉ cần 1 người&lt;/b&gt; là preflight không đạt; host thấy tên để gỡ." vertex="1">
+                    <mxGeometry height="90" width="480" x="270" y="558" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k6c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="PREFLIGHT_AUDIENCE_CONFLICT_BLOCKED" vertex="1">
+                    <mxGeometry height="90" width="320" x="760" y="558" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k7a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="8. Không thí sinh nào thiếu ảnh" vertex="1">
+                    <mxGeometry height="55" width="240" x="20" y="656" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k7b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Học viên còn lại phải có ảnh; ai thiếu bị loại với lý do MISSING_PHOTO." vertex="1">
+                    <mxGeometry height="55" width="480" x="270" y="656" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k7c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="PREFLIGHT_AUDIENCE_MISSING_PHOTO" vertex="1">
+                    <mxGeometry height="55" width="320" x="760" y="656" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k8a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="9. Không phải TẤT CẢ đều trùng lịch" vertex="1">
+                    <mxGeometry height="70" width="240" x="20" y="719" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k8b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Chốt chặn thứ hai: nếu mọi học viên ELIGIBLE đều đã ghi danh kỳ thi khác trùng giờ thì đề không ai thi được." vertex="1">
+                    <mxGeometry height="70" width="480" x="270" y="719" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k8c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="PREFLIGHT_AUDIENCE_ALL_TIME_CONFLICT" vertex="1">
+                    <mxGeometry height="70" width="320" x="760" y="719" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k9a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="10. Không vượt sức chứa" vertex="1">
+                    <mxGeometry height="55" width="240" x="20" y="797" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k9b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Số học viên ELIGIBLE ≤ &lt;font face=&quot;Courier New&quot;&gt;capacity&lt;/font&gt; của session. Phần vượt bị loại với lý do CAPACITY_EXCEEDED." vertex="1">
+                    <mxGeometry height="55" width="480" x="270" y="797" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k9c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="SESSION_CAPACITY_EXCEEDED" vertex="1">
+                    <mxGeometry height="55" width="320" x="760" y="797" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k10a" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="11. Danh sách không đổi (chỉ khi READY, lúc publish)" vertex="1">
+                    <mxGeometry height="55" width="240" x="20" y="860" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k10b" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Tập ELIGIBLE hiện tại phải bằng tập đã lưu lúc tạo đề." vertex="1">
+                    <mxGeometry height="55" width="480" x="270" y="860" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-k10c" parent="gen0-pf" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=10;fontFamily=Courier New;fillColor=#f8cecc;strokeColor=#b85450;" value="PREFLIGHT_AUDIENCE_CHANGED" vertex="1">
+                    <mxGeometry height="55" width="320" x="760" y="860" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-qa" parent="gen0-pf" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Một học viên A trùng lịch thì B, C có thi được không?&lt;/b&gt; Preflight &lt;b&gt;không đạt&lt;/b&gt; ngay khi có 1 người bị đánh dấu SCHEDULE_OVERLAP (kiểm tra 7), dù B và C hợp lệ. Host phải gỡ A (hoặc đổi giờ) mới tạo được đề. Kiểm tra 9 là chốt chặn thứ hai; chưa xác định được trường hợp nào chỉ kiểm tra 9 bắt mà 7 không bắt." vertex="1">
+                    <mxGeometry height="100" width="730" x="20" y="933" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-qb" parent="gen0-pf" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Khi session đang &lt;b&gt;DRAFT&lt;/b&gt;, preflight còn &lt;b&gt;lưu danh sách thí sinh&lt;/b&gt; vào DB (chỉ thêm/xoá phần chênh lệch nên chạy lại an toàn). Khi READY, preflight chỉ đọc." vertex="1">
+                    <mxGeometry height="100" width="310" x="770" y="933" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-ex" edge="1" parent="1" source="gen0-r5" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;exitX=1;exitY=0.5;entryX=1;entryY=0;" target="gen0-pf" value="xem chi tiết">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 1: Bốc seed" vertex="1">
+                    <mxGeometry height="1790" width="1100" x="1120" y="2423" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-resx-s1" parent="gen-s1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Kết quả của Bước 1&lt;/b&gt;: một con số &lt;font face=&quot;Courier New&quot;&gt;long&lt;/font&gt; tên &lt;font face=&quot;Courier New&quot;&gt;seed&lt;/font&gt;, chỉ có vậy. Không có object nào được tạo (lớp &lt;font face=&quot;Courier New&quot;&gt;Seeds&lt;/font&gt; không bao giờ được khởi tạo). Seed được truyền như tham số xuống các bước sau; chưa lưu vào đâu cho đến Bước 7." vertex="1"><mxGeometry height="80" width="1040" x="30" y="1690" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwho" parent="gen-s1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;&lt;font face=&quot;Courier New&quot;&gt;Seeds.random(seed)&lt;/font&gt; là hàm team tự viết&lt;/b&gt; (file &lt;font face=&quot;Courier New&quot;&gt;Seeds.java&lt;/font&gt;). Nó &lt;b&gt;không&lt;/b&gt; tự sinh số ngẫu nhiên: chỉ trộn seed bằng 3 dòng SplitMix64 rồi tạo và trả về một &lt;font face=&quot;Courier New&quot;&gt;java.util.Random&lt;/font&gt; &lt;b&gt;có sẵn của Java&lt;/b&gt;. Nó trả về &quot;cái máy nhả số&quot;, không phải một con số; mỗi lần gọi &lt;font face=&quot;Courier New&quot;&gt;nextDouble()&lt;/font&gt; là một số kế tiếp, cùng seed thì cùng dãy." vertex="1"><mxGeometry height="90" width="1040" x="30" y="670" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwh1" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Việc" vertex="1"><mxGeometry height="30" width="640" x="30" y="780" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwh2" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Ai làm" vertex="1"><mxGeometry height="30" width="395" x="675" y="780" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwa0" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Bốc seed thật từ hệ điều hành (Bước 1)" vertex="1"><mxGeometry height="34" width="640" x="30" y="812" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwb0" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fillColor=#f5f5f5;strokeColor=#666666;" value="Java: &lt;font face=&quot;Courier New&quot;&gt;SecureRandom&lt;/font&gt;" vertex="1"><mxGeometry height="34" width="395" x="675" y="812" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwa1" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Trộn seed (3 dòng SplitMix64)" vertex="1"><mxGeometry height="34" width="640" x="30" y="848" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwb1" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Team viết&lt;/b&gt;, trong &lt;font face=&quot;Courier New&quot;&gt;Seeds.random&lt;/font&gt;" vertex="1"><mxGeometry height="34" width="395" x="675" y="848" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwa2" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Tính dãy số từ điểm xuất phát đã trộn (&lt;font face=&quot;Courier New&quot;&gt;nextDouble()&lt;/font&gt;, &lt;font face=&quot;Courier New&quot;&gt;nextInt()&lt;/font&gt;)" vertex="1"><mxGeometry height="34" width="640" x="30" y="884" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwb2" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fillColor=#f5f5f5;strokeColor=#666666;" value="Java: &lt;font face=&quot;Courier New&quot;&gt;java.util.Random&lt;/font&gt;" vertex="1"><mxGeometry height="34" width="395" x="675" y="884" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwa3" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Dùng các số đó để chọn tổ hợp, chia CEFR, xáo câu" vertex="1"><mxGeometry height="34" width="640" x="30" y="920" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xwb3" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=11;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Team viết&lt;/b&gt; (planner, roulette, picker)" vertex="1"><mxGeometry height="34" width="395" x="675" y="920" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtrh" parent="gen-s1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Ví dụ thật với seed = 1&lt;/b&gt; (chạy bằng bản sao công thức của &lt;font face=&quot;Courier New&quot;&gt;Seeds.java&lt;/font&gt;; seed thật là số 64-bit ngẫu nhiên khổng lồ, seed = 1 chỉ để theo dõi từng bước)" vertex="1"><mxGeometry height="50" width="1040" x="30" y="980" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xth1" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Dòng code" vertex="1"><mxGeometry height="30" width="460" x="30" y="1044" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xth2" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Giá trị &lt;font face=&quot;Courier New&quot;&gt;z&lt;/font&gt; sau dòng đó" vertex="1"><mxGeometry height="30" width="575" x="495" y="1044" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtra0" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;seed&lt;/font&gt;" vertex="1"><mxGeometry height="30" width="460" x="30" y="1076" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtrb0" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="1" vertex="1"><mxGeometry height="30" width="575" x="495" y="1076" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtra1" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;z = seed + GOLDEN_GAMMA&lt;/font&gt;" vertex="1"><mxGeometry height="30" width="460" x="30" y="1108" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtrb1" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="-7046029254386353130" vertex="1"><mxGeometry height="30" width="575" x="495" y="1108" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtra2" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;z = (z ^ (z &amp;gt;&amp;gt;&amp;gt; 30)) * MIX_1&lt;/font&gt;" vertex="1"><mxGeometry height="30" width="460" x="30" y="1140" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtrb2" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="-5948977606990341989" vertex="1"><mxGeometry height="30" width="575" x="495" y="1140" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtra3" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;z = (z ^ (z &amp;gt;&amp;gt;&amp;gt; 27)) * MIX_2&lt;/font&gt;" vertex="1"><mxGeometry height="30" width="460" x="30" y="1172" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtrb3" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="-7995527689642047718" vertex="1"><mxGeometry height="30" width="575" x="495" y="1172" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtra4" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;start = z ^ (z &amp;gt;&amp;gt;&amp;gt; 31)&lt;/font&gt; → &lt;font face=&quot;Courier New&quot;&gt;new Random(start)&lt;/font&gt;" vertex="1"><mxGeometry height="30" width="460" x="30" y="1204" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtrb4" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="-7995527694508729151" vertex="1"><mxGeometry height="30" width="575" x="495" y="1204" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtra5" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;nextDouble()&lt;/font&gt; lần 1, 2, 3" vertex="1"><mxGeometry height="30" width="460" x="30" y="1236" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xtrb5" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,924502 · 0,114175 · 0,745490 (số lần 1 chính là &lt;font face=&quot;Courier New&quot;&gt;u&lt;/font&gt; của roulette B.5)" vertex="1"><mxGeometry height="30" width="575" x="495" y="1236" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmh" parent="gen-s1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Vì sao phải trộn&lt;/b&gt;: số đầu tiên của &lt;font face=&quot;Courier New&quot;&gt;nextDouble()&lt;/font&gt; khi seed nhỏ liền nhau (chạy thật)" vertex="1"><mxGeometry height="40" width="1040" x="30" y="1292" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmh1" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Seed" vertex="1"><mxGeometry height="30" width="200" x="30" y="1346" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmh2" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Không trộn: &lt;font face=&quot;Courier New&quot;&gt;new Random(seed)&lt;/font&gt;" vertex="1"><mxGeometry height="30" width="420" x="235" y="1346" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmh3" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Có trộn: &lt;font face=&quot;Courier New&quot;&gt;Seeds.random(seed)&lt;/font&gt;" vertex="1"><mxGeometry height="30" width="410" x="660" y="1346" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xma0" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="1" vertex="1"><mxGeometry height="30" width="200" x="30" y="1378" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmb0" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,730878" vertex="1"><mxGeometry height="30" width="420" x="235" y="1378" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmc0" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,924502" vertex="1"><mxGeometry height="30" width="410" x="660" y="1378" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xma1" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="2" vertex="1"><mxGeometry height="30" width="200" x="30" y="1410" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmb1" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,731147" vertex="1"><mxGeometry height="30" width="420" x="235" y="1410" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmc1" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,373781" vertex="1"><mxGeometry height="30" width="410" x="660" y="1410" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xma2" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="3" vertex="1"><mxGeometry height="30" width="200" x="30" y="1442" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmb2" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,731057" vertex="1"><mxGeometry height="30" width="420" x="235" y="1442" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmc2" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,464799" vertex="1"><mxGeometry height="30" width="410" x="660" y="1442" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmn" parent="gen-s1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Không trộn thì 3 seed liền nhau cho số đầu gần như giống nhau (≈ 0,731) → roulette rơi gần cùng một điểm → các đề gần giống nhau. Có trộn thì 3 số rải khắp [0, 1). Cùng seed 12345 tạo hai máy riêng thì cả hai nhả đúng cùng dãy 0,984171 · 0,078600 · 0,594700." vertex="1"><mxGeometry height="80" width="1040" x="30" y="1490" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xmu" parent="gen-s1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Chưa kiểm chứng&lt;/b&gt;: cách &lt;font face=&quot;Courier New&quot;&gt;java.util.Random&lt;/font&gt; tính từng số bên trong là kiến thức chung về Java, chưa đọc mã nguồn; chưa biết team viết SplitMix64 từ nguồn nào (hằng số khớp dạng chuẩn của thuật toán)." vertex="1"><mxGeometry height="60" width="1040" x="30" y="1590" as="geometry"/></mxCell>
+                <mxCell id="gen-s1xa" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Courier New&quot;&gt;secureRandom.nextLong()&lt;/font&gt;&lt;br&gt;(ExamPublishService.generate, bốc &lt;b&gt;1 lần&lt;/b&gt;)" vertex="1">
+                    <mxGeometry height="90" width="240" x="30" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xb" parent="gen-s1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;seed&lt;/b&gt;: số &lt;font face=&quot;Courier New&quot;&gt;long&lt;/font&gt; 64-bit&lt;br&gt;vd -4821937502716483921" vertex="1">
+                    <mxGeometry height="90" width="220" x="320" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xc" parent="gen-s1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font face=&quot;Courier New&quot;&gt;Seeds.random(seed)&lt;/font&gt;&lt;br&gt;trộn seed &lt;b&gt;một lần&lt;/b&gt; bằng SplitMix64" vertex="1">
+                    <mxGeometry height="90" width="220" x="590" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xd" parent="gen-s1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font face=&quot;Courier New&quot;&gt;new Random(...)&lt;/font&gt;&lt;br&gt;&lt;font face=&quot;Courier New&quot;&gt;java.util.Random&lt;/font&gt; giữ trạng thái, sinh các số về sau" vertex="1">
+                    <mxGeometry height="90" width="210" x="860" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xe1" edge="1" parent="gen-s1" source="gen-s1xa" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s1xb" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xe2" edge="1" parent="gen-s1" source="gen-s1xb" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s1xc" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xe3" edge="1" parent="gen-s1" source="gen-s1xc" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s1xd" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xcode" parent="gen-s1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=8;fontSize=11;fontFamily=Courier New;fillColor=#f5f5f5;strokeColor=#666666;" value="z = seed + 0x9E3779B97F4A7C15&lt;br&gt;z = (z ^ (z &amp;gt;&amp;gt;&amp;gt; 30)) * 0xBF58476D1CE4E5B9&lt;br&gt;z = (z ^ (z &amp;gt;&amp;gt;&amp;gt; 27)) * 0x94D049BB133111EB&lt;br&gt;return new Random(z ^ (z &amp;gt;&amp;gt;&amp;gt; 31))" vertex="1">
+                    <mxGeometry height="100" width="530" x="540" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xe4" edge="1" parent="gen-s1" source="gen-s1xc" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;" target="gen-s1xcode" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xwhy" parent="gen-s1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Vì sao phải trộn&lt;/b&gt;: &lt;font face=&quot;Courier New&quot;&gt;new Random(1)&lt;/font&gt;, &lt;font face=&quot;Courier New&quot;&gt;new Random(2)&lt;/font&gt; cho giá trị đầu gần giống nhau → seed nhỏ liền nhau ra đề gần giống nhau. Trộn trước thì hai seed khác nhau cho dãy không liên quan. Cùng seed vẫn luôn cho cùng dãy." vertex="1">
+                    <mxGeometry height="100" width="480" x="30" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xconst" parent="gen-s1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;font face=&quot;Courier New&quot;&gt;0x9E3779B97F4A7C15&lt;/font&gt; ≈ 2⁶⁴ / tỉ lệ vàng (làm tròn thành số lẻ) → giá trị rải đều. Hai hằng nhân + dịch bit 30, 27, 31 tạo &lt;b&gt;hiệu ứng thác&lt;/b&gt;: đổi 1 bit đầu vào, khoảng nửa số bit đầu ra đổi. &lt;font face=&quot;Courier New&quot;&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/font&gt; là dịch phải không dấu, &lt;font face=&quot;Courier New&quot;&gt;^&lt;/font&gt; là XOR." vertex="1">
+                    <mxGeometry height="90" width="530" x="540" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xwarn" parent="gen-s1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Code &lt;b&gt;không&lt;/b&gt; chạy SplitMix64 mỗi lần cần số mới. Chỉ trộn &lt;b&gt;một lần&lt;/b&gt; để khởi tạo; các số sau do &lt;font face=&quot;Courier New&quot;&gt;java.util.Random&lt;/font&gt; sinh bằng thuật toán riêng của nó." vertex="1">
+                    <mxGeometry height="90" width="480" x="30" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xq1" parent="gen-s1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Vì sao SecureRandom&lt;/b&gt;: lấy độ nhiễu từ hệ điều hành, không suy ra được seed sau từ seed trước. Seed mà đoán được thì ai biết công thức cũng tính trước được đề (lộ đề)." vertex="1">
+                    <mxGeometry height="130" width="330" x="30" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xq2" parent="gen-s1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Seed có bắt buộc khác nhau?&lt;/b&gt; Code không kiểm tra trùng; xác suất gần 0 (2⁶⁴ giá trị). Seed bốc &lt;b&gt;1 lần&lt;/b&gt; cho mỗi lần tạo đề, không phải mỗi bước." vertex="1">
+                    <mxGeometry height="130" width="330" x="380" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xq3" parent="gen-s1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Cùng seed → cùng đề?&lt;/b&gt; Chỉ khi ngân hàng câu, template và lịch sử câu đã dùng không đổi. &lt;b&gt;Seed ≠ mã đề&lt;/b&gt;: mã đề là nhãn gọi tên, seed là đầu vào dựng nội dung đề." vertex="1">
+                    <mxGeometry height="130" width="340" x="730" y="410" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s1xincons" parent="gen-s1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;Không phải chỗ nào cũng trộn&lt;/b&gt;: Cách A (&lt;font face=&quot;Courier New&quot;&gt;new Random(seed ^ taskTypeKey.hashCode())&lt;/font&gt;) và xáo khi không có CEFR dùng &lt;font face=&quot;Courier New&quot;&gt;Random&lt;/font&gt; thô; planner cách B và &lt;font face=&quot;Courier New&quot;&gt;StratifiedQuestionPicker&lt;/font&gt; dùng &lt;font face=&quot;Courier New&quot;&gt;Seeds.random&lt;/font&gt;." vertex="1">
+                    <mxGeometry height="70" width="1040" x="30" y="570" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 2: Đọc template" vertex="1">
+                    <mxGeometry height="1195" width="1100" x="1120" y="4273" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-resx-s2" parent="gen-s2" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Kết quả của Bước 2&lt;/b&gt;: (1) &lt;font face=&quot;Courier New&quot;&gt;template&lt;/font&gt; ACTIVE (các dòng dạng câu, min–max, giây, khung thời gian); (2) &lt;font face=&quot;Courier New&quot;&gt;selectedSections&lt;/font&gt; (tập kỹ năng được thi); (3) tỉ lệ CEFR hiệu lực (của session nếu có, không thì của template). Template không ACTIVE → &lt;font face=&quot;Courier New&quot;&gt;TemplateNotActiveException&lt;/font&gt;." vertex="1"><mxGeometry height="80" width="1040" x="30" y="1095" as="geometry"/></mxCell>
+                <mxCell id="gen-s2xa" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Courier New&quot;&gt;ExamGenerationService.generateDeterministic&lt;/font&gt; (dòng 110):&lt;br&gt;&lt;font face=&quot;Courier New&quot;&gt;findActiveByPublicId(templatePublicId)&lt;/font&gt;&lt;br&gt;(&lt;font face=&quot;Courier New&quot;&gt;templatePublicId&lt;/font&gt; do session đã lưu)" vertex="1">
+                    <mxGeometry height="90" width="350" x="30" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xd" parent="gen-s2" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="Template còn &lt;b&gt;ACTIVE&lt;/b&gt;?" vertex="1">
+                    <mxGeometry height="110" width="190" x="420" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xn" parent="gen-s2" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font face=&quot;Courier New&quot;&gt;TemplateNotActiveException&lt;/font&gt;:&lt;br&gt;không tạo được đề" vertex="1">
+                    <mxGeometry height="70" width="260" x="660" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xsk" parent="gen-s2" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font face=&quot;Courier New&quot;&gt;SkillSelection.resolve(template, selectedSkills)&lt;/font&gt;: chỉ dùng các section session chọn. Phải là &lt;b&gt;tập con&lt;/b&gt; section của template (sai → &lt;font face=&quot;Courier New&quot;&gt;InvalidSkillSelectionException&lt;/font&gt;). Session không chọn gì → lấy hết section của template." vertex="1">
+                    <mxGeometry height="80" width="620" x="205" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xe1" edge="1" parent="gen-s2" source="gen-s2xa" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s2xd" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xe2" edge="1" parent="gen-s2" source="gen-s2xd" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s2xn" value="Không">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xe3" edge="1" parent="gen-s2" source="gen-s2xd" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s2xsk" value="Có">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xth1" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Trường của template" vertex="1">
+                    <mxGeometry height="30" width="270" x="30" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xth2" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Ý nghĩa" vertex="1">
+                    <mxGeometry height="30" width="520" x="305" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xth3" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;" value="Dùng ở bước" vertex="1">
+                    <mxGeometry height="30" width="240" x="830" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr0a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;section&lt;/font&gt;, &lt;font face=&quot;Courier New&quot;&gt;taskType&lt;/font&gt; / &lt;font face=&quot;Courier New&quot;&gt;taskTypeKey&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="46" width="270" x="30" y="325" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr0b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Dạng câu thuộc phần nào, là dạng câu gì (&lt;font face=&quot;Courier New&quot;&gt;taskTypeKey&lt;/font&gt; là tên dạng, dùng cho cả dạng tự định nghĩa)" vertex="1">
+                    <mxGeometry height="46" width="520" x="305" y="325" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr0c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="3, 4, 5, 6" vertex="1">
+                    <mxGeometry height="46" width="240" x="830" y="325" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr1a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;sequence&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="270" x="30" y="375" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr1b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Thứ tự của dạng câu trong section" vertex="1">
+                    <mxGeometry height="36" width="520" x="305" y="375" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr1c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="3" vertex="1">
+                    <mxGeometry height="36" width="240" x="830" y="375" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr2a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;minCount&lt;/font&gt;, &lt;font face=&quot;Courier New&quot;&gt;maxCount&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="46" width="270" x="30" y="415" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr2b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Đề có ít nhất và nhiều nhất bao nhiêu câu của dạng này. Bằng nhau → số câu cố định" vertex="1">
+                    <mxGeometry height="46" width="520" x="305" y="415" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr2c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="4 (preflight dùng &lt;font face=&quot;Courier New&quot;&gt;maxCount&lt;/font&gt;)" vertex="1">
+                    <mxGeometry height="46" width="240" x="830" y="415" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr3a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;prepSeconds&lt;/font&gt;, &lt;font face=&quot;Courier New&quot;&gt;responseSeconds&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="270" x="30" y="465" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr3b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Thời gian chuẩn bị và trả lời một câu" vertex="1">
+                    <mxGeometry height="36" width="520" x="305" y="465" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr3c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="4 (cách B)" vertex="1">
+                    <mxGeometry height="36" width="240" x="830" y="465" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr4a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;timeFrame&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="270" x="30" y="505" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr4b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Khung thời gian từng phần và tổng tối đa của cả đề" vertex="1">
+                    <mxGeometry height="36" width="520" x="305" y="505" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr4c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="4 (cách B)" vertex="1">
+                    <mxGeometry height="36" width="240" x="830" y="505" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr5a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;cefrTargets&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="270" x="30" y="545" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr5b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Tỉ lệ độ khó CEFR cho cả đề (session có tỉ lệ riêng thì &lt;b&gt;thay hẳn&lt;/b&gt;)" vertex="1">
+                    <mxGeometry height="36" width="520" x="305" y="545" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr5c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="6" vertex="1">
+                    <mxGeometry height="36" width="240" x="830" y="545" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr6a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;templatePolicy&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="270" x="30" y="585" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr6b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;STANDARD_PTE&lt;/font&gt; (mặc định) hoặc &lt;font face=&quot;Courier New&quot;&gt;CUSTOM&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="520" x="305" y="585" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr6c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="3 (Personal Introduction)" vertex="1">
+                    <mxGeometry height="36" width="240" x="830" y="585" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr7a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;readingSeconds&lt;/font&gt;, &lt;font face=&quot;Courier New&quot;&gt;listeningSeconds&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="270" x="30" y="625" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr7b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Thời gian làm bài cả phần Reading, Listening khi thi thật" vertex="1">
+                    <mxGeometry height="36" width="520" x="305" y="625" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr7c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Lúc thi, không dùng chọn số câu" vertex="1">
+                    <mxGeometry height="36" width="240" x="830" y="625" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr8a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;scoringMethod&lt;/font&gt;, các trọng số điểm" vertex="1">
+                    <mxGeometry height="36" width="270" x="30" y="665" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr8b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Cách chấm và trọng số từng dạng (suy từ tên, chưa đọc kỹ)" vertex="1">
+                    <mxGeometry height="36" width="520" x="305" y="665" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr8c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Chấm điểm, không dùng khi bốc đề" vertex="1">
+                    <mxGeometry height="36" width="240" x="830" y="665" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr9a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;version&lt;/font&gt;, &lt;font face=&quot;Courier New&quot;&gt;status&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="36" width="270" x="30" y="705" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr9b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Chỉ &lt;font face=&quot;Courier New&quot;&gt;ACTIVE&lt;/font&gt; mới dùng tạo đề; lưu &lt;font face=&quot;Courier New&quot;&gt;publicId:version&lt;/font&gt; vào đề" vertex="1">
+                    <mxGeometry height="36" width="520" x="305" y="705" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr9c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="2 và 7" vertex="1">
+                    <mxGeometry height="36" width="240" x="830" y="705" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr10a" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;fontStyle=1;" value="&lt;font face=&quot;Courier New&quot;&gt;rubricVersionPublicId&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="46" width="270" x="30" y="745" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr10b" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Rubric template từng gắn. Đề &lt;b&gt;không&lt;/b&gt; lấy rubric này mà dùng rubric đang active lúc tạo" vertex="1">
+                    <mxGeometry height="46" width="520" x="305" y="745" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xr10c" parent="gen-s2" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Bước 0 (cổng 6)" vertex="1">
+                    <mxGeometry height="46" width="240" x="830" y="745" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xpol" parent="gen-s2" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;templatePolicy&lt;/b&gt;: &lt;font face=&quot;Courier New&quot;&gt;STANDARD_PTE&lt;/font&gt; hoặc &lt;font face=&quot;Courier New&quot;&gt;CUSTOM&lt;/font&gt; (template nền tảng không được CUSTOM). Khi sinh đề chỉ quyết định thêm &lt;b&gt;Personal Introduction&lt;/b&gt; hay không (không CUSTOM thì thêm). Template host tạo mới (&lt;font face=&quot;Courier New&quot;&gt;newDraft&lt;/font&gt;) đều là &lt;font face=&quot;Courier New&quot;&gt;CUSTOM&lt;/font&gt; → đề từ template host &lt;b&gt;không có&lt;/b&gt; Personal Introduction (suy từ code, chưa thử)." vertex="1">
+                    <mxGeometry height="130" width="520" x="30" y="815" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xcefr" parent="gen-s2" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;CEFR đến từ hai nơi&lt;/b&gt;: tỉ lệ của session (nếu không rỗng) &lt;b&gt;thay hẳn&lt;/b&gt; tỉ lệ của template (&lt;font face=&quot;Courier New&quot;&gt;ExamBlueprintAssembler&lt;/font&gt; dòng 111); rỗng thì dùng của template. Cả hai rỗng → không có CEFR, bước 6 xáo đơn giản." vertex="1">
+                    <mxGeometry height="130" width="500" x="570" y="815" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xrng" parent="gen-s2" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Template chỉ quyết định &lt;b&gt;khoảng&lt;/b&gt; (vd Dropdown 5–6 câu). Lần này lấy 5 hay 6 là do thuật toán ở bước 4. &lt;font face=&quot;Courier New&quot;&gt;minCount = maxCount&lt;/font&gt; (vd Write Essay 1–1) thì cố định." vertex="1">
+                    <mxGeometry height="90" width="520" x="30" y="965" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s2xframe" parent="gen-s2" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Khung chuẩn (DB, khớp V25): Speaking &amp;amp; Writing 4560–5040 s, Reading 1380–1800 s, Listening 1860–2340 s, tổng tối đa 8100 s. Số câu và giây/câu lấy từ V24 (nguồn APEUni V5, chưa đối chiếu Pearson). Reading 23 phút lệch 1 phút so với Pearson (22)." vertex="1">
+                    <mxGeometry height="90" width="500" x="570" y="965" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 3: Dựng danh sách yêu cầu (buildRequirements)" vertex="1">
+                    <mxGeometry height="1050" width="1100" x="1120" y="5528" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-resx-s3" parent="gen-s3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Kết quả của Bước 3&lt;/b&gt;: danh sách &lt;font face=&quot;Courier New&quot;&gt;Requirement(taskTypeKey, standardTaskType, section, minCount, maxCount)&lt;/font&gt; &lt;b&gt;có thứ tự&lt;/b&gt; (thứ tự này là thứ tự câu trong đề). Chưa có số câu cụ thể: mỗi dòng vẫn là một khoảng min–max." vertex="1"><mxGeometry height="80" width="1040" x="30" y="950" as="geometry"/></mxCell>
+                <mxCell id="gen-s3xa" parent="gen-s3" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Courier New&quot;&gt;buildRequirements&lt;/font&gt;: duyệt &lt;font face=&quot;Courier New&quot;&gt;EXAM_SECTION_ORDER&lt;/font&gt; = SPEAKING → WRITING → READING → LISTENING, &lt;b&gt;bỏ section session không chọn&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="90" width="330" x="30" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xd1" parent="gen-s3" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="Section là SPEAKING và template &lt;b&gt;không&lt;/b&gt; phải CUSTOM?" vertex="1">
+                    <mxGeometry height="110" width="330" x="30" y="165" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xo1" parent="gen-s3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Thêm dòng &lt;font face=&quot;Courier New&quot;&gt;PERSONAL_INTRODUCTION&lt;/font&gt; min = max = 1 ở &lt;b&gt;đầu&lt;/b&gt; Speaking, trước các dạng của template. Không tham gia cân thời gian." vertex="1">
+                    <mxGeometry height="100" width="300" x="430" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xb" parent="gen-s3" style="rounded=0;whiteSpace=wrap;html=1;" value="Thêm các dòng item của section, &lt;b&gt;sắp tăng dần theo &lt;font face=&quot;Courier New&quot;&gt;sequence&lt;/font&gt;&lt;/b&gt; của template (không liên quan session)" vertex="1">
+                    <mxGeometry height="90" width="330" x="30" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xd2" parent="gen-s3" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="Section là LISTENING và dạng là &lt;font face=&quot;Courier New&quot;&gt;SUMMARIZE_SPOKEN_TEXT&lt;/font&gt;?" vertex="1">
+                    <mxGeometry height="110" width="330" x="30" y="435" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xo2" parent="gen-s3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;font face=&quot;Courier New&quot;&gt;sequence&lt;/font&gt; coi như &lt;font face=&quot;Courier New&quot;&gt;Integer.MIN_VALUE&lt;/font&gt; → luôn đứng &lt;b&gt;đầu&lt;/b&gt; Listening, bất kể template đánh số bao nhiêu" vertex="1">
+                    <mxGeometry height="100" width="300" x="430" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xr" parent="gen-s3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Mỗi dòng: &lt;font face=&quot;Courier New&quot;&gt;(taskTypeKey, standardTaskType, section, min, max)&lt;/font&gt;&lt;br&gt;vd &lt;font face=&quot;Courier New&quot;&gt;(READ_ALOUD, READ_ALOUD, SPEAKING, 6, 7)&lt;/font&gt;&lt;br&gt;&lt;font face=&quot;Courier New&quot;&gt;standardTaskType&lt;/font&gt; = null nếu dạng do host tự định nghĩa" vertex="1">
+                    <mxGeometry height="100" width="330" x="30" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xex" parent="gen-s3" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Ví dụ&lt;/b&gt; (template chuẩn, đủ 4 kỹ năng):&lt;br&gt;SPEAKING: PERSONAL_INTRODUCTION 1-1, READ_ALOUD 6-7, REPEAT_SENTENCE 10-12, DESCRIBE_IMAGE 5-6 ...&lt;br&gt;WRITING: SUMMARIZE_WRITTEN_TEXT 2-2, WRITE_ESSAY 1-1&lt;br&gt;READING: FILL_IN_THE_BLANKS_DROPDOWN 5-6 ...&lt;br&gt;LISTENING: SUMMARIZE_SPOKEN_TEXT 1-1 (đầu), MC_LISTENING_MULTIPLE 2-3 ..." vertex="1">
+                    <mxGeometry height="130" width="640" x="430" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xe1" edge="1" parent="gen-s3" source="gen-s3xa" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s3xd1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xe2" edge="1" parent="gen-s3" source="gen-s3xd1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s3xo1" value="Có">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xe3" edge="1" parent="gen-s3" source="gen-s3xd1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s3xb" value="Không">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xe4" edge="1" parent="gen-s3" source="gen-s3xo1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="gen-s3xb" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xe5" edge="1" parent="gen-s3" source="gen-s3xb" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s3xd2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xe6" edge="1" parent="gen-s3" source="gen-s3xd2" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s3xo2" value="Có">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xe7" edge="1" parent="gen-s3" source="gen-s3xd2" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s3xr" value="Không">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xe8" edge="1" parent="gen-s3" source="gen-s3xo2" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="gen-s3xr" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="580" y="562"/>
+                            <mxPoint x="400" y="562"/>
+                            <mxPoint x="400" y="630"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="gen-s3xn1" parent="gen-s3" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&quot;Part 1 gộp Speaking và Writing, rồi Reading và Listening&quot; (comment của &lt;font face=&quot;Courier New&quot;&gt;EXAM_SECTION_ORDER&lt;/font&gt;). Section có chọn mà template không có dòng nào thì không sinh yêu cầu nào." vertex="1">
+                    <mxGeometry height="100" width="310" x="760" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xn2" parent="gen-s3" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Hai dòng cùng &lt;font face=&quot;Courier New&quot;&gt;sequence&lt;/font&gt; giữ nguyên thứ tự gặp trong template (sắp xếp ổn định). Thứ tự các dòng lấy từ DB chưa kiểm tra." vertex="1">
+                    <mxGeometry height="100" width="310" x="760" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xn3" parent="gen-s3" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Template chuẩn: SST có &lt;font face=&quot;Courier New&quot;&gt;sequence&lt;/font&gt; 15, các dạng Listening khác 16–22 nên kết quả trùng thứ tự có sẵn. Ngoại lệ chỉ phát huy khi template tùy chỉnh đánh số khác." vertex="1">
+                    <mxGeometry height="110" width="310" x="760" y="435" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xx1" parent="gen-s3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Thứ tự danh sách này &lt;b&gt;chính là thứ tự câu trong đề&lt;/b&gt;. Các bước sau chỉ quyết định bao nhiêu câu và là câu nào, không đổi thứ tự." vertex="1">
+                    <mxGeometry height="70" width="520" x="30" y="740" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xx2" parent="gen-s3" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Danh sách này &lt;b&gt;không&lt;/b&gt; truyền vào CountSelector. CountSelector tự dựng danh sách riêng từ &lt;font face=&quot;Courier New&quot;&gt;template.items()&lt;/font&gt; (có giây/câu, không có Personal Introduction). Hai danh sách gặp nhau ở cuối bước 4." vertex="1">
+                    <mxGeometry height="90" width="490" x="580" y="740" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s3xx3" parent="gen-s3" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Template host tạo mới (&lt;font face=&quot;Courier New&quot;&gt;HostExamTemplateService.newDraft&lt;/font&gt;) đều là &lt;font face=&quot;Courier New&quot;&gt;CUSTOM&lt;/font&gt;, nên đề từ template host &lt;b&gt;không có&lt;/b&gt; Personal Introduction (suy từ code, chưa thử trên đề thật)." vertex="1">
+                    <mxGeometry height="60" width="1040" x="30" y="850" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s4" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 4: Quyết định mỗi dạng lấy bao nhiêu câu (CountSelector, dùng seed)" vertex="1">
+                    <mxGeometry height="1716" width="1100" x="1120" y="6638" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s4xgoal" parent="gen-s4" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Mục đích&lt;/b&gt;: bước 3 mới chỉ có &lt;b&gt;khoảng&lt;/b&gt; min–max cho từng dòng (vd Dropdown 5–6 câu). Bước 4 chọn &lt;b&gt;một số cụ thể n&lt;/b&gt; cho mỗi dòng (5 hay 6). Đây là chỗ đầu tiên dùng seed." vertex="1"><mxGeometry height="70" width="1040" x="30" y="40" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xs" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Courier New&quot;&gt;CountSelector.select(template, selectedSections, seed)&lt;/font&gt;" vertex="1"><mxGeometry height="60" width="380" x="360" y="140" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xd1" parent="gen-s4" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="Template có &lt;b&gt;timeFrame&lt;/b&gt; VÀ session chọn &lt;b&gt;đủ 4 kỹ năng&lt;/b&gt;?" vertex="1"><mxGeometry height="130" width="440" x="330" y="230" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xA" parent="gen-s4" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font face=&quot;Courier New&quot;&gt;CountSelection.notPlanned()&lt;/font&gt; → dùng &lt;b&gt;Cách A&lt;/b&gt; (xem Bước 4a)" vertex="1"><mxGeometry height="70" width="270" x="30" y="265" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xB" parent="gen-s4" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Chạy &lt;font face=&quot;Courier New&quot;&gt;BalancedCountPlanner&lt;/font&gt; = &lt;b&gt;Cách B&lt;/b&gt; (xem Bước 4b)" vertex="1"><mxGeometry height="90" width="270" x="800" y="255" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xd2" parent="gen-s4" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="Lập được kế hoạch? (&lt;font face=&quot;Courier New&quot;&gt;plan.isFeasible()&lt;/font&gt;)" vertex="1"><mxGeometry height="120" width="270" x="800" y="390" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xred" parent="gen-s4" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Trả &lt;font face=&quot;Courier New&quot;&gt;CountSelection(null, plan, &quot;TIME_FRAME_INFEASIBLE:&amp;lt;phần&amp;gt;&quot;)&lt;/font&gt;; &lt;font face=&quot;Courier New&quot;&gt;isPlanned()&lt;/font&gt; = false → &lt;b&gt;Cách A&lt;/b&gt;. &lt;b&gt;Không báo lỗi&lt;/b&gt;, lý do chỉ ghi vào báo cáo của đề." vertex="1"><mxGeometry height="100" width="340" x="400" y="400" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xok" parent="gen-s4" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;font face=&quot;Courier New&quot;&gt;isPlanned()&lt;/font&gt; = true → dùng số câu của kế hoạch" vertex="1"><mxGeometry height="70" width="270" x="800" y="550" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xwhy" parent="gen-s4" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Chỉ dùng cách B khi đủ 4 kỹ năng vì khung thời gian mô tả &lt;b&gt;cả một phần&lt;/b&gt; của đề (vd cả Reading), vô nghĩa khi đề chỉ có một kỹ năng." vertex="1"><mxGeometry height="110" width="330" x="30" y="380" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xwho" parent="gen-s4" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Ai làm việc gì&lt;/b&gt;: &lt;font face=&quot;Courier New&quot;&gt;CountSelector&lt;/font&gt; chỉ &lt;b&gt;quyết định&lt;/b&gt; dùng kế hoạch B hay không. &lt;b&gt;Cách A&lt;/b&gt; do &lt;font face=&quot;Courier New&quot;&gt;ExamBlueprintAssembler&lt;/font&gt; chạy cho từng dòng của danh sách bước 3 bằng &lt;font face=&quot;Courier New&quot;&gt;roll()&lt;/font&gt; (dòng 108). Dòng nào không có trong kế hoạch B (vd Personal Introduction) lấy &lt;font face=&quot;Courier New&quot;&gt;minCount&lt;/font&gt; = 1." vertex="1"><mxGeometry height="110" width="740" x="30" y="520" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xres" parent="gen-s4" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Kết quả&lt;/b&gt;: mỗi dạng câu có &lt;b&gt;một số n cố định&lt;/b&gt; (chi tiết bên dưới)." vertex="1"><mxGeometry height="90" width="270" x="800" y="650" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xgl" parent="gen-s4" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Thuật ngữ&lt;/b&gt;: &lt;b&gt;phần&lt;/b&gt; = Speaking &amp;amp; Writing (chung), Reading hoặc Listening · &lt;b&gt;khung&lt;/b&gt; = khoảng giây cho phép của một phần · &lt;b&gt;tổ hợp&lt;/b&gt; = một bộ số câu của mọi dạng trong phần · &lt;b&gt;trọng số&lt;/b&gt; = điểm ưu tiên của tổ hợp, càng gần giữa khung càng cao · &lt;b&gt;roulette&lt;/b&gt; = bốc ngẫu nhiên với xác suất tỉ lệ trọng số." vertex="1"><mxGeometry height="100" width="740" x="30" y="660" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrb0" parent="gen-s4" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Kết quả của Bước 4 = mỗi dạng câu có bao nhiêu câu trong đề này.&lt;/b&gt; Chưa chọn câu hỏi cụ thể nào; việc chọn câu nào là Bước 6." vertex="1"><mxGeometry height="50" width="1040" x="30" y="790" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrb1" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="" vertex="1"><mxGeometry height="30" width="200" x="30" y="856" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrb2" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Trước bước 4 (kết quả Bước 3)" vertex="1"><mxGeometry height="30" width="420" x="235" y="856" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrb3" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Sau bước 4" vertex="1"><mxGeometry height="30" width="410" x="660" y="856" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xra0" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Kiểu dữ liệu" vertex="1"><mxGeometry height="40" width="200" x="30" y="888" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrbb0" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;Requirement(taskTypeKey, standardTaskType, section, minCount, maxCount)&lt;/font&gt;" vertex="1"><mxGeometry height="40" width="420" x="235" y="888" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrc0" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;RolledRequirement(taskTypeKey, standardTaskType, section, n)&lt;/font&gt;" vertex="1"><mxGeometry height="40" width="410" x="660" y="888" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xra1" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Số câu" vertex="1"><mxGeometry height="40" width="200" x="30" y="930" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrbb1" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Một &lt;b&gt;khoảng&lt;/b&gt; minCount–maxCount" vertex="1"><mxGeometry height="40" width="420" x="235" y="930" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrc1" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Một &lt;b&gt;số cố định&lt;/b&gt; &lt;font face=&quot;Courier New&quot;&gt;n&lt;/font&gt;" vertex="1"><mxGeometry height="40" width="410" x="660" y="930" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xra2" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Ví dụ Dropdown" vertex="1"><mxGeometry height="40" width="200" x="30" y="972" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrbb2" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="5–6 câu" vertex="1"><mxGeometry height="40" width="420" x="235" y="972" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrc2" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;b&gt;5&lt;/b&gt; câu" vertex="1"><mxGeometry height="40" width="410" x="660" y="972" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xra3" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Ví dụ MC Multiple" vertex="1"><mxGeometry height="40" width="200" x="30" y="1014" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrbb3" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="2–3 câu" vertex="1"><mxGeometry height="40" width="420" x="235" y="1014" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrc3" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="&lt;b&gt;2&lt;/b&gt; câu" vertex="1"><mxGeometry height="40" width="410" x="660" y="1014" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrnote" parent="gen-s4" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Thứ tự các dòng giữ nguyên như Bước 3 (cũng là thứ tự câu trong đề). Bước 3: &quot;có những dạng nào, theo thứ tự nào&quot;. Bước 4: &quot;mỗi dạng bao nhiêu câu&quot;." vertex="1"><mxGeometry height="56" width="1040" x="30" y="1062" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrex" parent="gen-s4" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Ví dụ Reading&lt;/b&gt; (một kết quả có thể xảy ra, xác suất ≈ 65%, &quot;toàn tối thiểu&quot;)" vertex="1"><mxGeometry height="40" width="1040" x="30" y="1138" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xre1" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Dạng câu" vertex="1"><mxGeometry height="30" width="520" x="30" y="1192" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xre2" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="n" vertex="1"><mxGeometry height="30" width="515" x="555" y="1192" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrea0" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="Dropdown" vertex="1"><mxGeometry height="28" width="520" x="30" y="1224" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xreb0" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="5" vertex="1"><mxGeometry height="28" width="515" x="555" y="1224" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrea1" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="MC Multiple" vertex="1"><mxGeometry height="28" width="520" x="30" y="1254" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xreb1" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="2" vertex="1"><mxGeometry height="28" width="515" x="555" y="1254" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrea2" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="Re-order" vertex="1"><mxGeometry height="28" width="520" x="30" y="1284" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xreb2" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="2" vertex="1"><mxGeometry height="28" width="515" x="555" y="1284" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrea3" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="Drag and Drop" vertex="1"><mxGeometry height="28" width="520" x="30" y="1314" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xreb3" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="4" vertex="1"><mxGeometry height="28" width="515" x="555" y="1314" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrea4" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="MC Single" vertex="1"><mxGeometry height="28" width="520" x="30" y="1344" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xreb4" parent="gen-s4" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="2" vertex="1"><mxGeometry height="28" width="515" x="555" y="1344" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xretot" parent="gen-s4" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Tổng 1680 giây, nằm trong khung 1380–1800." vertex="1"><mxGeometry height="36" width="1040" x="30" y="1380" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrwhere" parent="gen-s4" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Nơi tạo và lưu&lt;/b&gt; (&lt;font face=&quot;Courier New&quot;&gt;ExamBlueprintAssembler&lt;/font&gt;, dòng 103–119):&lt;br&gt;1. Mỗi dòng của Bước 3: cách B lập được kế hoạch → &lt;font face=&quot;Courier New&quot;&gt;n = selection.counts().getOrDefault(taskTypeKey, minCount)&lt;/font&gt;; không lập được → cách A tự chọn &lt;font face=&quot;Courier New&quot;&gt;n&lt;/font&gt; bằng &lt;font face=&quot;Courier New&quot;&gt;roll(...)&lt;/font&gt;. Kết quả là danh sách &lt;font face=&quot;Courier New&quot;&gt;RolledRequirement&lt;/font&gt;.&lt;br&gt;2. Gộp thành &lt;font face=&quot;Courier New&quot;&gt;finalCounts&lt;/font&gt; (dạng câu → tổng n) ghi vào báo cáo của đề &lt;font face=&quot;Courier New&quot;&gt;selection.report(seed, finalCounts)&lt;/font&gt;.&lt;br&gt;3. Nếu cách B thất bại, báo cáo ghi thêm &lt;font face=&quot;Courier New&quot;&gt;TIME_FRAME_INFEASIBLE&lt;/font&gt; và đề dùng cách A." vertex="1"><mxGeometry height="150" width="1040" x="30" y="1436" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xrnext" parent="gen-s4" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Bước sau dùng kết quả này&lt;/b&gt;: Bước 5 (&lt;font face=&quot;Courier New&quot;&gt;checkStockOrThrow&lt;/font&gt;, dòng 110) kiểm tra kho đủ &lt;font face=&quot;Courier New&quot;&gt;n&lt;/font&gt; câu cho từng dạng. Bước 6 bốc đúng &lt;font face=&quot;Courier New&quot;&gt;n&lt;/font&gt; câu cho từng dạng (&lt;font face=&quot;Courier New&quot;&gt;Need(taskTypeKey, section, n)&lt;/font&gt;, dòng 112). Cùng seed, template, kho thì &lt;font face=&quot;Courier New&quot;&gt;n&lt;/font&gt; luôn giống nhau." vertex="1"><mxGeometry height="80" width="1040" x="30" y="1606" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xe1" edge="1" parent="gen-s4" source="gen-s4xs" target="gen-s4xd1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xe2" edge="1" parent="gen-s4" source="gen-s4xd1" target="gen-s4xA" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" value="Không"><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xe3" edge="1" parent="gen-s4" source="gen-s4xd1" target="gen-s4xB" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="Có"><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xe4" edge="1" parent="gen-s4" source="gen-s4xB" target="gen-s4xd2" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xe5" edge="1" parent="gen-s4" source="gen-s4xd2" target="gen-s4xred" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" value="Không"><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xe6" edge="1" parent="gen-s4" source="gen-s4xd2" target="gen-s4xok" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="Có"><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4xe8" edge="1" parent="gen-s4" source="gen-s4xok" target="gen-s4xres" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4a" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 4a: Cách A, random đơn giản (chạy cho từng dòng của danh sách bước 3)" vertex="1"><mxGeometry height="540" width="1100" x="1120" y="8414" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axr1" parent="gen-s4a" style="rounded=0;whiteSpace=wrap;html=1;" value="Với &lt;b&gt;mỗi dòng&lt;/b&gt; &lt;font face=&quot;Courier New&quot;&gt;(taskTypeKey, section, min, max)&lt;/font&gt; của danh sách bước 3 (kể cả Personal Introduction)" vertex="1"><mxGeometry height="80" width="340" x="30" y="40" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axd" parent="gen-s4a" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="&lt;font face=&quot;Courier New&quot;&gt;min == max&lt;/font&gt;?" vertex="1"><mxGeometry height="100" width="340" x="30" y="160" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axo1" parent="gen-s4a" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;font face=&quot;Courier New&quot;&gt;n = min&lt;/font&gt;: số câu &lt;b&gt;cố định&lt;/b&gt;, không có gì để chọn (vd Write Essay 1–1, Personal Introduction 1–1)" vertex="1"><mxGeometry height="90" width="300" x="430" y="165" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axc" parent="gen-s4a" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=8;fontSize=11;fontFamily=Courier New;fillColor=#f5f5f5;strokeColor=#666666;" value="r = new Random(seed ^ taskTypeKey.hashCode())&lt;br&gt;n = min + r.nextInt(max - min + 1)" vertex="1"><mxGeometry height="80" width="340" x="30" y="300" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axres" parent="gen-s4a" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Số câu &lt;b&gt;n&lt;/b&gt; của dòng này" vertex="1"><mxGeometry height="60" width="340" x="30" y="420" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axe1" edge="1" parent="gen-s4a" source="gen-s4axr1" target="gen-s4axd" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axe2" edge="1" parent="gen-s4a" source="gen-s4axd" target="gen-s4axo1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="Có"><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axe3" edge="1" parent="gen-s4a" source="gen-s4axd" target="gen-s4axc" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="Không"><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axe4" edge="1" parent="gen-s4a" source="gen-s4axc" target="gen-s4axres" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axe5" edge="1" parent="gen-s4a" source="gen-s4axo1" target="gen-s4axres" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axn1" parent="gen-s4a" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;font face=&quot;Courier New&quot;&gt;taskTypeKey.hashCode()&lt;/font&gt; biến tên dạng câu thành một số cố định. XOR (&lt;font face=&quot;Courier New&quot;&gt;^&lt;/font&gt;) với seed làm &lt;b&gt;mỗi dạng một dãy số riêng&lt;/b&gt;, không dùng chung dãy với dạng khác." vertex="1"><mxGeometry height="100" width="290" x="780" y="40" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axn2" parent="gen-s4a" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;font face=&quot;Courier New&quot;&gt;nextInt(k)&lt;/font&gt; trả số nguyên từ 0 đến k−1 nên n rơi &lt;b&gt;đều&lt;/b&gt; trong [min, max]. Ví dụ (giả định): 6–9 câu, &lt;font face=&quot;Courier New&quot;&gt;nextInt(4)&lt;/font&gt; ra 2 → n = 6 + 2 = &lt;b&gt;8 câu&lt;/b&gt;." vertex="1"><mxGeometry height="110" width="290" x="780" y="160" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axn3" parent="gen-s4a" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Dùng &lt;font face=&quot;Courier New&quot;&gt;Random&lt;/font&gt; &lt;b&gt;thô&lt;/b&gt;, không qua &lt;font face=&quot;Courier New&quot;&gt;Seeds.random&lt;/font&gt; (điểm không nhất quán của code, xem mục 4 của md)." vertex="1"><mxGeometry height="80" width="290" x="780" y="290" as="geometry"/></mxCell>
+                <mxCell id="gen-s4axbad" parent="gen-s4a" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;b&gt;Nhược điểm&lt;/b&gt;: các dạng chọn &lt;b&gt;độc lập&lt;/b&gt; nên tổng thời gian cả phần có thể lệch khung. Reading chuẩn: trung bình 5,5×120 + 2,5×90 + 2,5×120 + 4,5×120 + 2,5×90 = &lt;b&gt;1950 giây&lt;/b&gt;, vượt mép trên của khung (1800) khoảng 150 giây (tính tay, chưa chạy). Đây là lý do có cách B." vertex="1"><mxGeometry height="180" width="340" x="430" y="300" as="geometry"/></mxCell>
+                <mxCell id="gen-s4b" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 4b: Cách B, cân theo khung thời gian (BalancedCountPlanner)" vertex="1"><mxGeometry height="1626" width="1100" x="1120" y="9014" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxidea" parent="gen-s4b" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Ý tưởng&lt;/b&gt;: thay vì để mỗi dạng tự random, chọn &lt;b&gt;cả bộ số câu của một phần cùng lúc&lt;/b&gt;, chỉ trong những bộ có tổng thời gian lọt khung. Rồi random trong các bộ đó, ưu tiên bộ gần giữa khung." vertex="1"><mxGeometry height="70" width="1040" x="30" y="40" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxb1" parent="gen-s4b" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;B.1 Giây/câu&lt;/b&gt; = prepSeconds + responseSeconds + stimulusSeconds" vertex="1"><mxGeometry height="90" width="400" x="30" y="140" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxn1" parent="gen-s4b" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;font face=&quot;Courier New&quot;&gt;stimulusSeconds&lt;/font&gt; = thời gian phát audio &lt;b&gt;trước khi bắt đầu tính giờ&lt;/b&gt; (Repeat Sentence, câu Listening): &lt;b&gt;trung vị&lt;/b&gt; độ dài audio của dạng đó trong kho, chưa đo được thì dùng ước lượng của dạng câu. Mỗi dạng một con số chung. Vd READ_ALOUD 35+35 = 70 s." vertex="1"><mxGeometry height="90" width="600" x="470" y="140" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxb2" parent="gen-s4b" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;B.2 Liệt kê tổ hợp&lt;/b&gt;: với mỗi phần duyệt mọi bộ số câu (n₁, n₂, ...) với minᵢ ≤ nᵢ ≤ maxᵢ, giữ bộ có tổng nằm trong khung (tính cả mép). &lt;b&gt;Không random.&lt;/b&gt;" vertex="1"><mxGeometry height="110" width="400" x="30" y="260" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxn2" parent="gen-s4b" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Nhánh chắc chắn không vào khung bỏ sớm (cắt tỉa) để đỡ tốn công. Ba phần: Speaking &amp;amp; Writing (chung), Reading, Listening. Vd Reading: toàn min = &lt;b&gt;1680 s&lt;/b&gt;, toàn max = &lt;b&gt;2220 s&lt;/b&gt; (vượt khung 1800), nên chỉ còn &lt;b&gt;6 tổ hợp&lt;/b&gt; lọt khung 1380–1800." vertex="1"><mxGeometry height="110" width="600" x="470" y="260" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxdx" parent="gen-s4b" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=11;" value="Phần nào cũng có tổ hợp, và tích số tổ hợp ≤ 5.000.000?" vertex="1"><mxGeometry height="120" width="400" x="30" y="400" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxredB" parent="gen-s4b" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Không → &lt;font face=&quot;Courier New&quot;&gt;TIME_FRAME_INFEASIBLE&lt;/font&gt; → quay về &lt;b&gt;Cách A&lt;/b&gt; (không báo lỗi)" vertex="1"><mxGeometry height="80" width="600" x="470" y="420" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxb3" parent="gen-s4b" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;B.3 Chấm trọng số&lt;/b&gt; từng tổ hợp:&lt;br&gt;&lt;font face=&quot;Courier New&quot;&gt;d = (tổng − giữa khung) / nửa rộng&lt;/font&gt;&lt;br&gt;&lt;font face=&quot;Courier New&quot;&gt;weight = exp(−2·d²) / số tổ hợp cùng tổng&lt;/font&gt;" vertex="1"><mxGeometry height="110" width="400" x="30" y="550" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxn3" parent="gen-s4b" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;font face=&quot;Courier New&quot;&gt;d&lt;/font&gt; = 0 ở giữa khung, ±1 ở mép; điểm &lt;font face=&quot;Courier New&quot;&gt;exp(−2d²)&lt;/font&gt; = 1 ở giữa, ≈ 0,135 ở mép. Chia cho số tổ hợp cùng tổng để mỗi &lt;b&gt;mức thời lượng&lt;/b&gt; có cơ hội tỉ lệ với điểm của nó, không bị thổi phồng vì có nhiều cách đạt tới. &lt;font face=&quot;Courier New&quot;&gt;k = 2&lt;/font&gt; và phép chia là &lt;b&gt;team tự chọn&lt;/b&gt;, chưa kiểm chứng bằng dữ liệu thật." vertex="1"><mxGeometry height="110" width="600" x="470" y="550" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxb4" parent="gen-s4b" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;B.4 Ghép 3 phần&lt;/b&gt;: chọn 1 tổ hợp từ mỗi phần; tổng = cộng, trọng số = &lt;b&gt;nhân&lt;/b&gt;. Giữ tổng ≤ totalMaxSeconds. Cách ghép toàn min (hoặc toàn max) ở &lt;b&gt;cả ba phần&lt;/b&gt; bị trọng số 0." vertex="1"><mxGeometry height="110" width="400" x="30" y="690" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxn4" parent="gen-s4b" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Trần &lt;font face=&quot;Courier New&quot;&gt;totalMaxSeconds&lt;/font&gt; là trần &lt;b&gt;mềm&lt;/b&gt;: không cách ghép nào thoả thì bỏ trần. Luật toàn min / toàn max áp dụng cho &lt;b&gt;cả đề&lt;/b&gt;, không phải từng phần, và chỉ khi còn lựa chọn khác." vertex="1"><mxGeometry height="110" width="600" x="470" y="690" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxb5" parent="gen-s4b" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;B.5 Roulette&lt;/b&gt;: &lt;font face=&quot;Courier New&quot;&gt;target = Seeds.random(seed).nextDouble() × tổng trọng số&lt;/font&gt;; cộng dồn trọng số theo thứ tự cố định đến khi ≥ target thì chọn cách ghép đó." vertex="1"><mxGeometry height="100" width="400" x="30" y="830" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxn5" parent="gen-s4b" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="Hình dung một thanh dài bằng tổng trọng số, chia đoạn tỉ lệ với trọng số; seed quyết định điểm rơi. &lt;font face=&quot;Courier New&quot;&gt;nextDouble()&lt;/font&gt; chỉ gọi &lt;b&gt;1 lần&lt;/b&gt; cho cả đề. Cùng seed → cùng điểm rơi → cùng kết quả." vertex="1"><mxGeometry height="100" width="600" x="470" y="830" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxres" parent="gen-s4b" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Kết quả: &lt;b&gt;số câu n của từng dạng&lt;/b&gt; (&lt;font face=&quot;Courier New&quot;&gt;plan.counts()&lt;/font&gt;)" vertex="1"><mxGeometry height="60" width="400" x="30" y="960" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxe1" edge="1" parent="gen-s4b" source="gen-s4bxb1" target="gen-s4bxb2" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxe2" edge="1" parent="gen-s4b" source="gen-s4bxb2" target="gen-s4bxdx" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxe3" edge="1" parent="gen-s4b" source="gen-s4bxdx" target="gen-s4bxredB" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="Không"><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxe4" edge="1" parent="gen-s4b" source="gen-s4bxdx" target="gen-s4bxb3" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="Có"><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxe5" edge="1" parent="gen-s4b" source="gen-s4bxb3" target="gen-s4bxb4" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxe6" edge="1" parent="gen-s4b" source="gen-s4bxb4" target="gen-s4bxb5" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxe7" edge="1" parent="gen-s4b" source="gen-s4bxb5" target="gen-s4bxres" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxtt" parent="gen-s4b" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Ví dụ thật: phần Reading của template chuẩn&lt;/b&gt; (khung 1380–1800 s, giữa 1590, nửa rộng 210; năm dạng: Dropdown 5–6 ×120, MC Multiple 2–3 ×90, Re-order 2–3 ×120, Drag and Drop 4–5 ×120, MC Single 2–3 ×90)" vertex="1"><mxGeometry height="70" width="1040" x="30" y="1060" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxth0" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Tổ hợp" vertex="1"><mxGeometry height="30" width="330" x="30" y="1150" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxth1" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Tổng (s)" vertex="1"><mxGeometry height="30" width="90" x="365" y="1150" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxth2" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="exp(−2d²)" vertex="1"><mxGeometry height="30" width="110" x="460" y="1150" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxth3" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Số tổ hợp cùng tổng" vertex="1"><mxGeometry height="30" width="150" x="575" y="1150" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxth4" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Trọng số" vertex="1"><mxGeometry height="30" width="110" x="730" y="1150" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxth5" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Xác suất" vertex="1"><mxGeometry height="30" width="120" x="845" y="1150" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt0_0" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Toàn tối thiểu" vertex="1"><mxGeometry height="30" width="330" x="30" y="1184" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt0_1" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="1680" vertex="1"><mxGeometry height="30" width="90" x="365" y="1184" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt0_2" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,69" vertex="1"><mxGeometry height="30" width="110" x="460" y="1184" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt0_3" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="1" vertex="1"><mxGeometry height="30" width="150" x="575" y="1184" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt0_4" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,69" vertex="1"><mxGeometry height="30" width="110" x="730" y="1184" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt0_5" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="65,5%" vertex="1"><mxGeometry height="30" width="120" x="845" y="1184" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt1_0" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Thêm 1 câu MC Multiple" vertex="1"><mxGeometry height="30" width="330" x="30" y="1216" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt1_1" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="1770" vertex="1"><mxGeometry height="30" width="90" x="365" y="1216" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt1_2" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,23" vertex="1"><mxGeometry height="30" width="110" x="460" y="1216" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt1_3" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="2" vertex="1"><mxGeometry height="30" width="150" x="575" y="1216" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt1_4" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,115" vertex="1"><mxGeometry height="30" width="110" x="730" y="1216" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt1_5" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="10,9%" vertex="1"><mxGeometry height="30" width="120" x="845" y="1216" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt2_0" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Thêm 1 câu MC Single" vertex="1"><mxGeometry height="30" width="330" x="30" y="1248" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt2_1" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="1770" vertex="1"><mxGeometry height="30" width="90" x="365" y="1248" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt2_2" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,23" vertex="1"><mxGeometry height="30" width="110" x="460" y="1248" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt2_3" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="2" vertex="1"><mxGeometry height="30" width="150" x="575" y="1248" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt2_4" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,115" vertex="1"><mxGeometry height="30" width="110" x="730" y="1248" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt2_5" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="10,9%" vertex="1"><mxGeometry height="30" width="120" x="845" y="1248" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt3_0" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Thêm 1 câu Dropdown" vertex="1"><mxGeometry height="30" width="330" x="30" y="1280" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt3_1" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="1800" vertex="1"><mxGeometry height="30" width="90" x="365" y="1280" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt3_2" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,135" vertex="1"><mxGeometry height="30" width="110" x="460" y="1280" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt3_3" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="3" vertex="1"><mxGeometry height="30" width="150" x="575" y="1280" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt3_4" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,045" vertex="1"><mxGeometry height="30" width="110" x="730" y="1280" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt3_5" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="4,3%" vertex="1"><mxGeometry height="30" width="120" x="845" y="1280" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt4_0" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Thêm 1 câu Re-order" vertex="1"><mxGeometry height="30" width="330" x="30" y="1312" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt4_1" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="1800" vertex="1"><mxGeometry height="30" width="90" x="365" y="1312" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt4_2" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,135" vertex="1"><mxGeometry height="30" width="110" x="460" y="1312" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt4_3" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="3" vertex="1"><mxGeometry height="30" width="150" x="575" y="1312" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt4_4" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,045" vertex="1"><mxGeometry height="30" width="110" x="730" y="1312" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt4_5" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="4,3%" vertex="1"><mxGeometry height="30" width="120" x="845" y="1312" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt5_0" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=6;spacingRight=4;fontSize=11;" value="Thêm 1 câu Drag and Drop" vertex="1"><mxGeometry height="30" width="330" x="30" y="1344" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt5_1" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="1800" vertex="1"><mxGeometry height="30" width="90" x="365" y="1344" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt5_2" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,135" vertex="1"><mxGeometry height="30" width="110" x="460" y="1344" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt5_3" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="3" vertex="1"><mxGeometry height="30" width="150" x="575" y="1344" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt5_4" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="0,045" vertex="1"><mxGeometry height="30" width="110" x="730" y="1344" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxt5_5" parent="gen-s4b" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="4,3%" vertex="1"><mxGeometry height="30" width="120" x="845" y="1344" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxrun" parent="gen-s4b" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Đã chạy code thật&lt;/b&gt;: &lt;font face=&quot;Courier New&quot;&gt;PartCombos&lt;/font&gt; cho đúng 6 tổ hợp, trùng phép tính tay. Chạy planner đầy đủ trên 20.000 seed, tổng Reading rơi vào 1680 s: &lt;b&gt;65,94%&lt;/b&gt;, 1770 s: &lt;b&gt;21,68%&lt;/b&gt; (lý thuyết 21,74%), 1800 s: &lt;b&gt;12,39%&lt;/b&gt; (lý thuyết 12,78%). Độ lệch 0,48 / 0,06 / 0,39 điểm % đều nhỏ hơn 2 lần sai số chuẩn (≈ 0,34 / 0,29 / 0,24), có thể chỉ là nhiễu lấy mẫu; chưa đủ căn cứ kết luận do trần thời gian hay luật toàn min/max." vertex="1"><mxGeometry height="90" width="1040" x="30" y="1396" as="geometry"/></mxCell>
+                <mxCell id="gen-s4bxfr" parent="gen-s4b" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Khi khung không khớp template&lt;/b&gt;: khung rộng (23–30 phút) → nhiều tổ hợp, random theo trọng số. Khung chạm đúng mức tối thiểu → chỉ còn 1 tổ hợp (toàn min). Khung thấp hơn mức tối thiểu → không tổ hợp nào lọt → quay về &lt;b&gt;Cách A&lt;/b&gt;, đề vẫn được tạo và có thể &lt;b&gt;vượt khung&lt;/b&gt; mà không có lỗi nào hiện ra." vertex="1"><mxGeometry height="90" width="1040" x="30" y="1506" as="geometry"/></mxCell>
+                <mxCell id="gen-s5" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 5: Kiểm tra ngân hàng đủ câu" vertex="1">
+                    <mxGeometry height="400" width="1100" x="1120" y="10700" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-resx-s5" parent="gen-s5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Kết quả của Bước 5&lt;/b&gt;: không tạo dữ liệu mới. Kho đủ → giữ nguyên danh sách &lt;font face=&quot;Courier New&quot;&gt;n&lt;/font&gt; của Bước 4 để sang Bước 6. Kho thiếu → &lt;font face=&quot;Courier New&quot;&gt;InsufficientQuestionBankException&lt;/font&gt; (từng dạng thiếu: cần/có), không ra đề." vertex="1"><mxGeometry height="80" width="1040" x="30" y="300" as="geometry"/></mxCell>
+                <mxCell id="gen-s5a" parent="gen-s5" style="rounded=0;whiteSpace=wrap;html=1;" value="Với mỗi dạng: đếm số câu &lt;b&gt;đã duyệt&lt;/b&gt; trong kho, so với số câu vừa chọn ở bước 4" vertex="1">
+                    <mxGeometry height="80" width="280" x="40" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s5d" parent="gen-s5" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Kho đủ câu?" vertex="1">
+                    <mxGeometry height="110" width="150" x="380" y="45" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s5n" parent="gen-s5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font face=&quot;Courier New&quot;&gt;InsufficientQuestionBankException&lt;/font&gt; kèm danh sách dạng thiếu (cần bao nhiêu, có bao nhiêu) → &lt;b&gt;không ra đề&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="90" width="330" x="600" y="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s5b" parent="gen-s5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Bước 4 &lt;b&gt;không xét số câu trong kho&lt;/b&gt;, chỉ xét thời gian. Kho thiếu thì báo lỗi ở đây, không lập lại kế hoạch với số câu ít hơn. Preflight đã kiểm trước theo &lt;font face=&quot;Courier New&quot;&gt;maxCount&lt;/font&gt; để giảm khả năng gặp lỗi này." vertex="1">
+                    <mxGeometry height="80" width="700" x="40" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s5e1" edge="1" parent="gen-s5" source="gen-s5a" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s5d" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s5e2" edge="1" parent="gen-s5" source="gen-s5d" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s5n" value="Không">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 6: Bốc câu cụ thể (dùng seed)" vertex="1">
+                    <mxGeometry height="960" width="1100" x="1120" y="11160" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-resx-s6" parent="gen-s6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Kết quả của Bước 6&lt;/b&gt;: danh sách &lt;font face=&quot;Courier New&quot;&gt;PickedItem&lt;/font&gt; &lt;b&gt;có thứ tự&lt;/b&gt;, mỗi phần tử là một câu hỏi cụ thể (&lt;font face=&quot;Courier New&quot;&gt;questionPublicId&lt;/font&gt;), đủ &lt;font face=&quot;Courier New&quot;&gt;n&lt;/font&gt; câu cho từng dạng. Báo cáo của đề được bổ sung: báo cáo CEFR (chỉ tiêu, thực tế, &lt;font face=&quot;Courier New&quot;&gt;fallbacks&lt;/font&gt;) và số câu lặp so với các đề trước." vertex="1"><mxGeometry height="80" width="1040" x="30" y="860" as="geometry"/></mxCell>
+                <mxCell id="gen-s6a" parent="gen-s6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;6.1 Ưu tiên câu chưa dùng&lt;/b&gt; (nếu host bật), làm trước khi xáo: &lt;font face=&quot;Courier New&quot;&gt;fresh&lt;/font&gt; = pool bỏ câu trung tâm đã dùng ở đề trước. &lt;font face=&quot;Courier New&quot;&gt;fresh&lt;/font&gt; đủ số cần thì dùng &lt;font face=&quot;Courier New&quot;&gt;fresh&lt;/font&gt;, không đủ thì lấy lại &lt;b&gt;toàn bộ&lt;/b&gt; pool (ưu tiên mềm)." vertex="1">
+                    <mxGeometry height="100" width="440" x="330" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6d" parent="gen-s6" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Có tỉ lệ CEFR?" vertex="1">
+                    <mxGeometry height="110" width="150" x="475" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6l" parent="gen-s6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;6.2 Không có CEFR&lt;/b&gt;&lt;br&gt;&lt;font face=&quot;Courier New&quot;&gt;Collections.shuffle(candidates, new Random(seed ^ taskTypeKey.hashCode() ^ section.name().hashCode()))&lt;/font&gt;&lt;br&gt;Lấy N câu đầu, bỏ qua câu đã có trong đề." vertex="1">
+                    <mxGeometry height="120" width="380" x="40" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6r1" parent="gen-s6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;b&gt;6.3 StratifiedQuestionPicker&lt;/b&gt;&lt;br&gt;(a) Chia chỉ tiêu theo &lt;b&gt;kỹ năng&lt;/b&gt; bằng largest remainder (không random): phần nguyên = floor(tổng × % / 100); câu còn thiếu giao cho mức có phần lẻ lớn nhất, hoà thì mức thấp hơn." vertex="1">
+                    <mxGeometry height="120" width="520" x="520" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6r2" parent="gen-s6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="(b) Xáo câu trong từng mức của từng dạng:&lt;br&gt;&lt;font face=&quot;Courier New&quot;&gt;Seeds.random(seed ^ taskType.hashCode() ^ (level.ordinal() * 31L))&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="80" width="520" x="520" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6r3" parent="gen-s6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="(c) Lấy từng câu một: chọn mức &lt;b&gt;còn nhiều chỉ tiêu nhất&lt;/b&gt; mà dạng đó còn câu; hai mức bằng nhau thì thứ tự theo &lt;font face=&quot;Courier New&quot;&gt;seed ^ skill.hashCode()&lt;/font&gt;, rồi trừ 1 chỉ tiêu." vertex="1">
+                    <mxGeometry height="90" width="520" x="520" y="620" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6r4" parent="gen-s6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="(d) Mức cần mà dạng hết câu: lấy mức &lt;b&gt;gần nhất&lt;/b&gt; còn câu (cách đều thì lấy mức thấp hơn), không xuống dưới B1 nếu tỉ lệ chỉ gồm B1–C2. Ghi vào báo cáo (&lt;font face=&quot;Courier New&quot;&gt;fallbacks&lt;/font&gt;)." vertex="1">
+                    <mxGeometry height="90" width="520" x="520" y="740" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6ex" parent="gen-s6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Ví dụ largest remainder&lt;/b&gt; (số giả định): Reading 7 câu, B1 30% / B2 50% / C1 20%.&lt;br&gt;7 × % = 2,1 / 3,5 / 1,4 → phần nguyên 2 / 3 / 1 (tổng 6), còn thiếu 1 câu → giao cho B2 (phần lẻ 50).&lt;br&gt;Chỉ tiêu: &lt;b&gt;2 / 4 / 1&lt;/b&gt;, tổng đúng bằng 7." vertex="1">
+                    <mxGeometry height="170" width="440" x="40" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6e1" edge="1" parent="gen-s6" source="gen-s6a" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s6d" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6e2" edge="1" parent="gen-s6" source="gen-s6d" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" target="gen-s6l" value="Không">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6e3" edge="1" parent="gen-s6" source="gen-s6d" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="gen-s6r1" value="Có">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6e4" edge="1" parent="gen-s6" source="gen-s6r1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s6r2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6e5" edge="1" parent="gen-s6" source="gen-s6r2" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s6r3" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s6e6" edge="1" parent="gen-s6" source="gen-s6r3" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s6r4" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s7" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=23;" value="Bước 7: Lưu đề" vertex="1">
+                    <mxGeometry height="400" width="1100" x="1120" y="12180" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-resx-s7" parent="gen-s7" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;align=left;spacingLeft=8;spacingRight=6;" value="&lt;b&gt;Kết quả của Bước 7 (kết quả cuối của cả quy trình)&lt;/b&gt;: một đề đã đóng băng gắn với session (câu có &lt;font face=&quot;Courier New&quot;&gt;orderIndex&lt;/font&gt;, seed, phiên bản thuật toán, &lt;font face=&quot;Courier New&quot;&gt;publicId:version&lt;/font&gt; của template, báo cáo cách chọn). Session ở trạng thái READY; gọi tạo đề lại chỉ trả lại đề này." vertex="1"><mxGeometry height="80" width="1040" x="30" y="300" as="geometry"/></mxCell>
+                <mxCell id="gen-s7a" parent="gen-s7" style="rounded=0;whiteSpace=wrap;html=1;" value="Mỗi câu nhận &lt;font face=&quot;Courier New&quot;&gt;orderIndex&lt;/font&gt; tăng dần theo thứ tự của bước 3 (&lt;b&gt;không xáo thứ tự&lt;/b&gt;)" vertex="1">
+                    <mxGeometry height="80" width="290" x="40" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s7b" parent="gen-s7" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Lưu &lt;b&gt;snapshot đóng băng&lt;/b&gt; kèm: seed, phiên bản thuật toán, tham chiếu template (&lt;font face=&quot;Courier New&quot;&gt;publicId:version&lt;/font&gt;), báo cáo cách chọn" vertex="1">
+                    <mxGeometry height="80" width="340" x="390" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s7c" parent="gen-s7" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Session chuyển sang &lt;b&gt;READY&lt;/b&gt;. Mọi thí sinh làm chung đề này." vertex="1">
+                    <mxGeometry height="80" width="260" x="790" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s7n" parent="gen-s7" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;fontSize=11;align=center;" value="Báo cáo cách chọn gồm: số câu mỗi dạng, chỉ tiêu CEFR và thực tế, các lần lấy mức thay thế, số câu lặp, và lý do nếu cách B không lập được kế hoạch. Cùng seed chỉ ra cùng đề khi ngân hàng câu, template và lịch sử câu đã dùng không đổi." vertex="1">
+                    <mxGeometry height="90" width="1010" x="40" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s7e1" edge="1" parent="gen-s7" source="gen-s7a" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s7b" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-s7e2" edge="1" parent="gen-s7" source="gen-s7b" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gen-s7c" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-l0" edge="1" parent="1" source="gen0-pf" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-l1" edge="1" parent="1" source="gen-s1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-l2" edge="1" parent="1" source="gen-s2" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s3" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-l3" edge="1" parent="1" source="gen-s3" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s4" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-l4" edge="1" parent="1" source="gen-s4b" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s5" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-l5" edge="1" parent="1" source="gen-s5" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s6" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen-l6" edge="1" parent="1" source="gen-s6" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen-s7" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gen0-l00" edge="1" parent="1" source="6RgbmhkFBkf6K74Mzu0l-5" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="gen0-pf" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            <mxCell id="gen-l4a" edge="1" parent="1" source="gen-s4" target="gen-s4a" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+                <mxCell id="gen-l4b" edge="1" parent="1" source="gen-s4a" target="gen-s4b" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;dashed=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
