@@ -59,7 +59,7 @@ Thang và gate theo PTE Academic Test Taker Score Guide (bản 2026, tr. 15–44
 Công thức điểm câu nằm trong **phiên bản rubric** (cùng với thang và gate), nên đổi công thức đi qua quy trình soạn → duyệt → kích hoạt như mọi thay đổi rubric khác.
 
 - Khối dùng được: `[tiêu chí: đạt]`, `[tiêu chí: tối đa]`, `+ − × ÷`, `( )`, số. Không có Σ. Cổng và làm tròn nằm ngoài công thức.
-- Kiểu làm tròn: làm tròn gần nhất (HALF_UP, mặc định), làm tròn chẵn (HALF_EVEN), làm tròn xuống (FLOOR), làm tròn lên (CEILING).
+- Kiểu làm tròn (dùng chung với công thức điểm kỹ năng): làm tròn nửa lên (HALF_UP, mặc định: 2,5 → 3) và làm tròn nửa xuống (HALF_DOWN: 2,5 → 2). Hai kiểu chỉ khác nhau khi phần lẻ đúng bằng 0,5.
 - Công thức riêng được thử trên các tổ hợp điểm của dạng bài trước khi lưu. Bị chặn lưu khi:
 
 | Mã lỗi | Khi nào |
