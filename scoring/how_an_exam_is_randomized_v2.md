@@ -811,3 +811,48 @@ Kèm báo cáo CEFR (chỉ tiêu, thực tế, 72 fallback) và số câu lặp 
 | 5 | Số câu từng dạng | Kho đủ |
 | 6 | Số câu từng dạng + seed | 72 câu cụ thể; kho chưa gắn mức CEFR nên toàn bộ lấy từ nhóm chưa gắn mức |
 | 7 | 72 câu | Đề READY, `orderIndex` 0 đến 71 |
+
+---
+
+## Câu hỏi thường gặp khi bảo vệ
+
+### 1. Tổng đề là 8566 giây, vượt trần 8100. Vậy trần có tác dụng gì?
+
+Trần là **trần mềm**. Thuật toán thử lọc các cách ghép theo trần trước. Với template chuẩn, tổng nhỏ nhất của một cách ghép là 4562 + 1680 + 2070 = 8312 giây, đã lớn hơn 8100. Vì vậy không cách nào dưới trần, và hệ thống chủ động bỏ trần thay vì báo lỗi. Kết quả được ghi `totalCeilingMet = false` để truy vết.
+
+Theo chú thích trong code, nguyên nhân là thời gian "tối đa N phút" của từng dạng câu được lưu ở cận trên. Tổng cộng trên giấy vì thế vượt trần, dù thời gian làm thật có thể thấp hơn.
+
+Dù bỏ trần, đề vẫn bị chặn bởi khung của từng phần (Speaking & Writing 4560 đến 5040, Reading 1380 đến 1800, Listening 1860 đến 2340). Tổng tối đa có thể ra là 5040 + 1800 + 2340 = 9180 giây.
+
+**Đã đối chiếu với trang chính thức của Pearson** (pearsonpte.com, mục Test format, đọc ngày 18/12/2026):
+
+| Điều cần kiểm | Pearson ghi | Khớp với hệ thống? |
+|---|---|---|
+| Thời lượng ba phần | Speaking & Writing 76 đến 84 phút; Reading 23 đến 30 phút; Listening 31 đến 39 phút (đều là khoảng, không phải "tối đa") | **Khớp**: 4560 đến 5040, 1380 đến 1800, 1860 đến 2340 giây |
+| Summarize Written Text / Essay / Summarize Spoken Text | 10 phút / 20 phút / 10 phút (đây là thời gian giới hạn cho phép) | **Khớp** với 600 / 1200 / 600 giây trong template. Đây đúng là cận trên, người thi thường dùng ít hơn, nên giải thích "lưu cận trên" của code là hợp lý |
+| Thời gian từng câu Reading và Listening | Pearson ghi "Not applicable", không đưa số cho từng dạng | **Không có nguồn Pearson** cho các con số 90 và 120 giây của template; đây là ước lượng của hệ thống |
+| Tổng thời lượng cả bài | Pearson không nêu tổng. Cộng ba khoảng ra khoảng 130 đến 153 phút (do mình cộng, không phải Pearson công bố) | Trần 8100 giây (135 phút) **không có nguồn Pearson**, nằm trong khoảng cộng được nhưng là lựa chọn của nhóm |
+
+Vì vậy nên nói: "ba khung thời gian lấy đúng theo Pearson; thời gian từng câu Reading/Listening và trần tổng là ước lượng của hệ thống". Không nói trần 8100 hay 90/120 giây là quy định của Pearson.
+
+### 2. Kho chưa gắn mức CEFR thì tỉ lệ CEFR có tác dụng không?
+
+Hiện chưa. Cả 86 câu đạt điều kiện thi đều chưa được gắn mức CEFR. Hệ thống vẫn tính chỉ tiêu theo mức (ví dụ Reading 15 câu ra B1 = 4, B2 = 3, C1 = 4, C2 = 4) và trừ dần trong lúc bốc. Nhưng mỗi lần bốc đều không có câu nào ở mức cần, nên lấy câu chưa gắn mức. Kết quả thực tế toàn bộ là `UNCLASSIFIED`.
+
+Hệ thống **không lỗi** mà chạy theo nhánh dự phòng, và báo cáo ghi rõ 72 lần thay thế. Câu nào được chọn khi đó chỉ phụ thuộc thứ tự xáo theo seed. Muốn tỉ lệ CEFR có tác dụng thì cần gắn mức cho các câu trong kho. Đây là việc dữ liệu, không phải lỗi thuật toán.
+
+**Đã kiểm tra trong code và DB:**
+
+- **Không có chức năng gắn mức CEFR hàng loạt.** Màn sửa câu hỏi có ô chọn mức CEFR, nhưng chỉ sửa **từng câu một**. Các thao tác hàng loạt trong `QuestionController` (`BulkQuestionRequest`) chỉ dành cho gửi duyệt và duyệt, không có thao tác đặt mức CEFR.
+- **Hệ thống có luật bắt buộc nhưng dữ liệu hiện có không qua luật đó.** Khi gửi duyệt hoặc xuất bản một câu thuộc kênh thi mà chưa có mức CEFR, hệ thống báo lỗi (`CEFR_LEVEL_REQUIRED`). Nhưng trong DB, cả 87 câu thuộc kênh thi (86 đã duyệt, 1 nháp) đều chưa có mức CEFR. Mình chưa xác định được vì sao chúng lọt qua luật (có thể do được nạp trực tiếp hoặc luật thêm sau); đây là điểm chưa rõ.
+- **Câu thuộc kênh luyện tập** (195 câu) cũng chưa có mức CEFR, nhưng không bị luật này chặn.
+
+Vì vậy nên nói: "muốn tỉ lệ CEFR có tác dụng thì cần gắn mức cho các câu thi; hiện phải sửa từng câu, chưa có thao tác hàng loạt".
+
+### 3. PERSONAL_INTRODUCTION có được tính vào thời gian không?
+
+Không. Đây là câu hệ thống tự thêm vào đầu phần Speaking với đúng 1 câu, không nằm trong 22 dòng của template. Cách B chỉ lập kế hoạch thời gian cho 22 dòng đó, nên câu này không tham gia. Đề thật vì vậy luôn có thêm 1 câu này ngoài thời gian đã tính. Trong lần chạy, 72 câu gồm cả câu này.
+
+### 4. Vì sao cách ghép được chọn chỉ có xác suất 0,0612%?
+
+Vì có 20.394 cách ghép nên mỗi cách chỉ chiếm phần rất nhỏ trên thanh trọng số (0,126340 / 206,510495). Đó là tính chất của việc có nhiều lựa chọn, không phải cách ghép đó kém. Tính ba tầng cho thấy: tổ hợp Speaking & Writing được chọn có xác suất 1,58% trong phần của nó, Reading 65,46%, Listening 5,90%.
