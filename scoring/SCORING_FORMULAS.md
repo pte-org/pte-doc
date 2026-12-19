@@ -108,7 +108,7 @@ Thang tiêu chí, cổng, mô tả mức và công thức điểm câu lấy t�
 2. **Template**: kỳ thi sinh đề trước khi có ghim theo kỳ thi thì dùng `exam_definitions.rubric_version_public_id` của template. Template tạo mới không còn ghim.
 3. **Bản đang hiệu lực** lúc chấm: khi cả hai đều trống, và với luyện tập.
 
-Kích hoạt phiên bản mới không đổi kỳ thi đã sinh đề. AI, giám khảo và báo cáo cùng đọc theo thứ tự trên. Công thức điểm kỹ năng (mục 2) không ghim: dùng bản đang hiệu lực lúc tính, báo cáo đã phát hành giữ bản đã lưu.
+Kích hoạt phiên bản mới không đổi kỳ thi đã sinh đề. AI, giám khảo và báo cáo cùng đọc theo thứ tự trên. Công thức điểm kỹ năng (mục 2) được ghim cùng lúc: bản đang hiệu lực lúc sinh đề vào `exam_sessions.skill_formula_public_id`. Không có bản đang hiệu lực thì không sinh đề được (`EXAM_SKILL_FORMULA_NOT_ACTIVE`). Điểm tạm của host, phần giải thích điểm và lúc phát hành đều dùng bản đã ghim (`ScoreAggregationService`); kỳ thi sinh đề trước khi có ghim này dùng bản đang hiệu lực lúc tính. Báo cáo đã phát hành giữ bản đã lưu trong snapshot. Luyện tập ghim công thức theo phiên luyện tập.
 
 ### 1.3 Quy đổi Azure sang mức Pearson 0–5 (bảng phiên bản 1)
 
