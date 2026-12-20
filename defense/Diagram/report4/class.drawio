@@ -2929,7 +2929,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-095" name="FE-20 AI Study Chat | Figure 3.20.1.1 - Class diagram: Send a study-chat message">
-        <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3900" dy="1354" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3011,7 +3011,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-097" name="FE-21 Support Tickets, Announcements and Notifications | Figure 3.21.1.1 - Class diagram: Host raises a support ticket and the platform team replies">
-        <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3779" dy="1307" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3075,7 +3075,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe11" name="FE-22 Audit Log | Figure 3.22.1.1 - Class diagram: Audit Log">
-        <mxGraphModel dx="3370" dy="1148" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2442" dy="790" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3148,7 +3148,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe13" name="FE-23 AI Question Generation | Figure 3.23.1.1 - Class diagram: AI Question Generation">
-        <mxGraphModel dx="3370" dy="1148" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="4661" dy="1648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
