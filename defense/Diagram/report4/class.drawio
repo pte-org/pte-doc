@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="35">
     <diagram id="p-012" name="FE-01 Login and Account Management | Figure 3.1.1.1 - Class diagram: Sign in and refresh the token">
-        <mxGraphModel dx="3900" dy="1354" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1425" dy="629" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -32,7 +32,9 @@
                     <mxGeometry height="187" width="290" x="379" y="1057" as="geometry"/>
                 </mxCell>
                 <mxCell id="K8UUH_MQNIRz1x3XNRK6-10" edge="1" parent="1" source="K8UUH_MQNIRz1x3XNRK6-2" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;" target="K8UUH_MQNIRz1x3XNRK6-3" value="login / refresh / logout">
-                    <mxGeometry relative="1" y="-92" as="geometry"/>
+                    <mxGeometry relative="1" x="-0.0181" y="-3" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
                 </mxCell>
                 <mxCell id="K8UUH_MQNIRz1x3XNRK6-11" edge="1" parent="1" source="K8UUH_MQNIRz1x3XNRK6-3" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;exitX=0.333;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;" target="K8UUH_MQNIRz1x3XNRK6-5" value="authenticates">
                     <mxGeometry relative="1" as="geometry"/>
@@ -60,7 +62,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-015" name="FE-01 Login and Account Management | Figure 3.1.2.1 - Class diagram: Reset a forgotten password">
-        <mxGraphModel dx="4030" dy="1404" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2738" dy="1436" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
