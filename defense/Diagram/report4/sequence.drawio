@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="49">
     <diagram id="p-013" name="FE-01 Login and Account Management | Figure 3.1.1.2a - Sequence diagram: Sign in and refresh the token - Enter username and password">
-        <mxGraphModel dx="2800" dy="683" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2531" dy="683" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -6650,7 +6650,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-044" name="FE-12 Exam Management | Figure 3.12.1.2 - Sequence diagram: Create an Exam">
-        <mxGraphModel dx="1650" dy="548" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1990" pageHeight="2142" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="5529" dy="2307" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1990" pageHeight="2142" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
