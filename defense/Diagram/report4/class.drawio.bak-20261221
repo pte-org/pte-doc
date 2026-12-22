@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="35">
     <diagram id="p-012" name="FE-01 Login and Account Management | Figure 3.1.1.1 - Class diagram: Sign in and refresh the token">
-        <mxGraphModel dx="2731" dy="1333" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2571" dy="1333" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -279,7 +279,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe1" name="FE-04 System Configuration | Figure 3.4.1.1 - Class diagram: System Configuration">
-        <mxGraphModel dx="3367" dy="1697" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1160" dy="467" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -304,7 +304,6 @@
                 <mxCell id="JSTbtyBGd39XDOtS8dT5-7" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«utility»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;GenerationDailyLimitRule&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0;height:8px;&quot;&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+check(changes, stored)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="122" width="330" x="830" y="643" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="JSTbtyBGd39XDOtS8dT5-9" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;AuditLogService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-auditLogRepository: AuditLogRepository&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+record(user, aggregateType, …)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="106" width="309" x="1190" y="643" as="geometry"/>
                 </mxCell>
@@ -327,7 +326,9 @@
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="JSTbtyBGd39XDOtS8dT5-16" edge="1" parent="1" source="JSTbtyBGd39XDOtS8dT5-4" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;exitX=0.6;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;" target="JSTbtyBGd39XDOtS8dT5-7" value="checks daily limit">
-                    <mxGeometry relative="1" y="-65" as="geometry"/>
+                    <mxGeometry relative="1" x="-0.0275" y="-4" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
                 </mxCell>
                 <mxCell id="JSTbtyBGd39XDOtS8dT5-17" edge="1" parent="1" source="JSTbtyBGd39XDOtS8dT5-4" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;" target="JSTbtyBGd39XDOtS8dT5-11" value="loads / saves">
                     <mxGeometry relative="1" x="-0.114" y="5" as="geometry">
@@ -340,7 +341,6 @@
                 <mxCell id="JSTbtyBGd39XDOtS8dT5-19" edge="1" parent="1" source="JSTbtyBGd39XDOtS8dT5-6" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=none;startArrow=diamondThin;startFill=1;startSize=14;rounded=0;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;" target="JSTbtyBGd39XDOtS8dT5-10" value="1 .. *">
                     <mxGeometry relative="1" y="-31" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="JSTbtyBGd39XDOtS8dT5-21" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«utility»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;GenerationConcurrencyRule&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0;height:8px;&quot;&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+check(changes, stored)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="122" width="330" x="1150" y="250" as="geometry"/>
                 </mxCell>
@@ -383,7 +383,6 @@
                 <mxCell id="aZJxMYUmlKhdQ3jnfjpL-7" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«helper»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PlanVersionedStore&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-planRepository: ServicePlanRepository&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-clock: Clock&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+findForUpdate(publicId)&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+requireExpectedVersion(plan, version)&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+requireNoOutstandingCodes(plan)&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+persist(plan)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="171" width="360" x="300" y="775" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="aZJxMYUmlKhdQ3jnfjpL-9" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;AuditLogChangeWriter&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-auditLogRepository: AuditLogRepository&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+recordState(caller, change)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="106" width="309" x="1200" y="775" as="geometry"/>
                 </mxCell>
@@ -418,7 +417,6 @@
                 <mxCell id="aZJxMYUmlKhdQ3jnfjpL-18" edge="1" parent="1" source="aZJxMYUmlKhdQ3jnfjpL-7" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="aZJxMYUmlKhdQ3jnfjpL-10" value="uses">
                     <mxGeometry relative="1" y="-12" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 3 đường nét đứt: checks permission, validates / applies, ServicePlanRepository → ServicePlan.&lt;br&gt;• PlatformOperationPolicy, PlanDefinitionRules: &lt;&lt;utility&gt;&gt;; PlanVersionedStore: &lt;&lt;helper&gt;&gt;.&lt;br&gt;• Nhãn: lists / finds, creates / uses.&lt;br&gt;• AuditLogChangeWriter: «component» → «service» (code là @Service).&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
                     <mxGeometry height="153" width="440" x="1609" y="10" as="geometry"/>
                 </mxCell>
@@ -426,7 +424,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe5" name="FE-06 Organization (Tenant) Account Management | Figure 3.6.1.1 - Class diagram: Organization (Tenant) Account Management">
-        <mxGraphModel dx="1324" dy="528" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1684" dy="549" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -536,13 +534,13 @@
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 6 đường tới Organization: nét đứt.&lt;br&gt;• QuotaGrant: &lt;&lt;embeddable&gt;&gt;; OrganizationSuspension: &lt;&lt;helper&gt;&gt;.&lt;br&gt;• Đường &quot;audit&quot;: từ OrganizationService và TenantSuspensionExpirationService tới AuditLogService." vertex="1">
-                    <mxGeometry height="119" width="440" x="3110" y="79" as="geometry"/>
+                    <mxGeometry height="119" width="440" x="3150" y="79" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-022" name="FE-07 Global Question Bank Management | Figure 3.7.1.1 - Class diagram: Author a question and send it for approval">
-        <mxGraphModel dx="2219" dy="812" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3964" dy="1354" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -616,12 +614,8 @@
                 <mxCell id="VAhPo2KGoWrvk9Z41sLH-21" edge="1" parent="1" source="VAhPo2KGoWrvk9Z41sLH-4" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="VAhPo2KGoWrvk9Z41sLH-11" value="validate">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="VAhPo2KGoWrvk9Z41sLH-22" edge="1" parent="1" source="VAhPo2KGoWrvk9Z41sLH-7" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="VAhPo2KGoWrvk9Z41sLH-9" value="canModifyDraft">
-                    <mxGeometry relative="1" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="250" y="850"/>
-                        </Array>
-                    </mxGeometry>
+                <mxCell id="VAhPo2KGoWrvk9Z41sLH-22" edge="1" parent="1" source="VAhPo2KGoWrvk9Z41sLH-7" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.953;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="VAhPo2KGoWrvk9Z41sLH-9" value="canModifyDraft">
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="VAhPo2KGoWrvk9Z41sLH-23" edge="1" parent="1" source="VAhPo2KGoWrvk9Z41sLH-7" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="VAhPo2KGoWrvk9Z41sLH-10" value="validate">
                     <mxGeometry relative="1" x="0.009" y="-7" as="geometry">
@@ -1362,7 +1356,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-047" name="FE-13 Online Exam Taking | Figure 3.13.1.1 - Class diagram: Take the Exam">
-        <mxGraphModel dx="2090" dy="653" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2615" dy="948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1537,14 +1531,11 @@
                 <mxCell id="OZEpJb6taH1VngxrtQFd-50" parent="1" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" value="1..*" vertex="1">
                     <mxGeometry height="18" width="36" x="124" y="762" as="geometry"/>
                 </mxCell>
-                <mxCell id="OZEpJb6taH1VngxrtQFd-51" edge="1" parent="1" source="OZEpJb6taH1VngxrtQFd-23" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;exitX=1;exitY=0.345;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.246;entryDx=0;entryDy=0;entryPerimeter=0;" target="OZEpJb6taH1VngxrtQFd-27" value="">
-                    <mxGeometry relative="1" as="geometry"/>
-                </mxCell>
                 <mxCell id="OZEpJb6taH1VngxrtQFd-52" parent="1" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" value="1" vertex="1">
-                    <mxGeometry height="18" width="36" x="508" y="738" as="geometry"/>
+                    <mxGeometry height="18" width="36" x="520" y="762" as="geometry"/>
                 </mxCell>
                 <mxCell id="OZEpJb6taH1VngxrtQFd-53" parent="1" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" value="0..*" vertex="1">
-                    <mxGeometry height="18" width="36" x="1408" y="738" as="geometry"/>
+                    <mxGeometry height="18" width="36" x="1400" y="762" as="geometry"/>
                 </mxCell>
                 <mxCell id="OZEpJb6taH1VngxrtQFd-54" edge="1" parent="1" source="OZEpJb6taH1VngxrtQFd-27" style="startArrow=diamondThin;startFill=1;startSize=18;endArrow=none;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="OZEpJb6taH1VngxrtQFd-31" value="">
                     <mxGeometry relative="1" as="geometry"/>
@@ -1555,7 +1546,7 @@
                 <mxCell id="OZEpJb6taH1VngxrtQFd-56" parent="1" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" value="0..*" vertex="1">
                     <mxGeometry height="18" width="36" x="1628" y="1016" as="geometry"/>
                 </mxCell>
-                <mxCell id="OZEpJb6taH1VngxrtQFd-57" edge="1" parent="1" source="OZEpJb6taH1VngxrtQFd-27" style="endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=8 5;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;exitX=1;exitY=0.161;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.38;entryDx=0;entryDy=0;entryPerimeter=0;" target="OZEpJb6taH1VngxrtQFd-33" value="«use»">
+                <mxCell id="OZEpJb6taH1VngxrtQFd-57" edge="1" parent="1" source="OZEpJb6taH1VngxrtQFd-27" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;exitX=1;exitY=0.161;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.38;entryDx=0;entryDy=0;entryPerimeter=0;" target="OZEpJb6taH1VngxrtQFd-33" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="f13c-srr" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="«dto»&lt;br&gt;SessionResolveResponse" vertex="1">
@@ -1588,7 +1579,13 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ExamRegistration → ExamSession: composition → directed association.&lt;br&gt;• Sửa field của SessionService và AttemptLifecycleService cho khớp code.&lt;br&gt;• Đường &quot;saves&quot; tới AttemptAnswer: nét đứt." vertex="1">
-                    <mxGeometry height="119" width="440" x="2420" y="130" as="geometry"/>
+                    <mxGeometry height="119" width="440" x="2430" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="hd1Vms_rPwBpCf8nKEKg-2" edge="1" parent="1" source="OZEpJb6taH1VngxrtQFd-23" style="startArrow=open;startFill=0;startSize=10;endArrow=none;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.001;entryY=0.295;entryDx=0;entryDy=0;entryPerimeter=0;" target="OZEpJb6taH1VngxrtQFd-28" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="940" y="850" as="sourcePoint"/>
+                        <mxPoint x="860" y="850" as="targetPoint"/>
+                    </mxGeometry>
                 </mxCell>
             </root>
         </mxGraphModel>
@@ -1819,7 +1816,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-049" name="FE-14 Exam Proctoring | Figure 3.14.1.1 - Class diagram: Take Student Attendance">
-        <mxGraphModel dx="2513" dy="972" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" math="0" shadow="0">
+        <mxGraphModel dx="1846" dy="790" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1886,7 +1883,7 @@
                 <mxCell id="t-e9" edge="1" parent="1" source="t-ses" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;rounded=0;edgeStyle=none;exitX=0.85;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.4;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="t-er" value="saves">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="t-e10" edge="1" parent="1" source="t-er" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;rounded=0;edgeStyle=none;dashed=1;dashPattern=8 5;exitX=0.6;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="t-enum" value="«use»">
+                <mxCell id="t-e10" edge="1" parent="1" source="t-er" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;rounded=0;edgeStyle=none;exitX=0.6;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="t-enum" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 4 đường tới entity: nét đứt.&lt;br&gt;• Sửa field SessionService (-attendance, -sessionLifecycleService) và AttemptService.&lt;br&gt;• RecordAttendanceRequest: thêm -requestPublicId." vertex="1">
@@ -1979,12 +1976,12 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-053" name="FE-14 Exam Proctoring | Figure 3.14.3.1 - Class diagram: Handle Incidents">
-        <mxGraphModel dx="1209" dy="691" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1846" dy="790" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
                 <mxCell id="k-frame" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=385;height=28;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontFamily=Arial;fontSize=13;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="&lt;b&gt;class&lt;/b&gt; Handle Incidents" vertex="1">
-                    <mxGeometry height="1070" width="1520" x="40" y="20" as="geometry"/>
+                    <mxGeometry height="1080" width="1520" x="40" y="20" as="geometry"/>
                 </mxCell>
                 <mxCell id="h-req" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«dto»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;UpdateIncidentStatusRequest&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-status: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-notes: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-receiverRole: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-resolutionSummary: String&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;" vertex="1">
                     <mxGeometry height="149" width="320" x="190" y="90" as="geometry"/>
@@ -2002,10 +1999,10 @@
                     <mxGeometry height="115" width="400" x="80" y="700" as="geometry"/>
                 </mxCell>
                 <mxCell id="h-ses" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;SessionService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-sessionLifecycleService: SessionLifecycleService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+verifyHostAccess(sessionId, tenantId)&lt;/p&gt;" vertex="1">
-                    <mxGeometry height="98" width="360" x="640" y="760" as="geometry"/>
+                    <mxGeometry height="98" width="360" x="640" y="790" as="geometry"/>
                 </mxCell>
                 <mxCell id="h-es" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«entity»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;ExamSession&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-publicId: UUID&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-tenantId: UUID&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;" vertex="1">
-                    <mxGeometry height="115" width="240" x="700" y="940" as="geometry"/>
+                    <mxGeometry height="115" width="240" x="700" y="960" as="geometry"/>
                 </mxCell>
                 <mxCell id="h-inc" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«entity»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;ExamIncident&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-publicId: UUID&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-sessionPublicId: UUID&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-studentPublicId: UUID&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-title: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-severity: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-status: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-currentOwnerRole: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-resolutionSummary: String&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;" vertex="1">
                     <mxGeometry height="217" width="320" x="1150" y="780" as="geometry"/>
@@ -2028,7 +2025,7 @@
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="h-pol" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«component»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;ExamIncidentAccessPolicy&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-sessionService: SessionService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+authorize(sessionId, caller): IncidentAccessContext&lt;/p&gt;" vertex="1">
-                    <mxGeometry height="98" width="440" x="600" y="590" as="geometry"/>
+                    <mxGeometry height="98" width="440" x="600" y="630" as="geometry"/>
                 </mxCell>
                 <mxCell id="h-e8" edge="1" parent="1" source="h-pol" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;rounded=0;edgeStyle=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="h-ses" value="checks the Host Admin&#39;s access">
                     <mxGeometry relative="1" as="geometry"/>
@@ -2289,12 +2286,12 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-057" name="FE-16 Automated AI Scoring | Figure 3.16.1.1 - Class diagram: AI Scoring">
-        <mxGraphModel dx="1688" dy="737" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="4092" dy="1579" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="p-057-frame" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=385;height=28;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontFamily=Arial;fontSize=13;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="&lt;b&gt;class&lt;/b&gt; AI Scoring" vertex="1">
-                    <mxGeometry height="1230" width="3010" x="-80" y="10" as="geometry"/>
+                <mxCell id="p-057-frame" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=385;height=28;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontFamily=Arial;fontSize=13;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="&lt;b&gt;s&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="1230" width="3090" x="-80" y="10" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-ctl" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="«controller»&lt;br&gt;ScoringCommandController" vertex="1">
                     <mxGeometry height="119" width="440" x="950" y="60" as="geometry"/>
@@ -2357,7 +2354,7 @@
                     <mxGeometry height="42" width="520" y="150" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-ss" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="«service»&lt;br&gt;SessionService" vertex="1">
-                    <mxGeometry height="132" width="460" x="910" y="740" as="geometry"/>
+                    <mxGeometry height="132" width="460" x="940" y="740" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-ss-attrs" parent="a-ss" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- sessionLifecycleService: SessionLifecycleService" vertex="1">
                     <mxGeometry height="27" width="460" y="40" as="geometry"/>
@@ -2381,7 +2378,7 @@
                     <mxGeometry height="42" width="400" y="75" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-sc" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="«interface»&lt;br&gt;AiAnswerScorer" vertex="1">
-                    <mxGeometry height="100" width="380" x="2050" y="370" as="geometry"/>
+                    <mxGeometry height="100" width="380" x="2160" y="275" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-sc-attrs" parent="a-sc" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
                     <mxGeometry height="10" width="380" y="40" as="geometry"/>
@@ -2393,7 +2390,7 @@
                     <mxGeometry height="42" width="380" y="58" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-sp" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="«interface»&lt;br&gt;SpeechScoringClient" vertex="1">
-                    <mxGeometry height="85" width="380" x="2050" y="543.5" as="geometry"/>
+                    <mxGeometry height="85" width="380" x="2160" y="448.5" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-sp-attrs" parent="a-sp" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
                     <mxGeometry height="10" width="380" y="40" as="geometry"/>
@@ -2405,7 +2402,7 @@
                     <mxGeometry height="27" width="380" y="58" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-es" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="«interface»&lt;br&gt;EssayScoringClient" vertex="1">
-                    <mxGeometry height="85" width="380" x="2050" y="702" as="geometry"/>
+                    <mxGeometry height="85" width="380" x="2160" y="607" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-es-attrs" parent="a-es" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
                     <mxGeometry height="10" width="380" y="40" as="geometry"/>
@@ -2417,7 +2414,7 @@
                     <mxGeometry height="27" width="380" y="58" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-res" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="«dto»&lt;br&gt;AiScoreResult" vertex="1">
-                    <mxGeometry height="160" width="300" x="2570" y="506" as="geometry"/>
+                    <mxGeometry height="160" width="300" x="2680" y="411" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-res-attrs" parent="a-res" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- rawScore: int&lt;br&gt;- subScores: Map&amp;lt;String, Integer&amp;gt;&lt;br&gt;- feedback: String&lt;br&gt;- provider: String&lt;br&gt;- model: String&lt;br&gt;- transcript: String" vertex="1">
                     <mxGeometry height="102" width="300" y="40" as="geometry"/>
@@ -2475,12 +2472,8 @@
                         <mxPoint as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="a-e2" edge="1" parent="1" source="a-disp" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;fontStyle=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a-rmq" value="sends the job">
-                    <mxGeometry relative="1" as="geometry">
-                        <Array as="points">
-                            <mxPoint x="130" y="340"/>
-                        </Array>
-                    </mxGeometry>
+                <mxCell id="a-e2" edge="1" parent="1" source="a-disp" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;fontStyle=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a-rmq" value="sends the job">
+                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-e3" edge="1" parent="1" source="a-disp" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;fontStyle=2;dashed=1;dashPattern=8 5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="a-job" value="«create»">
                     <mxGeometry relative="1" x="-0.1356" as="geometry">
@@ -2552,7 +2545,7 @@
                     <mxGeometry height="27" width="470" y="92" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-per" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="«service»&lt;br&gt;AiScoringResultPersistenceService" vertex="1">
-                    <mxGeometry height="153" width="460" x="1520" y="740" as="geometry"/>
+                    <mxGeometry height="153" width="460" x="1520" y="729.5" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-per-attrs" parent="a-per" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- answerRepository: AiEvaluationRepository&lt;br&gt;- gateway: SessionGradingGateway&lt;br&gt;- sessionService: SessionService" vertex="1">
                     <mxGeometry height="61" width="460" y="40" as="geometry"/>
@@ -2564,7 +2557,7 @@
                     <mxGeometry height="44" width="460" y="109" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-rdr" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="«component»&lt;br&gt;AnswerContentReader" vertex="1">
-                    <mxGeometry height="102" width="400" x="2000" y="880" as="geometry"/>
+                    <mxGeometry height="102" width="400" x="2190" y="780.5" as="geometry"/>
                 </mxCell>
                 <mxCell id="a-rdr-attrs" parent="a-rdr" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- attemptService: AttemptService" vertex="1">
                     <mxGeometry height="27" width="400" y="40" as="geometry"/>
@@ -2950,7 +2943,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-087" name="FE-19 Student Self-Practice | Figure 3.19.1.1 - Class diagram: Start a practice session and answer an item">
-        <mxGraphModel dx="2180" dy="1018" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3564" dy="1354" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -2967,7 +2960,7 @@
                     <mxGeometry height="221" width="470" x="555" y="839" as="geometry"/>
                 </mxCell>
                 <mxCell id="k-ent" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PracticeEntitlementService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-identityService: IdentityService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-billingService: BillingService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-tenancyService: TenancyService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-strictEntitlementEnabled: boolean&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-observability: PracticeObservability&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-refreshSeconds: long&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-clock: Clock&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+assertUnlocked(caller, orgId)&lt;/p&gt;" vertex="1">
-                    <mxGeometry height="205" width="295" x="1039.997" y="1120" as="geometry"/>
+                    <mxGeometry height="205" width="295" x="1020.0870000000001" y="1170" as="geometry"/>
                 </mxCell>
                 <mxCell id="k-cat" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PracticeCatalogService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-questionTypeService: QuestionTypeService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-taskMapper: PracticeCatalogTaskMapper&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-timingService: PracticeTimingService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+requireStartable(product, …)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="139" width="324" x="1790" y="700" as="geometry"/>
@@ -3125,7 +3118,7 @@
                 <mxCell id="impl-fe-19-2-e" edge="1" parent="1" source="impl-fe-19-2" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;fontFamily=Arial;fontSize=12;labelBackgroundColor=#ffffff;edgeStyle=none;" target="w-es" value="implements">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-            <mxCell id="w-pais" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PracticeAiScoringService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-speechScoringClient: SpeechScoringClient&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-essayScoringClient: EssayScoringClient&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+score(request: PracticeScoringRequest)&lt;/p&gt;" vertex="1">
+                <mxCell id="w-pais" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PracticeAiScoringService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-speechScoringClient: SpeechScoringClient&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-essayScoringClient: EssayScoringClient&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+score(request: PracticeScoringRequest)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="140" width="420" x="1180" y="610" as="geometry"/>
                 </mxCell>
                 <mxCell id="f9" edge="1" parent="1" source="w-sc" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="w-pais" value="scores the answer">
@@ -3138,12 +3131,12 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-093" name="FE-19 Student Self-Practice | Figure 3.19.3.1 - Class diagram: Start a practice mock test">
-        <mxGraphModel dx="3900" dy="1354" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3085" dy="1548" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
                 <mxCell id="k-frame" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=385;height=28;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=2;fontFamily=Arial;fontSize=13;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="&lt;b&gt;class&lt;/b&gt; Start a practice mock test" vertex="1">
-                    <mxGeometry height="1680" width="1313" x="-40" y="10" as="geometry"/>
+                    <mxGeometry height="1680" width="1670" x="-180" y="10" as="geometry"/>
                 </mxCell>
                 <mxCell id="m-ctl" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«controller»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PracticeSessionController&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-sessionService: PracticeSessionService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-reviewService: PracticeReviewService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-playbackService: PracticeRecordingPlaybackService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-scoringRequestService: PracticeScoringRequestService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-discardService: PracticeSessionDiscardService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-finishService: PracticeSessionFinishService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+start(idempotencyKey, request)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="188" width="411" x="397.875" y="80" as="geometry"/>
@@ -3155,20 +3148,19 @@
                     <mxGeometry height="237" width="470" x="368.375" y="709" as="geometry"/>
                 </mxCell>
                 <mxCell id="m-ent" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PracticeEntitlementService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-identityService: IdentityService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-billingService: BillingService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-tenancyService: TenancyService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-strictEntitlementEnabled: boolean&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-observability: PracticeObservability&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-refreshSeconds: long&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-clock: Clock&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+assertUnlocked(caller, orgId)&lt;/p&gt;" vertex="1">
-                    <mxGeometry height="205" width="295" y="1056" as="geometry"/>
+                    <mxGeometry height="205" width="295" x="-70" y="1056" as="geometry"/>
                 </mxCell>
                 <mxCell id="m-mts" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PracticeMockTestService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-mockTestRepository: PracticeMockTestRepository&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-mockTestItemRepository: PracticeMockTestItemRepository&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+requirePublished(publicId)&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+itemsOf(mockTestId)&lt;/p&gt;" vertex="1">
-                    <mxGeometry height="150" width="440" x="355" y="1056" as="geometry"/>
+                    <mxGeometry height="150" width="440" x="285" y="1056" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="m-per" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PracticeSessionPersistenceService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-sessionRepository: PracticeSessionRepository&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+saveStart(session)&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+replaceStart(previousId, discardedAt, session)&lt;/p&gt;" vertex="1">
-                    <mxGeometry height="122" width="368" x="865" y="1056" as="geometry"/>
+                    <mxGeometry height="122" width="368" x="1035" y="1040" as="geometry"/>
                 </mxCell>
                 <mxCell id="m-mt" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«entity»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PracticeMockTest&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-id: Long {PK}&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-publicId: UUID&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-title: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-status: PracticeMockTestStatus&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-itemCount: int&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-estimatedMinutes: int&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0;height:8px;&quot;&gt;&lt;/p&gt;" vertex="1">
-                    <mxGeometry height="187" width="290" x="355" y="1399" as="geometry"/>
+                    <mxGeometry height="187" width="290" x="285" y="1399" as="geometry"/>
                 </mxCell>
                 <mxCell id="m-ses" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«entity»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PracticeSession&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-id: Long {PK}&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-publicId: UUID&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-studentPublicId: UUID&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-tenantId: UUID&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-kind: PracticeSessionKind&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-mockTestId: Long {FK}&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-timingMode: PracticeTimingMode&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-status: PracticeSessionStatus&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-discardedAt: Instant&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0;height:8px;&quot;&gt;&lt;/p&gt;" vertex="1">
-                    <mxGeometry height="237" width="320" x="889" y="1420" as="geometry"/>
+                    <mxGeometry height="237" width="320" x="1059" y="1404" as="geometry"/>
                 </mxCell>
                 <mxCell id="g1" edge="1" parent="1" source="m-ctl" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="m-svc" value="calls">
                     <mxGeometry relative="1" y="-27" as="geometry"/>
@@ -3176,7 +3168,7 @@
                 <mxCell id="g2" edge="1" parent="1" source="m-svc" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="m-str" value="start">
                     <mxGeometry relative="1" y="-27" as="geometry"/>
                 </mxCell>
-                <mxCell id="g3" edge="1" parent="1" source="m-str" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="m-ent" value="checks access">
+                <mxCell id="g3" edge="1" parent="1" source="m-str" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="m-ent" value="checks access">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="g4" edge="1" parent="1" source="m-str" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="m-mts" value="requirePublished / itemsOf">
@@ -3195,12 +3187,11 @@
                 <mxCell id="g7" edge="1" parent="1" source="m-mts" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="m-mt" value="reads">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="g9" edge="1" parent="1" source="m-per" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="m-ses" value="saves / discards">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-            <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• PracticeSessionStarter: «service» → «helper» (tạo bằng new, không phải bean).&lt;br&gt;• Đường Starter → PracticeMockTestService: nét đứt → nét liền (Starter giữ field mockTestService).&lt;br&gt;• PracticeMockTestService: thêm -mockTestRepository, -mockTestItemRepository.&lt;br&gt;• 3 đường tới entity (reads, loads, saves / discards): nét liền → nét đứt.&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
-                    <mxGeometry height="184" width="440" x="1333" y="10" as="geometry"/>
+                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• PracticeSessionStarter: «service» → «helper» (tạo bằng new, không phải bean).&lt;br&gt;• Đường Starter → PracticeMockTestService: nét đứt → nét liền (Starter giữ field mockTestService).&lt;br&gt;• PracticeMockTestService: thêm -mockTestRepository, -mockTestItemRepository.&lt;br&gt;• 3 đường tới entity (reads, loads, saves / discards): nét liền → nét đứt.&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
+                    <mxGeometry height="184" width="440" x="1980" y="-10" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
@@ -3284,14 +3275,14 @@
                 <mxCell id="impl-fe-20-3-e" edge="1" parent="1" source="impl-fe-20-3" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;fontFamily=Arial;fontSize=12;labelBackgroundColor=#ffffff;edgeStyle=none;" target="nlgWOvgA8jUxrAWGulbv-6" value="implements">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-            <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ChatSendValidator: «component» → «helper» (package-private, tạo bằng new trong ChatService, không phải bean)." vertex="1">
+                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ChatSendValidator: «component» → «helper» (package-private, tạo bằng new trong ChatService, không phải bean)." vertex="1">
                     <mxGeometry height="90" width="440" x="2670" y="80" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-097" name="FE-21 Support Tickets, Announcements and Notifications | Figure 3.21.1.1 - Class diagram: Host raises a support ticket and the platform team replies">
-        <mxGraphModel dx="3779" dy="1307" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2615" dy="948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3311,7 +3302,7 @@
                     <mxGeometry height="155" width="280" x="-10" y="770" as="geometry"/>
                 </mxCell>
                 <mxCell id="eEoXeKwD62uxApbzaa_A-6" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«listener»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;SupportTicketInbox&lt;br&gt;NotificationListener&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-identity: IdentityService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-appender: InboxAppendService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+onTicketSubmitted(event)&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+onTicketNoteAdded(event)&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+onTicketStatusChanged(event)&lt;/p&gt;" vertex="1">
-                    <mxGeometry height="155" width="330" x="370" y="770" as="geometry"/>
+                    <mxGeometry height="180" width="330" x="370" y="770" as="geometry"/>
                 </mxCell>
                 <mxCell id="eEoXeKwD62uxApbzaa_A-7" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«event»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;Support ticket events&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;SupportTicketSubmittedEvent&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;SupportTicketNoteAddedEvent&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;SupportTicketStatusChangedEvent&lt;/p&gt;" vertex="1">
                     <mxGeometry height="126" width="330" x="1050" y="770" as="geometry"/>
@@ -3351,7 +3342,7 @@
                         <mxPoint x="820" y="660" as="sourcePoint"/>
                     </mxGeometry>
                 </mxCell>
-            <mxCell id="eEoXeKwD62uxApbzaa_A-aud" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;AuditLogService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-auditLogRepository: AuditLogRepository&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+record(caller, aggregateType, aggregateId,&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;    action, summary): void&lt;/p&gt;" vertex="1">
+                <mxCell id="eEoXeKwD62uxApbzaa_A-aud" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;AuditLogService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-auditLogRepository: AuditLogRepository&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+record(caller, aggregateType, aggregateId,&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;    action, summary): void&lt;/p&gt;" vertex="1">
                     <mxGeometry height="125" width="340" x="1060" y="350" as="geometry"/>
                 </mxCell>
                 <mxCell id="eEoXeKwD62uxApbzaa_A-17" edge="1" parent="1" source="eEoXeKwD62uxApbzaa_A-4" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="eEoXeKwD62uxApbzaa_A-aud" value="record">
@@ -3389,7 +3380,6 @@
                 <mxCell id="qxpTb-kG9BYMUx9g1RCo-7" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«record»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;PlatformAuditFilter&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-aggregateType: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-aggregateId: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-actorId: UUID&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-search: String&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-createdFrom: LocalDate&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-createdTo: LocalDate&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0;height:8px;&quot;&gt;&lt;/p&gt;" vertex="1">
                     <mxGeometry height="187" width="370" x="1120" y="594" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="qxpTb-kG9BYMUx9g1RCo-9" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;AuditLogChangeWriter&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-auditLogRepository: AuditLogRepository&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+recordState(caller, change)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="106" width="360" x="5" y="817.5" as="geometry"/>
                 </mxCell>
@@ -3428,8 +3418,7 @@
                 <mxCell id="qxpTb-kG9BYMUx9g1RCo-20" edge="1" parent="1" source="qxpTb-kG9BYMUx9g1RCo-9" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="qxpTb-kG9BYMUx9g1RCo-11" value="saves">
                     <mxGeometry relative="1" y="-12" as="geometry"/>
                 </mxCell>
-                
-            <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• AuditLogChangeWriter: «component» → «service».&lt;br&gt;• PlatformOperationPolicy: «policy» → «utility» (class static).&lt;br&gt;• 2 đường nét liền → nét đứt: checks platform caller (gọi hàm static), AuditLogRepository → AuditLog.&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
+                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• AuditLogChangeWriter: «component» → «service».&lt;br&gt;• PlatformOperationPolicy: «policy» → «utility» (class static).&lt;br&gt;• 2 đường nét liền → nét đứt: checks platform caller (gọi hàm static), AuditLogRepository → AuditLog.&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
                     <mxGeometry height="154" width="440" x="1580" y="10" as="geometry"/>
                 </mxCell>
             </root>
@@ -3574,7 +3563,7 @@
                 <mxCell id="Z3rrvLakTlHeh1O38MKD-11" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«component»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;GenerationJobRunner&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-leases: JobLeaseService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-itemState: GenerationItemStateService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-pipeline: GenerationPipeline&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-callers: GenerationCallerResolver&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-properties: QuestionGenerationProperties&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-aiCapabilityGate: AiCapabilityGate&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+run(claim)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="188" width="400" x="1405" y="2250" as="geometry"/>
                 </mxCell>
-            <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• GenerationPipeline, GeneratedQuestionWriter: «component» → «service».&lt;br&gt;• Đường &quot;generates&quot;: nguồn đổi từ GenerationJobRunner sang GenerationPipeline (pipeline giữ List&lt;ItemGenerator&gt;).&lt;br&gt;• Xóa đường thừa không nhãn từ GenerationPipeline tới GenerationJobRunner.&lt;br&gt;• &quot;saves job and items&quot; → nét đứt; QuestionGenerationJob – JobItem: bỏ hình thoi (code không có @OneToMany)." vertex="1">
+                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• GenerationPipeline, GeneratedQuestionWriter: «component» → «service».&lt;br&gt;• Đường &quot;generates&quot;: nguồn đổi từ GenerationJobRunner sang GenerationPipeline (pipeline giữ List&lt;ItemGenerator&gt;).&lt;br&gt;• Xóa đường thừa không nhãn từ GenerationPipeline tới GenerationJobRunner.&lt;br&gt;• &quot;saves job and items&quot; → nét đứt; QuestionGenerationJob – JobItem: bỏ hình thoi (code không có @OneToMany)." vertex="1">
                     <mxGeometry height="170" width="440" x="2940" y="80" as="geometry"/>
                 </mxCell>
             </root>
@@ -3600,7 +3589,6 @@
                 <mxCell id="g7LTX-sWlD4Q6pY-oSrK-5" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;QuestionTypeService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-queryService: TaskTypeQueryService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-capabilityService: TaskTypeCapabilityService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-standardTaskTypeService: StandardTaskTypeService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-dynamicTaskTypeService: DynamicTaskTypeService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-governanceService: TaskTypeGovernanceService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-runtimeLockingService: TaskTypeRuntimeLockingService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+recordPublishedUse(taskKeys, at)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="188" width="411" y="1139" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="g7LTX-sWlD4Q6pY-oSrK-7" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«utility»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;SecurityPolicy&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0;height:8px;&quot;&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+canModifyAcademicDraft(caller, authorId)&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+canReviewAcademic(caller, authorId)&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+canPublishAcademic(caller, authorId)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="138" width="324" x="450" y="1139" as="geometry"/>
                 </mxCell>
@@ -3631,7 +3619,6 @@
                         <mxPoint as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                
                 <mxCell id="g7LTX-sWlD4Q6pY-oSrK-16" edge="1" parent="1" source="g7LTX-sWlD4Q6pY-oSrK-4" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="g7LTX-sWlD4Q6pY-oSrK-7" value="can...Academic">
                     <mxGeometry relative="1" x="-0.0575" y="-1" as="geometry">
                         <mxPoint x="-1" as="offset"/>
@@ -3645,7 +3632,7 @@
                 <mxCell id="g7LTX-sWlD4Q6pY-oSrK-18" edge="1" parent="1" source="g7LTX-sWlD4Q6pY-oSrK-4" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="g7LTX-sWlD4Q6pY-oSrK-9" value="validate">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-            <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ExamDefinitionApprovalWorkflow, ExamDefinitionValidator: → «helper» (package-private, tạo bằng new).&lt;br&gt;• SecurityPolicy, ExamDefinitionActivationValidator: → «utility» (class toàn hàm static).&lt;br&gt;• Đường tới SecurityPolicy, ActivationValidator và ExamDefinitionRepository → ExamDefinition: nét đứt.&lt;br&gt;• Đường recordPublishedUse (workflow → QuestionTypeService): nét liền (workflow giữ field).&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
+                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ExamDefinitionApprovalWorkflow, ExamDefinitionValidator: → «helper» (package-private, tạo bằng new).&lt;br&gt;• SecurityPolicy, ExamDefinitionActivationValidator: → «utility» (class toàn hàm static).&lt;br&gt;• Đường tới SecurityPolicy, ActivationValidator và ExamDefinitionRepository → ExamDefinition: nét đứt.&lt;br&gt;• Đường recordPublishedUse (workflow → QuestionTypeService): nét liền (workflow giữ field).&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
                     <mxGeometry height="204" width="440" x="1647" y="10" as="geometry"/>
                 </mxCell>
             </root>
@@ -3668,7 +3655,6 @@
                 <mxCell id="_yeK2WEXwCgt4uOLa5DZ-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;QuestionTypeService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-queryService: TaskTypeQueryService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-capabilityService: TaskTypeCapabilityService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-standardTaskTypeService: StandardTaskTypeService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-dynamicTaskTypeService: DynamicTaskTypeService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-governanceService: TaskTypeGovernanceService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-runtimeLockingService: TaskTypeRuntimeLockingService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+recordPublishedUse(taskKeys, at)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="188" width="411" x="440" y="718" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="_yeK2WEXwCgt4uOLa5DZ-6" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«service»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;ExamDefinitionService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-repository: ExamDefinitionRepository&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-itembankService: ItembankService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-runtimeProfileService: TaskRuntimeProfileService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-stimulusService: TaskTypeStimulusService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-candidateService: ExamCandidateService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+getTemplateFeasibility(publicId)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="172" width="382" y="720" as="geometry"/>
                 </mxCell>
@@ -3692,7 +3678,6 @@
                 <mxCell id="_yeK2WEXwCgt4uOLa5DZ-12" edge="1" parent="1" source="_yeK2WEXwCgt4uOLa5DZ-3" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="_yeK2WEXwCgt4uOLa5DZ-9" value="finds / saves">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="_yeK2WEXwCgt4uOLa5DZ-14" edge="1" parent="1" source="_yeK2WEXwCgt4uOLa5DZ-3" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_yeK2WEXwCgt4uOLa5DZ-6" value="getTemplateFeasibility">
                     <mxGeometry relative="1" x="0.1973" y="5" as="geometry">
                         <mxPoint as="offset"/>
@@ -3706,7 +3691,7 @@
                 <mxCell id="_yeK2WEXwCgt4uOLa5DZ-16" edge="1" parent="1" source="_yeK2WEXwCgt4uOLa5DZ-3" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_yeK2WEXwCgt4uOLa5DZ-8" value="validate">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-            <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ExamDefinitionValidator: «component» → «helper» (package-private, tạo bằng new).&lt;br&gt;• ExamDefinitionActivationValidator: «component» → «utility» (class toàn hàm static).&lt;br&gt;• Đường validate (→ ActivationValidator) và persists (Repository → ExamDefinition): nét đứt.&lt;br&gt;• Đường recordPublishedUse (→ QuestionTypeService): nét liền (service giữ field).&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
+                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ExamDefinitionValidator: «component» → «helper» (package-private, tạo bằng new).&lt;br&gt;• ExamDefinitionActivationValidator: «component» → «utility» (class toàn hàm static).&lt;br&gt;• Đường validate (→ ActivationValidator) và persists (Repository → ExamDefinition): nét đứt.&lt;br&gt;• Đường recordPublishedUse (→ QuestionTypeService): nét liền (service giữ field).&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
                     <mxGeometry height="204" width="440" x="1691" y="10" as="geometry"/>
                 </mxCell>
             </root>
