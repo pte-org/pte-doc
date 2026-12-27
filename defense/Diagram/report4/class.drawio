@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="35">
     <diagram id="p-012" name="FE-01 Login and Account Management | Figure 3.1.1.1 - Class diagram: Sign in and refresh the token">
-        <mxGraphModel dx="2423" dy="1335" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2203" dy="1676" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -58,14 +58,11 @@
                         <mxPoint as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 2 đường &quot;authenticates&quot; và &quot;persists&quot; tới entity: nét liền → nét đứt (dependency)." vertex="1">
-                    <mxGeometry height="90" width="440" x="1163" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-015" name="FE-01 Login and Account Management | Figure 3.1.2.1 - Class diagram: Reset a forgotten password">
-        <mxGraphModel dx="2738" dy="1436" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2452" dy="1907" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -132,14 +129,11 @@
                 <mxCell id="fwcecIwHSrfN82A5LoTo-19" edge="1" parent="1" source="fwcecIwHSrfN82A5LoTo-10" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashed=1;dashPattern=8 5;rounded=0;edgeStyle=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;" target="fwcecIwHSrfN82A5LoTo-9" value="handles">
                     <mxGeometry relative="1" y="-44" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 2 đường &quot;loads / updates&quot; và &quot;issues / marks used&quot; tới entity: nét liền → nét đứt.&lt;br&gt;• Đường Event–Listener: đảo hướng thành Listener → Event, nhãn &quot;handles&quot;." vertex="1">
-                    <mxGeometry height="102" width="440" x="1400" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-008" name="FE-02 Organization Account Registration | Figure 3.2.1.1 - Class diagram: Submit an organization application">
-        <mxGraphModel dx="5067" dy="1805" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2319" dy="1784" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -215,14 +209,11 @@
                         <mxPoint as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• Đường &quot;persists&quot; tới Organization: nét liền → nét đứt.&lt;br&gt;• 2 đường Event–Listener: đảo hướng Listener → Event, nhãn &quot;handles&quot;.&lt;br&gt;• Event: -name → -organizationName, -code → -requestedCode." vertex="1">
-                    <mxGeometry height="136" width="440" x="1331" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-010" name="FE-03 Organization Registration Approval | Figure 3.3.1.1 - Class diagram: Approve an application and create the first Host">
-        <mxGraphModel dx="3561" dy="1223" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2259" dy="1728" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -272,14 +263,11 @@
                 <mxCell id="4I7sndVa_knXlWqFj5dS-14" edge="1" parent="1" source="4I7sndVa_knXlWqFj5dS-6" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashed=1;dashPattern=8 5;rounded=0;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;" target="4I7sndVa_knXlWqFj5dS-8" value="returns">
                     <mxGeometry relative="1" y="-34" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• findApplication → findApplicationForUpdate (hộp TenancyService và nhãn đường).&lt;br&gt;• Đường &quot;approves&quot; tới Organization: nét đứt.&lt;br&gt;• Bỏ dấu cách thừa ở &quot;-status:&quot; và &quot;-user:&quot;." vertex="1">
-                    <mxGeometry height="102" width="440" x="1280" y="25.5" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe1" name="FE-04 System Configuration | Figure 3.4.1.1 - Class diagram: System Configuration">
-        <mxGraphModel dx="1160" dy="467" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2525" dy="1975" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -351,14 +339,11 @@
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• PlatformSettingBatchRequest: bỏ thuộc tính -settings bị lặp, sửa List&lt;...&gt;.&lt;br&gt;• PlatformSettingCatalog: &lt;&lt;utility&gt;&gt;, bỏ +activeDefinitions().&lt;br&gt;• Tách GenerationDailyLimitRule / GenerationConcurrencyRule thành 2 hộp &lt;&lt;utility&gt;&gt;.&lt;br&gt;• 3 đường (Catalog, 2 Rule) và Repository → PlatformSetting: nét đứt.&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
-                    <mxGeometry height="204" width="440" x="1599" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe3" name="FE-05 Service Plan Management | Figure 3.5.1.1 - Class diagram: Service Plan Management">
-        <mxGraphModel dx="1369" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2604" dy="2048" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -417,14 +402,11 @@
                 <mxCell id="aZJxMYUmlKhdQ3jnfjpL-18" edge="1" parent="1" source="aZJxMYUmlKhdQ3jnfjpL-7" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="aZJxMYUmlKhdQ3jnfjpL-10" value="uses">
                     <mxGeometry relative="1" y="-12" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 3 đường nét đứt: checks permission, validates / applies, ServicePlanRepository → ServicePlan.&lt;br&gt;• PlatformOperationPolicy, PlanDefinitionRules: &lt;&lt;utility&gt;&gt;; PlanVersionedStore: &lt;&lt;helper&gt;&gt;.&lt;br&gt;• Nhãn: lists / finds, creates / uses.&lt;br&gt;• AuditLogChangeWriter: «component» → «service» (code là @Service).&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
-                    <mxGeometry height="153" width="440" x="1609" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe5" name="FE-06 Organization (Tenant) Account Management | Figure 3.6.1.1 - Class diagram: Organization (Tenant) Account Management">
-        <mxGraphModel dx="1684" dy="549" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="4119" dy="3456" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -533,14 +515,11 @@
                 <mxCell id="SmPFaFQUILLti_bs65tT-58" edge="1" parent="1" source="SmPFaFQUILLti_bs65tT-38" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;rounded=0;edgeStyle=none;" target="SmPFaFQUILLti_bs65tT-43" value="keeps history">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 6 đường tới Organization: nét đứt.&lt;br&gt;• QuotaGrant: &lt;&lt;embeddable&gt;&gt;; OrganizationSuspension: &lt;&lt;helper&gt;&gt;.&lt;br&gt;• Đường &quot;audit&quot;: từ OrganizationService và TenantSuspensionExpirationService tới AuditLogService." vertex="1">
-                    <mxGeometry height="119" width="440" x="3150" y="79" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-022" name="FE-07 Global Question Bank Management | Figure 3.7.1.1 - Class diagram: Author a question and send it for approval">
-        <mxGraphModel dx="3964" dy="1354" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3505" dy="2514" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -630,14 +609,11 @@
                         <mxPoint as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 2 đường tới Question (saves, updates status): nét đứt.&lt;br&gt;• ItembankAccessPolicy: &lt;&lt;component&gt;&gt;." vertex="1">
-                    <mxGeometry height="90" width="440" x="1780" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-025" name="FE-07 Global Question Bank Management | Figure 3.7.2.1 - Class diagram: Approve a question">
-        <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2604" dy="2048" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -689,14 +665,11 @@
                 <mxCell id="suKmTJZB8I5grRtq8xVG-16" edge="1" parent="1" source="suKmTJZB8I5grRtq8xVG-5" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="suKmTJZB8I5grRtq8xVG-9" value="validateForReview">
                     <mxGeometry relative="1" y="-38" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• Đường &quot;sets APPROVED&quot; tới Question: nét đứt.&lt;br&gt;• ItembankAccessPolicy: &lt;&lt;component&gt;&gt;; nhãn validate → validateForReview." vertex="1">
-                    <mxGeometry height="90" width="440" x="1340" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-027" name="FE-07 Global Question Bank Management | Figure 3.7.3.1 - Class diagram: Upload an image or audio file to Cloudinary">
-        <mxGraphModel dx="1979" dy="903" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1262" dy="801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -757,14 +730,11 @@
                 <mxCell id="AIlXkLIgWvEJsS-kKOEn-17" edge="1" parent="1" source="AIlXkLIgWvEJsS-kKOEn-4" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="AIlXkLIgWvEJsS-kKOEn-9" value="questions">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 2 đường tới MediaAsset: nét đứt.&lt;br&gt;• 5 class (Requester, Verifier, Signer, AccessGuard, Folders): &lt;&lt;helper&gt;&gt;." vertex="1">
-                    <mxGeometry height="90" width="440" x="1469" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe7" name="FE-08 Grading Rubric | Figure 3.8.1.1 - Class diagram: Grading Rubric">
-        <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3105" dy="2514" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -879,14 +849,11 @@
                 <mxCell id="G6I9X7fD0wsO38bmKiG0-39" edge="1" parent="1" source="G6I9X7fD0wsO38bmKiG0-19" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="G6I9X7fD0wsO38bmKiG0-18" value="versionPublicId">
                     <mxGeometry relative="1" y="-12" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 5 đường nét đứt: checks author/reviewer, service → Entity, versionPublicId.&lt;br&gt;• Bỏ 2 hộp repository; service nối thẳng tới entity (nét đứt).&lt;br&gt;• RubricWorkflowPolicy: &lt;&lt;utility&gt;&gt;; RubricActivationWorkflow: &lt;&lt;service&gt;&gt;." vertex="1">
-                    <mxGeometry height="130" width="440" x="2111.51" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-037" name="FE-09 Plan Purchase, Payment and License Codes | Figure 3.9.1.1 - Class diagram: Create an order and a PayOS payment link">
-        <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2688" dy="2127" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -949,14 +916,11 @@
                 <mxCell id="5IkMSoVTJtoxU-hOmmwL-14" edge="1" parent="1" source="5IkMSoVTJtoxU-hOmmwL-7" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="5IkMSoVTJtoxU-hOmmwL-8" value="saves">
                     <mxGeometry relative="1" y="-27" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• reads / saves tới entity: nét đứt; PayOsClient: &lt;&lt;component&gt;&gt;.&lt;br&gt;• Nhãn: persists order state, creates / cancels payment link.&lt;br&gt;• Thêm đường nét đứt &quot;creates&quot;: OrderService → Order." vertex="1">
-                    <mxGeometry height="136" width="440" x="1715" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-039" name="FE-09 Plan Purchase, Payment and License Codes | Figure 3.9.2.1 - Class diagram: PayOS webhook activates the purchased plan">
-        <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2525" dy="1975" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1017,14 +981,11 @@
                 <mxCell id="dYftlChKnqEgOL-tiBHB-16" edge="1" parent="1" source="dYftlChKnqEgOL-tiBHB-7" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="dYftlChKnqEgOL-tiBHB-9" value="activates">
                     <mxGeometry relative="1" y="-41" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• OrderPayment: -orderId → -order: Order {FK}.&lt;br&gt;• 3 đường nét đứt; nhãn: receives payment (via Order), verifyWebhookSignature.&lt;br&gt;• PayOsClient: &lt;&lt;component&gt;&gt;; Event thêm -activationSource.&lt;br&gt;• Thêm composition Order ◆ OrderPayment (payments 0..*)." vertex="1">
-                    <mxGeometry height="153" width="440" x="1593" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-041" name="FE-09 Plan Purchase, Payment and License Codes | Figure 3.9.3.1 - Class diagram: Platform grants a license to an organization">
-        <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2688" dy="2127" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1078,14 +1039,11 @@
                 <mxCell id="0Br6nYFomfqG5_C7BJR_-16" edge="1" parent="1" source="0Br6nYFomfqG5_C7BJR_-7" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="0Br6nYFomfqG5_C7BJR_-9" value="activates">
                     <mxGeometry relative="1" y="-41" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 2 đường (saves, activates) tới entity: nét đứt.&lt;br&gt;• LicenseCode: thêm -codeExpiresAt, -revokeReason.&lt;br&gt;• Nhãn: activate / resolveStart." vertex="1">
-                    <mxGeometry height="90" width="440" x="1779" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-018" name="FE-10 Organization User Management | Figure 3.10.1.1 - Class diagram: Import Students from an .xlsx roster">
-        <mxGraphModel grid="1" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1426" dy="953" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1169,14 +1127,11 @@
                         <mxPoint as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 2 đường Event–Listener: đảo hướng, nhãn &quot;handles&quot;.&lt;br&gt;• 2 đường tới entity: nét đứt.&lt;br&gt;• UserBulkCreateWriter: &lt;&lt;service&gt;&gt;; UserAccountProvisioner, RosterRowValidator: &lt;&lt;helper&gt;&gt;.&lt;br&gt;• Event: thêm -tenantId, -roleLabel, -newAccount." vertex="1">
-                    <mxGeometry height="136" width="440" x="2125" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-020" name="FE-11 Program and Class Management | Figure 3.11.1.1 - Class diagram: Add a Student to a class">
-        <mxGraphModel dx="1431" dy="589" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2525" dy="1975" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1243,14 +1198,11 @@
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 2 đường (saves, loads) tới entity: nét đứt.&lt;br&gt;• Thêm đường ClassService → AuditLogService (record)." vertex="1">
-                    <mxGeometry height="90" width="440" x="1550" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-043" name="FE-12 Exam Management | Figure 3.12.1.1 - Class diagram: Create an Exam">
-        <mxGraphModel dx="4194" dy="2239" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1910" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="4300" dy="3253" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1910" pageHeight="1760" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1356,7 +1308,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-047" name="FE-13 Online Exam Taking | Figure 3.13.1.1 - Class diagram: Take the Exam">
-        <mxGraphModel dx="2615" dy="948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3532" dy="2911" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1578,9 +1530,6 @@
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ExamRegistration → ExamSession: composition → directed association.&lt;br&gt;• Sửa field của SessionService và AttemptLifecycleService cho khớp code.&lt;br&gt;• Đường &quot;saves&quot; tới AttemptAnswer: nét đứt." vertex="1">
-                    <mxGeometry height="119" width="440" x="2430" y="130" as="geometry"/>
-                </mxCell>
                 <mxCell id="hd1Vms_rPwBpCf8nKEKg-2" edge="1" parent="1" source="OZEpJb6taH1VngxrtQFd-23" style="startArrow=open;startFill=0;startSize=10;endArrow=none;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.001;entryY=0.295;entryDx=0;entryDy=0;entryPerimeter=0;" target="OZEpJb6taH1VngxrtQFd-28" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="940" y="850" as="sourcePoint"/>
@@ -1591,7 +1540,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="p-055" name="FE-13 Online Exam Taking | Figure 3.13.2.1 - Class diagram: Objective Scoring">
-        <mxGraphModel dx="1930" dy="1275" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3706" dy="3472" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1809,14 +1758,11 @@
                 <mxCell id="fe13-e-listener-ingest" edge="1" parent="1" source="fe13-ingest-listener" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.551;entryDx=0;entryDy=0;entryPerimeter=0;" target="mPm7o_UQd_F1h2NtTTc9-6" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• Event–Listener: đảo hướng, nhãn &quot;handles&quot;.&lt;br&gt;• Xóa đường &quot;saves&quot; trùng; nhãn «create / save».&lt;br&gt;• AttemptService: sửa field; «create» → «use»; Event dùng &quot;-&quot;." vertex="1">
-                    <mxGeometry height="102" width="440" x="2820" y="-10.5" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-049" name="FE-14 Exam Proctoring | Figure 3.14.1.1 - Class diagram: Take Student Attendance">
-        <mxGraphModel dx="1846" dy="790" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" math="0" shadow="0">
+        <mxGraphModel dx="2204" dy="2048" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1886,14 +1832,11 @@
                 <mxCell id="t-e10" edge="1" parent="1" source="t-er" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;rounded=0;edgeStyle=none;exitX=0.6;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="t-enum" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 4 đường tới entity: nét đứt.&lt;br&gt;• Sửa field SessionService (-attendance, -sessionLifecycleService) và AttemptService.&lt;br&gt;• RecordAttendanceRequest: thêm -requestPublicId." vertex="1">
-                    <mxGeometry height="102" width="440" x="1730" y="20" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-051" name="FE-14 Exam Proctoring | Figure 3.14.2.1 - Class diagram: Report Incidents">
-        <mxGraphModel dx="2450" dy="948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2479" dy="2304" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1969,14 +1912,11 @@
                 <mxCell id="i-e11" edge="1" parent="1" source="i-svc" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;rounded=0;exitX=1;exitY=0.35;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="i-inc" value="saves">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 5 đường tới entity (reads / saves): nét liền → nét đứt.&lt;br&gt;• ExamIncidentService: field → -commandService, -queryService.&lt;br&gt;• SessionService: field → -sessionLifecycleService.&lt;br&gt;• AttemptService: -attemptRepository → -examAttemptRepository." vertex="1">
-                    <mxGeometry height="130" width="440" x="1980" y="20" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-053" name="FE-14 Exam Proctoring | Figure 3.14.3.1 - Class diagram: Handle Incidents">
-        <mxGraphModel dx="1846" dy="790" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2052" dy="1907" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -2041,14 +1981,11 @@
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 2 đường tới entity (reads, finds / saves): nét liền → nét đứt.&lt;br&gt;• ExamIncidentService: field → -commandService, -queryService.&lt;br&gt;• SessionService: field → -sessionLifecycleService.&lt;br&gt;• Thêm hộp ExamIncidentAccessPolicy (nơi thật sự gọi verifyHostAccess); đường: ExamIncidentService → Policy → SessionService." vertex="1">
-                    <mxGeometry height="150" width="440" x="1620" y="20" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-061" name="FE-15 Exam Grading | Figure 3.15.1.1 - Class diagram: Examiner Marking">
-        <mxGraphModel dx="1979" dy="1303" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3105" dy="2914" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -2279,14 +2216,11 @@
                 <mxCell id="x-e16" edge="1" parent="1" source="x-grd" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;fontStyle=2;exitX=0.115;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.705;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="x-gw" value="asks if published">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• 3 đường tới entity (finds / saves, saves, reads): nét liền → nét đứt.&lt;br&gt;• ExaminerDraftCommandService: bỏ -auditWriter, -attemptService; thêm -workGuard, -recorder; bỏ -assertNotPublished (nằm ở Guard).&lt;br&gt;• Thêm hộp ExaminerWorkGuard («helper») và SessionGradingGateway: Service → Guard → Gateway → SessionService; Guard → AttemptService.&lt;br&gt;• Thêm thuộc tính DTO: requestPublicId, expectedWorkVersion, expectedDraftVersion, receipt.&lt;br&gt;• SessionService, AttemptService: sửa field cho khớp code." vertex="1">
-                    <mxGeometry height="200" width="440" x="2150" y="-10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-057" name="FE-16 Automated AI Scoring | Figure 3.16.1.1 - Class diagram: AI Scoring">
-        <mxGraphModel dx="4092" dy="1579" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="4119" dy="3456" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -2585,14 +2519,11 @@
                 <mxCell id="a-e23" edge="1" parent="1" source="a-per" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;fontStyle=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a-ss" value="checks not published">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• Thêm 3 hộp: AiScoringDispatcher (giữ RabbitTemplate, tạo AiScoringJob), AiScoringResultPersistenceService, AnswerContentReader.&lt;br&gt;• ScoringCommandService: bỏ -rabbitTemplate và hàm -dispatch; thêm -aiScoringDispatcher. Controller thêm đường kiểm quyền tới SessionService.&lt;br&gt;• AiScoringWorker: bỏ -attemptService, -sessionService; thêm -resultPersistenceService, -contentReader.&lt;br&gt;• AiScoringJob: thêm -tenantId. 2 đường tới AiEvaluation: nét đứt.&lt;br&gt;• SessionService, AttemptService: sửa field (ResultPersistence thật ra hỏi qua SessionGradingGateway)." vertex="1">
-                    <mxGeometry height="210" width="440" x="3050" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-063" name="FE-17 Final Score Review and Report Publication | Figure 3.17.1.1 - Class diagram: Publish Results">
-        <mxGraphModel dx="1930" dy="1275" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2688" dy="2527" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -2794,14 +2725,11 @@
                 <mxCell id="r-e13" edge="1" parent="1" source="r-ctl" style="endArrow=open;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;labelBackgroundColor=#ffffff;edgeStyle=none;fontStyle=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="r-ss" value="checks the Host Admin&#39;s access">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• Thêm hộp ScoreAggregationService (tính điểm) và ActiveSkillFormulaProvider (đọc công thức); bỏ đường ReportPublishService → ExamDefinitionService / SkillFormulaVersion đi tắt.&lt;br&gt;• ReportPublishService: sửa field, bỏ -calculateScores. Controller thêm đường kiểm quyền tới SessionService.&lt;br&gt;• Đường tới ExamResult, SkillFormulaVersion: nét đứt. Event: «dto» → «event», nhãn &quot;handles&quot;.&lt;br&gt;• SessionService: +lockClosedForReportPublication; AttemptService, SessionService: sửa field." vertex="1">
-                    <mxGeometry height="190" width="440" x="1760" y="-30" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe9" name="FE-18 Dashboards | Figure 3.18.1.1 - Class diagram: Dashboards">
-        <mxGraphModel dx="2148" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="4977" dy="4254" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -2936,14 +2864,11 @@
                 <mxCell id="4_smaJkMB-IjloJomDXc-17" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«component»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;DashboardSectionRunner&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0;height:8px;&quot;&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+run(sectionName, loader)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="105" width="430" x="1230" y="840" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• TrendCalculator: «component» → «utility» (class static, không phải bean).&lt;br&gt;• AdminVisibility: «component» → «helper» (tạo bằng hàm static resolve).&lt;br&gt;• 2 đường dùng hàm static (resolves, trends): nét liền → nét đứt." vertex="1">
-                    <mxGeometry height="120" width="440" x="3790" y="50" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-087" name="FE-19 Student Self-Practice | Figure 3.19.1.1 - Class diagram: Start a practice session and answer an item">
-        <mxGraphModel dx="3564" dy="1354" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3233" dy="2633" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3038,14 +2963,11 @@
                 <mxCell id="e12" edge="1" parent="1" source="k-rtr" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="k-scr" value="objective task">
                     <mxGeometry relative="1" y="-58" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• PracticeSessionStarter, PracticeSessionStateGuard, PracticeAnswerScoringRouter: → «helper» (package-private, tạo bằng new, không phải bean).&lt;br&gt;• 3 đường tới entity (creates, locks / updates, saves): nét liền → nét đứt." vertex="1">
-                    <mxGeometry height="100" width="440" x="2255" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-091" name="FE-19 Student Self-Practice | Figure 3.19.2.1 - Class diagram: Practice AI scoring worker">
-        <mxGraphModel dx="3370" dy="1148" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2604" dy="2048" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3124,14 +3046,11 @@
                 <mxCell id="f9" edge="1" parent="1" source="w-sc" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="w-pais" value="scores the answer">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• Thêm hộp PracticeAiScoringService (giữ SpeechScoringClient, EssayScoringClient): ScoringService → PracticeAiScoringService → 2 client.&lt;br&gt;• Bỏ chữ &quot;Azure Speech&quot; / &quot;AI Gateway&quot; ở nhãn (lớp cài đặt thật là OpenAiCompatible...).&lt;br&gt;• 2 đường tới PracticeResponse (updates, reads): nét liền → nét đứt." vertex="1">
-                    <mxGeometry height="150" width="440" x="1700" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-093" name="FE-19 Student Self-Practice | Figure 3.19.3.1 - Class diagram: Start a practice mock test">
-        <mxGraphModel dx="3085" dy="1548" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3105" dy="2514" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3190,14 +3109,11 @@
                 <mxCell id="g9" edge="1" parent="1" source="m-per" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="m-ses" value="saves / discards">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• PracticeSessionStarter: «service» → «helper» (tạo bằng new, không phải bean).&lt;br&gt;• Đường Starter → PracticeMockTestService: nét đứt → nét liền (Starter giữ field mockTestService).&lt;br&gt;• PracticeMockTestService: thêm -mockTestRepository, -mockTestItemRepository.&lt;br&gt;• 3 đường tới entity (reads, loads, saves / discards): nét liền → nét đứt.&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
-                    <mxGeometry height="184" width="440" x="1980" y="-10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-095" name="FE-20 AI Study Chat | Figure 3.20.1.1 - Class diagram: Send a study-chat message">
-        <mxGraphModel dx="3900" dy="1354" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3706" dy="3072" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3275,14 +3191,11 @@
                 <mxCell id="impl-fe-20-3-e" edge="1" parent="1" source="impl-fe-20-3" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;fontFamily=Arial;fontSize=12;labelBackgroundColor=#ffffff;edgeStyle=none;" target="nlgWOvgA8jUxrAWGulbv-6" value="implements">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ChatSendValidator: «component» → «helper» (package-private, tạo bằng new trong ChatService, không phải bean)." vertex="1">
-                    <mxGeometry height="90" width="440" x="2670" y="80" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-097" name="FE-21 Support Tickets, Announcements and Notifications | Figure 3.21.1.1 - Class diagram: Host raises a support ticket and the platform team replies">
-        <mxGraphModel dx="2615" dy="948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2383" dy="1843" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3348,14 +3261,11 @@
                 <mxCell id="eEoXeKwD62uxApbzaa_A-17" edge="1" parent="1" source="eEoXeKwD62uxApbzaa_A-4" style="fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="eEoXeKwD62uxApbzaa_A-aud" value="record">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• Thêm hộp AuditLogService và đường SupportTicketService → AuditLogService (record).&lt;br&gt;• Đường listener → event: đảo hướng, nhãn &quot;handles&quot; (trước là service → listener &quot;publishes events&quot;).&lt;br&gt;• EntityReferenceValidator: «component» → «service».&lt;br&gt;• 2 đường tới entity (saves): nét liền → nét đứt." vertex="1">
-                    <mxGeometry height="170" width="440" x="1460" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe11" name="FE-22 Audit Log | Figure 3.22.1.1 - Class diagram: Audit Log">
-        <mxGraphModel dx="2442" dy="790" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2525" dy="1975" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3418,14 +3328,11 @@
                 <mxCell id="qxpTb-kG9BYMUx9g1RCo-20" edge="1" parent="1" source="qxpTb-kG9BYMUx9g1RCo-9" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="qxpTb-kG9BYMUx9g1RCo-11" value="saves">
                     <mxGeometry relative="1" y="-12" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• AuditLogChangeWriter: «component» → «service».&lt;br&gt;• PlatformOperationPolicy: «policy» → «utility» (class static).&lt;br&gt;• 2 đường nét liền → nét đứt: checks platform caller (gọi hàm static), AuditLogRepository → AuditLog.&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
-                    <mxGeometry height="154" width="440" x="1580" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-fe13" name="FE-23 AI Question Generation | Figure 3.23.1.1 - Class diagram: AI Question Generation">
-        <mxGraphModel dx="4661" dy="1648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="3900" dy="3253" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3563,14 +3470,11 @@
                 <mxCell id="Z3rrvLakTlHeh1O38MKD-11" parent="1" style="verticalAlign=top;align=left;overflow=fill;whiteSpace=wrap;fontFamily=Arial;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#000000;" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;i style=&quot;font-size:12px&quot;&gt;«component»&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:15px&quot;&gt;GenerationJobRunner&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-leases: JobLeaseService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-itemState: GenerationItemStateService&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-pipeline: GenerationPipeline&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-callers: GenerationCallerResolver&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-properties: QuestionGenerationProperties&lt;/p&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;-aiCapabilityGate: AiCapabilityGate&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:2px 0 0 8px;font-family:Courier New,monospace;font-size:12px;&quot;&gt;+run(claim)&lt;/p&gt;" vertex="1">
                     <mxGeometry height="188" width="400" x="1405" y="2250" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• GenerationPipeline, GeneratedQuestionWriter: «component» → «service».&lt;br&gt;• Đường &quot;generates&quot;: nguồn đổi từ GenerationJobRunner sang GenerationPipeline (pipeline giữ List&lt;ItemGenerator&gt;).&lt;br&gt;• Xóa đường thừa không nhãn từ GenerationPipeline tới GenerationJobRunner.&lt;br&gt;• &quot;saves job and items&quot; → nét đứt; QuestionGenerationJob – JobItem: bỏ hình thoi (code không có @OneToMany)." vertex="1">
-                    <mxGeometry height="170" width="440" x="2940" y="80" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-030" name="FE-24 Exam Template Management | Figure 3.24.1.1 - Class diagram: Submit, approve and activate an exam definition">
-        <mxGraphModel dx="5558" dy="1995" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2604" dy="2048" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3632,14 +3536,11 @@
                 <mxCell id="g7LTX-sWlD4Q6pY-oSrK-18" edge="1" parent="1" source="g7LTX-sWlD4Q6pY-oSrK-4" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;" target="g7LTX-sWlD4Q6pY-oSrK-9" value="validate">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ExamDefinitionApprovalWorkflow, ExamDefinitionValidator: → «helper» (package-private, tạo bằng new).&lt;br&gt;• SecurityPolicy, ExamDefinitionActivationValidator: → «utility» (class toàn hàm static).&lt;br&gt;• Đường tới SecurityPolicy, ActivationValidator và ExamDefinitionRepository → ExamDefinition: nét đứt.&lt;br&gt;• Đường recordPublishedUse (workflow → QuestionTypeService): nét liền (workflow giữ field).&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
-                    <mxGeometry height="204" width="440" x="1647" y="10" as="geometry"/>
-                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="p-033" name="FE-24 Exam Template Management | Figure 3.24.2.1 - Class diagram: Host creates, checks and activates an exam template">
-        <mxGraphModel dx="3900" dy="1354" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="2604" dy="2048" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="2339" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -3690,9 +3591,6 @@
                 </mxCell>
                 <mxCell id="_yeK2WEXwCgt4uOLa5DZ-16" edge="1" parent="1" source="_yeK2WEXwCgt4uOLa5DZ-3" style="dashed=1;fontFamily=Arial;html=1;fontSize=12;fontStyle=2;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=10;dashPattern=8 5;rounded=0;edgeStyle=none;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="_yeK2WEXwCgt4uOLa5DZ-8" value="validate">
                     <mxGeometry relative="1" as="geometry"/>
-                </mxCell>
-                <mxCell id="note-edit-log" parent="1" style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=13;fillColor=#FFF2CC;strokeColor=#D6B656;" value="&lt;b&gt;Ghi chú chỉnh sửa (21/12/2026)&lt;/b&gt;&lt;br&gt;• ExamDefinitionValidator: «component» → «helper» (package-private, tạo bằng new).&lt;br&gt;• ExamDefinitionActivationValidator: «component» → «utility» (class toàn hàm static).&lt;br&gt;• Đường validate (→ ActivationValidator) và persists (Repository → ExamDefinition): nét đứt.&lt;br&gt;• Đường recordPublishedUse (→ QuestionTypeService): nét liền (service giữ field).&lt;br&gt;• Bỏ hộp repository; nối thẳng tới entity (nét đứt)." vertex="1">
-                    <mxGeometry height="204" width="440" x="1691" y="10" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
